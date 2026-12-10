@@ -92,7 +92,7 @@
   }
   var saved = localStorage.getItem(KEY);
   var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  applyTheme(saved || (prefersDark ? "dark" : "light"));
+  applyTheme(saved || (root.hasAttribute("data-r8") ? "light" : (prefersDark ? "dark" : "light"))); /* R8: KO 흰 바탕 기본 */
   document.addEventListener("click", function (e) {
     if (e.target.closest("#themeToggle")) {
       var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
@@ -296,7 +296,7 @@
   /* ============================================================
      Activity gallery (activity.html) — 라이트박스 (baked 갤러리 DOM 이미지로 구성)
      ============================================================ */
-  var gg = document.querySelector("#galleryGrid");
+  var gg = root.hasAttribute("data-r8") ? null : document.querySelector("#galleryGrid"); /* R8: 공용 라이트박스(r8.js) */
   if (gg) {
     var galCards = Array.prototype.slice.call(gg.querySelectorAll(".gal-card"));
     var imgs = galCards.map(function (c) {

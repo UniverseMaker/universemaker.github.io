@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="light" data-prerendered="1">
+<html lang="ko" data-prerendered="1" data-r8="1">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,17 +26,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"클로드 코드세션 스위처: 계정을 바꿔도 대화는 그대로다","author":{"@type":"Person","name":"박대승","alternateName":"Daeseung Park"},"publisher":{"@type":"Organization","name":"D. PARK Journal"},"image":"https://daeseungpark.com/articles/claude-session-switcher/images/cover.png","mainEntityOfPage":"https://daeseungpark.com/articles/claude-session-switcher/","inLanguage":"ko","datePublished":"2026-09-30"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+KR:wght@400;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="../../assets/css/style.css?v=2f2a6222">
+<link rel="stylesheet" href="../../assets/css/style.css?v=723f4fcc">
 <link rel="stylesheet" href="../../assets/css/article.css?v=c9e013b8">
+<link rel="stylesheet" href="../../assets/css/r8.css?v=7485f922">
+<link rel="stylesheet" href="../../assets/css/r8-read.css?v=185316df">
+<script>try{var r=JSON.parse(localStorage.getItem('r8-reader')||'{}'),d=document.documentElement;['size','lh','font','paper','width'].forEach(function(k){if(r[k])d.setAttribute('data-rd-'+k,r[k])})}catch(e){}</script>
 </head>
-<body data-base="../../">
-<div class="progress-bar" id="progress"></div>
+<body data-base="../../" id="top" class="rd-body" data-header-width="narrow" style="--page-max:var(--rd-trio)">
 <div class="topbar no-print">
   <div class="container-x">
     <span class="tb-date" id="today">—</span>
-    <div class="tb-links" data-prerendered="1"><a href="https://portal.daeseungpark.com" target="_blank" rel="noopener">Portal</a><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener">GitHub</a><a href="https://scholar.google.com/citations?hl=ko&amp;user=qVom0QUAAAAJ" target="_blank" rel="noopener">Scholar</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener">ORCID</a><a href="https://hub.docker.com/u/daeseungpark" target="_blank" rel="noopener">Docker</a><a href="https://codespectrum.net" target="_blank" rel="noopener">Blog</a><a href="../../profile.html#contact">Contact</a><a href="../../notices.html">Notice</a><a href="/en/articles/ontology-schema-first-knowledge-graph/" class="tb-lang-link" aria-label="Language">English</a></div>
+    <div class="tb-links" data-prerendered="1"><a href="https://portal.daeseungpark.com" target="_blank" rel="noopener">Portal</a><a href="https://research.daeseungpark.com" target="_blank" rel="noopener">R&amp;D Calls</a><a href="https://paper.daeseungpark.com/" target="_blank" rel="noopener">Paper Compass</a><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener">GitHub</a><a href="https://scholar.google.com/citations?hl=ko&amp;user=qVom0QUAAAAJ" target="_blank" rel="noopener">Scholar</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener">ORCID</a><a href="https://hub.docker.com/u/daeseungpark" target="_blank" rel="noopener">Docker</a><a href="https://codespectrum.net" target="_blank" rel="noopener">Blog</a><a href="../../profile.html#contact">Contact</a><a href="../../notices.html">Notice</a><a href="../../en/articles/claude-session-switcher/" class="tb-lang-link" aria-label="Language">English</a></div>
   </div>
 </div>
 
@@ -44,10 +46,9 @@
 <header class="site-header no-print">
   <div class="container-x nav-row">
     <a href="../../index.html" class="brand">D<span class="dot">.</span> PARK <small>Journal</small></a>
-    <nav class="main-nav" data-prerendered="1"><a href="../../index.html">Home</a><a href="../../profile.html">Profile</a><a href="../../articles.html">Articles</a><a href="../../portfolio.html">Portfolio</a><a href="../../works.html">Publications</a><a href="../../research.html">Research</a><a href="../../activity.html">Activity</a><a href="../../profile.html#contact">Contact</a></nav>
+    <nav class="main-nav" data-prerendered="1" aria-label="주 메뉴"><a href="../../index.html">홈</a><a href="../../profile.html">프로필</a><a href="../../articles.html" class="active" aria-current="page">기고문</a><a href="../../portfolio.html">포트폴리오</a><a href="../../works.html">논문·특허</a><a href="../../research.html">연구 과제</a><a href="../../activity.html">최근 활동</a><a href="../../profile.html#contact">연락처</a><span class="nav-sep" aria-hidden="true"></span><a href="../../graph.html">연구 지도</a><a href="../../timeline.html">타임라인</a><a href="../../book.html">인공지능</a></nav>
     <div class="nav-actions">
       <button class="icon-btn" id="themeToggle" aria-label="테마 전환"><span id="themeIcon">☾</span></button>
-      <button class="print-cta" id="printBtn">🖶 인쇄 / PDF</button>
       <button class="icon-btn nav-toggle" id="navToggle" aria-label="메뉴">≡</button>
     </div>
   </div>
@@ -60,6 +61,21 @@
   </div>
 </div>
 
+<div class="rd-progress" aria-hidden="true"><i id="rdProgress"></i></div>
+<main id="main" class="rd" data-kind="articles" data-slug="claude-session-switcher" data-chapter="블로그 · 11 / 11" data-title="클로드 코드세션 스위처: 계정을 바꿔도 대화는 그대로다">
+  <div class="rd-bar">
+    <div class="wrap rd-bar-in">
+      <a class="rd-bk" href="../../articles.html?cat=blog"><span aria-hidden="true">≣</span> 블로그 목록</a>
+      <p class="rd-pos"><b>블로그</b> · 11 / 11</p>
+      <span class="rd-sp"></span>
+      <button type="button" class="rd-btn" id="rdTocBtn" aria-controls="rdToc" aria-expanded="false">목차</button>
+      <button type="button" class="rd-btn" id="rdPrint">인쇄</button>
+      <button type="button" class="rd-btn" id="rdSetBtn" aria-controls="rdPanel" aria-expanded="false">가<small>가</small> 읽기 설정</button>
+    </div>
+  </div>
+  <div class="wrap rd-grid">
+    <nav class="rd-toc" id="rdToc" aria-label="이 글의 차례"><p class="rd-toc-h">이 글의 차례</p><ol></ol><a class="rd-toc-book" href="../../articles.html?cat=blog">블로그 목록 <span aria-hidden="true">→</span></a></nav>
+    <div class="rd-doc">
 <article data-article-id="111">
   <div class="article-wrap">
     <!-- Masthead -->
@@ -92,7 +108,7 @@
       <p>Claude를 계정 하나로만 쓰는 사람은 이 글의 문제를 겪을 일이 없다. 그런데 나처럼 회사 계정과 개인 계정을 오가고, 회사 계정 안에서도 조직(organization)이 둘 이상인 환경에서 Claude Desktop과 Claude Code를 매일 쓰다 보면 아주 구체적인 불편이 쌓인다. 계정을 바꾸는 순간 사이드바의 세션 목록이 통째로 바뀐다. 어제 오후 내내 붙잡고 있던 결제 웹훅 재시도 로직 대화가, 다른 계정으로 로그인하면 흔적도 없이 사라진다. 다시 원래 계정으로 돌아가면 멀쩡히 거기 있다.</p>
       <p>처음에는 “계정이 다르니 당연하지” 하고 넘겼다. 그런데 이 일이 반복되자 질문이 생겼다. 대화는 내 컴퓨터에 저장되어 있을 텐데, 왜 다른 계정에서는 보이지 않는가. 그리고 컴퓨터를 바꿀 때는 이 대화들을 어떻게 가져가는가. 증상을 정리해 보니 네 가지였다.</p>
 
-      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table>
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
         <thead><tr><th>겪은 증상</th><th>실제로 일어나고 있던 일</th></tr></thead>
         <tbody>
           <tr><td>계정을 바꿨더니 어제까지 쓰던 대화가 사이드바에서 사라졌다</td><td>대화 파일은 그대로 있는데, 지금 계정 폴더에 그 대화를 가리키는 등록 파일이 없을 뿐</td></tr>
@@ -100,7 +116,7 @@
           <tr><td>어느 계정에 무엇이 있는지 모르겠다</td><td>계정을 바꿔 가며 눈으로 세는 수밖에 없음</td></tr>
           <tr><td>백업했다가 복원하면서 최신 대화를 덮어썼다</td><td>단순 파일 복사는 “더 진행된 쪽”을 구분하지 못함</td></tr>
         </tbody>
-      </table></div>
+      </table></div></div>
 
       <p>이 네 가지를 풀려고 만든 것이 <strong>클로드 코드세션 스위처(Claude Session Switcher)</strong>다. Windows용 데스크톱 앱이고, Python과 customtkinter로 만들었으며, MIT 라이선스로 GitHub에 공개했다. 2026년 9월 29일에 공개판 v3.0.0을 올렸다. 이 글은 그 도구가 무엇이고, 무엇이 다른지, 어떤 상황에 쓰면 좋은지, 그리고 만들면서 어떤 사고를 냈고 거기서 무엇을 배웠는지를 한 번에 정리한 기록이다. 먼저 분명히 해 둔다 — 이것은 <strong>Anthropic의 공식 도구가 아니다.</strong> Claude, Claude Desktop, Claude Code는 Anthropic의 제품이고, 이 앱은 그 로컬 저장 구조를 관찰해서 만든 개인 프로젝트다.</p>
 
@@ -163,7 +179,7 @@
       <h2>화면 네 개, 버튼 하나</h2>
       <p>스위처는 이 발견을 그대로 기능으로 옮긴 도구다. 화면은 네 개다.</p>
 
-      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table>
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
         <thead><tr><th>화면</th><th>하는 일</th></tr></thead>
         <tbody>
           <tr><td><strong>세션 통합연결</strong></td><td>버튼 하나. 모든 계정 폴더를 훑어 아직 연결 안 된 대화를 전부 찾아 자동 연결한다(멱등).</td></tr>
@@ -171,7 +187,7 @@
           <tr><td><strong>정기 백업</strong></td><td>대화(Code)와 Cowork을 서로 다른 일정으로 자동 백업한다.</td></tr>
           <tr><td><strong>세션 탐색기</strong></td><td>이 컴퓨터의 모든 대화를 계정 구분 없이 한 목록으로 검색·미리보기·전체보기·마크다운 저장.</td></tr>
         </tbody>
-      </table></div>
+      </table></div></div>
 
       <figure>
         <a href="images/01_link.png" target="_blank" rel="noopener" style="display:block;"><img src="images/01_link.png" alt="클로드 코드세션 스위처의 세션 통합연결 화면. 지금 로그인된 계정, 연결 안 된 대화 4개와 Cowork 2개 요약, 지금 통합연결 버튼, 아직 연결 안 된 대화 목록, 이 컴퓨터의 계정 세 개가 보인다" width="2122" height="1406" loading="lazy" style="width:100%;height:auto;display:block;border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);"></a>
@@ -430,7 +446,7 @@
 
       <h3>⑦ 무엇을 절대 하지 않는가 — fail-closed 안전 설계</h3>
       <p>이 도구는 남의 대화 기록을 만지는 물건이라, 기능보다 “하지 않는 것”의 목록이 더 중요하다고 생각했다. 지금 지키는 원칙은 다음과 같다. 대부분이 실제 사고를 겪고 나서 생긴 규칙이다.</p>
-      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table>
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
         <thead><tr><th>원칙</th><th>이유</th></tr></thead>
         <tbody>
           <tr><td>대화 파일을 지우지 않는다</td><td>파일을 지우는 곳은 “오래된 백업 정리” 하나뿐</td></tr>
@@ -440,12 +456,12 @@
           <tr><td>Claude Desktop이 만든 적 없는 폴더를 지어내지 않는다</td><td>연결 대상은 Code 폴더가 있는 계정/조직 쌍으로 한정</td></tr>
           <tr><td>앱을 켜자마자 백업하지 않는다</td><td>켤 때마다 백업이 쌓여 보관 개수를 밀어내는 것을 막기 위해</td></tr>
         </tbody>
-      </table></div>
+      </table></div></div>
       <p>여기에 한 가지 태도가 더 있다. 되돌릴 수 없는 쓰기 전에는 스냅샷을 남기고, <strong>스냅샷 자체가 실패하면 그 작업을 하지 않는다.</strong> 백업이 안 되면 작업도 안 한다는 fail-closed 원칙이다. 또 이 도구는 로컬 파일만 다룬다. 네트워크로 나가는 것은 앱 업데이트 확인뿐이다.</p>
 
       <h3>⑧ 172개 자동 검증과 실데이터 실측</h3>
       <p>테스트는 여섯 개 스크립트, 합계 172항목이다. 마지막 줄에 <code>FAILS: []</code>가 나오면 통과다.</p>
-      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table>
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
         <thead><tr><th>스크립트</th><th>항목</th><th>무엇을 보는가</th></tr></thead>
         <tbody>
           <tr><td><code>t_engine.py</code></td><td>57</td><td>연결·백업·복원·충돌 판정·종류 필터·연결 대상 판정·보조 기록</td></tr>
@@ -455,9 +471,9 @@
           <tr><td><code>t_real_backup.py</code></td><td>17</td><td>실사용 데이터로 진짜 백업(읽기는 실데이터, 쓰기는 임시 폴더만)</td></tr>
           <tr><td><code>t_real_ui_speed.py</code></td><td>9</td><td>실사용 데이터로 선택 창 열기 속도(프리즈 회귀)</td></tr>
         </tbody>
-      </table></div>
+      </table></div></div>
       <p>격리 테스트는 import 전에 환경변수를, import 후에는 각 모듈이 들고 있는 경로 상수를 전부 임시 폴더로 돌려놓고 <code>assert</code>로 확인한 다음에야 돈다. 실데이터 테스트는 읽기만 하고, 백업은 임시 폴더로만 내보내며, 복원은 절대 하지 않는다. 실사용 데이터로 진짜 백업을 돌린 결과는 이랬다.</p>
-      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table>
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
         <thead><tr><th>항목</th><th>값</th></tr></thead>
         <tbody>
           <tr><td>대상</td><td>대화 49개 · Cowork 20개 · 보조 기록 2,018개</td></tr>
@@ -467,7 +483,7 @@
           <tr><td>계정 폴더 변화</td><td>파일 추가·삭제 0</td></tr>
           <tr><td>대화 선택 창 열기</td><td>1,015개 기준 28초 이상 → 0.41초</td></tr>
         </tbody>
-      </table></div>
+      </table></div></div>
 
       <span class="chapter-label">Chapter 5. 활용</span>
       <h2>이럴 때 쓴다</h2>
@@ -546,7 +562,7 @@ python main.py</pre>
       <span class="chapter-label">Chapter 7. 동작 원리 심화</span>
       <h2>왜 이게 되는가 — Cowork와 Code의 비대칭</h2>
       <p>개발 초기에 가장 헷갈렸던 것은 Cowork(에이전트 모드) 작업은 폴더째 복사하면 다른 계정에서도 잘 열리는데, 왜 Code 세션만 안 되느냐였다. 답은 두 트리의 구조가 비대칭이라는 데 있었다.</p>
-      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><table>
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
         <thead><tr><th>항목</th><th>Cowork</th><th>Code</th></tr></thead>
         <tbody>
           <tr><td>등록 파일 위치</td><td>계정 폴더 안</td><td>계정 폴더 안</td></tr>
@@ -556,7 +572,7 @@ python main.py</pre>
           <tr><td>옮길 때 처리</td><td>두 필드만 치환해서 쓰기</td><td>바이트 그대로 복사</td></tr>
           <tr><td>복사량</td><td>큼(작업 산출물 전체)</td><td>작음(수 KB)</td></tr>
         </tbody>
-      </table></div>
+      </table></div></div>
       <p>Cowork는 콘텐츠가 계정 폴더 안에 자족적으로 들어 있어서 폴더를 통째로 복사하면 된다. 직관과 결과가 일치한다. Code는 직관대로 하면 둘 중 하나로 빗나간다. <code>.jsonl</code>만 복사하면 등록 파일이 없어 사이드바에 아예 안 뜨고, 등록 파일을 손으로 만들어 넣으면 뜨긴 뜨는데 필드가 모자라 깨진 채로 뜬다. 어렵다기보다 <strong>직관이 잘못 인도하는</strong> 구조였다.</p>
       <p>전사를 찾는 방식도 확인했다. 앱은 <code>projects\</code> 아래 모든 하위 폴더를 훑어 <code style="overflow-wrap:anywhere;">&lt;cliSessionId&gt;.jsonl</code>이라는 <em>파일명</em>을 찾는다. 등록 파일의 작업 폴더 값과 전사가 실제로 들어 있는 폴더명이 달라도 상관없다. 그러니 전사를 옮길 때 폴더 구조를 똑같이 재현할 필요가 없다. 단, 작업 폴더 값 자체는 신뢰 검사와 화면 표시에 쓰이고, 비어 있으면 앱이 그 등록 파일을 조용히 건너뛰므로 절대 비워 두면 안 된다.</p>
 
@@ -664,18 +680,45 @@ python main.py</pre>
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
         <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/windows11-classic-context-menu/" class="post-card fade-up"><div class="thumb"><div class="ph fill-5 fill-grid "></div><span class="cat-pill dark">Dev · 노트</span><span class="num">B10</span></div><span class="cat dark">Windows</span><h3>윈도우11 우클릭 시 “추가옵션보기”를 기본으로 설정하기</h3><p>윈도우11의 간소화된 우클릭 메뉴 대신 예전 전체 메뉴(추가 옵션 보기)가 바로 뜨도록 레지스트리를 등록하는 명령어와, 원래대로 되돌리는 명령어.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">1분 읽기</span></div></a><a href="../../articles/git-submodule-branch-not-applied/" class="post-card fade-up"><div class="thumb"><div class="ph fill-3 fill-grid "></div><span class="cat-pill dark">Dev · 노트</span><span class="num">B09</span></div><span class="cat dark">Git</span><h3>(Git Error) Git submodule branch 적용불가 문제</h3><p>.gitmodules에 branch를 지정해도 서브모듈에 적용되지 않을 때, git config로 강제 적용하고 확인한 뒤 git submodule update --remote로 업데이트하는 순서.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">1분 읽기</span></div></a></div>
       </div>
-      <nav class="post-nav no-print" id="postNav" data-prerendered="1"><a class="pn" href="../../articles/windows11-classic-context-menu/"><span class="pn-dir">‹ 이전 글</span><span class="pn-t">윈도우11 우클릭 “추가옵션보기” 기본 설정</span></a><a class="pn pn-list" href="../../articles.html?cat=blog">목록</a><span class="pn pn-right empty"><span class="pn-dir">다음 글 ›</span><span class="pn-t">없음</span></span></nav>
+      
     </div>
 </article>
-
 <div class="print-footer">Daeseung Park · D. PARK Journal — 클로드 코드세션 스위처: 계정을 바꿔도 대화는 그대로다</div>
+      <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/windows11-classic-context-menu/index.html"><span class="rd-pg-k">이전 글 · 블로그 · 10 / 11</span><span class="rd-pg-t">윈도우11 우클릭 시 “추가옵션보기”를 기본으로 설정하기</span></a><a class="rd-pg-book" href="../../articles.html?cat=blog">블로그 목록</a><span class="rd-pg next is-end"><span class="rd-pg-k">목록의 끝</span><span class="rd-pg-t">마지막 글</span></span></nav>
+    </div>
+    <aside class="rd-aside" aria-label="글 정보">
+      <section><h2>이 글</h2><dl class="rd-info"><div><dt>위치</dt><dd>블로그 · 11 / 11</dd></div><div><dt>분류</dt><dd>Dev · 노트</dd></div><div><dt>게재</dt><dd>2026.09.30</dd></div><div><dt>분량</dt><dd>18분 읽기</dd></div></dl></section>
+      
+    </aside>
+  </div>
+  <div class="rd-resume" id="rdResume" hidden></div>
+</main>
+<div class="rd-panel" id="rdPanel" role="dialog" aria-modal="false" aria-labelledby="rdPanelH" hidden>
+  <div class="rd-panel-h"><h2 id="rdPanelH">읽기 설정</h2><button type="button" class="ibtn sm" data-rd-close aria-label="설정 닫기"><span aria-hidden="true">✕</span></button></div>
+  <div class="rd-opt"><p>글자 크기</p><div class="rd-seg" data-rd="size"><button type="button" data-v="1">가</button><button type="button" data-v="2">가</button><button type="button" data-v="3">가</button><button type="button" data-v="4">가</button><button type="button" data-v="5">가</button></div></div>
+  <div class="rd-opt"><p>줄 간격</p><div class="rd-seg" data-rd="lh"><button type="button" data-v="tight">좁게</button><button type="button" data-v="normal">보통</button><button type="button" data-v="loose">넓게</button></div></div>
+  <div class="rd-opt"><p>서체</p><div class="rd-seg" data-rd="font"><button type="button" data-v="serif" class="f-serif">명조</button><button type="button" data-v="sans" class="f-sans">고딕</button></div></div>
+  <div class="rd-opt"><p>지면</p><div class="rd-seg" data-rd="paper"><button type="button" data-v="white">흰 종이</button><button type="button" data-v="paper">미색 종이</button><button type="button" data-v="dark">어둡게</button></div></div>
+  <div class="rd-opt"><p>본문 폭</p><div class="rd-seg" data-rd="width"><button type="button" data-v="narrow">좁게</button><button type="button" data-v="normal">보통</button></div></div>
+  <p class="rd-panel-note">설정은 이 브라우저에 저장 · 키보드 ← → 로 이전 글·다음 글, Esc로 닫기</p>
+</div>
+<link rel="prev" href="../../articles/windows11-classic-context-menu/index.html">
 
-<footer class="site-footer no-print" id="contact" data-prerendered="1"><div class="container-x"><div class="footer-grid"><div><div class="footer-brand">D. PARK</div><p style="max-width:34ch;">AI &amp; Software Systems Engineer · KAIST</p><div class="social" style="margin-top:16px;"><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener" aria-label="ORCID">iD</a><a href="mailto:dspark@daeseungpark.com" aria-label="Email">@</a></div></div><div><h6>둘러보기</h6><ul><li><a href="../../index.html">Home</a></li><li><a href="../../profile.html">Profile</a></li><li><a href="../../articles.html">Articles</a></li><li><a href="../../research.html">Research</a></li><li><a href="../../notices.html">Notice</a></li></ul></div><div><h6>기고문</h6><ul class="ft-arts"><li><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a></li><li><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a></li><li><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a></li><li><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a></li><li><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게</a></li></ul></div><div><h6>Contact</h6><ul><li><a href="mailto:dspark@daeseungpark.com">dspark@daeseungpark.com</a></li><li><a href="mailto:dspark@kaist.ac.kr">dspark@kaist.ac.kr</a></li><li><a href="tel:+821064547777">Phone (KR) +82 10 6454 7777</a></li><li><a href="tel:+16574109449">Phone (US) +1 657 410 9449</a></li><li>KAIST, Daejeon, Korea</li></ul></div></div><div class="footer-bottom"><span>© 2026 Daeseung Park. All rights reserved.</span><span>Designed &amp; built as a personal journal for Daeseung Park.</span></div></div></footer>
 
-<div class="mobile-nav" id="mobileNav" data-prerendered="1"><button class="icon-btn close" id="navClose" aria-label="닫기">✕</button><a href="../../index.html">Home</a><a href="../../profile.html">Profile</a><a href="../../articles.html">Articles</a><a href="../../portfolio.html">Portfolio</a><a href="../../works.html">Publications</a><a href="../../research.html">Research</a><a href="../../activity.html">Activity</a><a href="../../profile.html#contact">Contact</a></div>
+<footer class="site-footer no-print" id="contact" data-prerendered="1"><div class="container-x"><div class="r8-foot-grid">
+<div class="r8-foot-brand"><a class="footer-brand" href="../../index.html">D<span class="dot">.</span> PARK<small>Journal</small></a><p>AI &amp; Software Systems Engineer · KAIST</p><p class="r8-foot-note">대형언어모델·시계열 예측·대화형 AI 연구와 생각을 기록하는 개인 저널</p><div class="social"><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener" aria-label="ORCID">iD</a><a href="mailto:dspark@daeseungpark.com" aria-label="Email">@</a></div></div>
+<nav aria-label="둘러보기"><h6>둘러보기</h6><ul class="r8-two"><li><a href="../../index.html">홈</a></li><li><a href="../../profile.html">프로필</a></li><li><a href="../../articles.html">기고문</a></li><li><a href="../../portfolio.html">포트폴리오</a></li><li><a href="../../works.html">논문·특허</a></li><li><a href="../../research.html">연구 과제</a></li><li><a href="../../activity.html">최근 활동</a></li><li><a href="../../notices.html">공지</a></li><li><a href="../../graph.html">연구 지도</a></li><li><a href="../../timeline.html">타임라인</a></li><li><a href="../../book.html">인공지능</a></li></ul></nav>
+<div><h6>최근 기고</h6><ul class="ft-arts"><li><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a></li><li><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a></li><li><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a></li><li><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a></li><li><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게</a></li></ul></div>
+<div><h6>연락처</h6><ul><li><a href="mailto:dspark@daeseungpark.com">dspark@daeseungpark.com</a></li><li><a href="mailto:dspark@kaist.ac.kr">dspark@kaist.ac.kr</a></li><li>KAIST, Daejeon, Korea</li></ul></div>
+</div><div class="footer-bottom"><span>© 2026 Daeseung Park. All rights reserved.</span><span>Designed &amp; built as a personal journal for Daeseung Park.</span><a href="#top">맨 위로 ↑</a></div></div></footer>
+
+<div class="mobile-nav" id="mobileNav" data-prerendered="1"><button class="icon-btn close" id="navClose" aria-label="닫기">✕</button><a href="../../index.html">홈</a><a href="../../profile.html">프로필</a><a href="../../articles.html">기고문</a><a href="../../portfolio.html">포트폴리오</a><a href="../../works.html">논문·특허</a><a href="../../research.html">연구 과제</a><a href="../../activity.html">최근 활동</a><a href="../../profile.html#contact">연락처</a><span class="m-sep" aria-hidden="true"></span><a href="../../graph.html">연구 지도</a><a href="../../timeline.html">타임라인</a><a href="../../book.html">인공지능</a></div>
 
 
 
-<script src="../../assets/js/main.js?v=198fef21"></script>
+<script src="../../assets/js/main.js?v=50578064"></script>
+<script src="../../assets/js/r8.js?v=3d8fc095" defer></script>
+<script src="../../assets/js/reader.js?v=bacff430"></script>
+<script src="../../assets/js/ai-assist.js?v=ad937996" data-css="../../assets/css/ai-assist.css?v=e4cfb969" defer></script>
 </body>
 </html>

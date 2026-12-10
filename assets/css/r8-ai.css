@@ -1,0 +1,81 @@
+/* =========================================================
+   R8 · 인공지능 책(「AI 파노라마」) 장 지면 — 원고 문서 CSS(ai-doc.css, .lds 범위) 위에 얹는 맞춤 층 (2026-12-10)
+   · 원고 HTML은 그대로, 색·글꼴·크기만 R8 읽기 지면에 맞춤
+   · 원고 토큰(--bg, --fg, --link …)을 R8 토큰으로 이어 줌 → 밝게·어둡게·미색 종이 설정을 그대로 따름
+   · 글자 크기·줄 간격·서체(읽기 설정)는 .ai-doc 글자에 em으로 걸림
+   ========================================================= */
+/* R8 토큰을 다른 이름으로 받아 둠(.lds 안에서 원고 토큰이 같은 이름을 덮기 때문) */
+.rd-doc { --r8-bg: var(--bg); --r8-ink: var(--ink); --r8-ink-soft: var(--ink-soft); --r8-muted: var(--muted); --r8-line: var(--line); --r8-line2: var(--line2); --r8-surface: var(--surface); --r8-surface2: var(--surface-2); --r8-accent: var(--accent); --r8-accent-ink: var(--accent-ink); }
+.rd-doc .lds.ai-doc {
+  --bg: var(--r8-bg); --bg-elev: var(--r8-bg); --bg-soft: var(--r8-surface); --bg-code: var(--r8-surface);
+  --fg: var(--r8-ink); --fg-muted: var(--r8-muted);
+  --border: var(--r8-line); --border-strong: var(--r8-line2); --grid: var(--r8-line);
+  --accent: var(--r8-accent); --accent-soft: color-mix(in srgb, var(--r8-accent) 9%, var(--r8-bg));
+  --info: var(--r8-accent); --info-soft: color-mix(in srgb, var(--r8-accent) 9%, var(--r8-bg)); --info-ink: var(--r8-accent-ink);
+  --link: var(--r8-accent-ink); --link-visited: var(--r8-accent-ink); --focus: var(--r8-accent); --lvl-ms: var(--r8-accent);
+  --font: var(--rd-font);
+  margin: 0; background: transparent; color: var(--fg);
+  font-family: var(--rd-font); font-size: 1em; line-height: var(--rd-lh);
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+.rd-doc .ai-doc .doc-main { max-width: none; }
+/* 머리: 부 · 원고 제목 · 배지 */
+.rd-doc .ai-head { margin: 0 0 2em; padding-bottom: 1.4em; border-bottom: 1px solid var(--line); }
+.rd-doc .ai-kick { margin: 0 0 .9em; font: 800 11.5px/1.4 var(--sans); letter-spacing: .12em; color: var(--accent-ink); }
+.rd-doc .ai-doc h1.doc-title { margin: 0 0 .7em; font-family: var(--rd-font); font-size: 2.1em; font-weight: 700; line-height: 1.28; letter-spacing: -.025em; color: var(--fg); text-wrap: pretty; }
+.rd-doc .ai-doc .badges { font-family: var(--sans); }
+.rd-doc .ai-doc .badge { font-size: 12px; }
+.rd-doc .ai-doc .badges li:has(> .badge-tag), .rd-doc .ai-doc .badge-tag { display: none; } /* 학습센터 태그(# ai-history …)는 숨김 (2026-12-10) */
+.rd-doc .ai-doc + .rd-pager, .rd-doc .ai-doc ~ .rd-pager { margin-top: 3em; }
+/* 본문 제목 위계 — R8 읽기 지면과 같은 비율(em: 읽기 설정 글자 크기를 따름) */
+.rd-doc .ai-doc h2 { font-family: var(--rd-font); font-size: 1.5em; line-height: 1.38; letter-spacing: -.02em; text-wrap: pretty; }
+.rd-doc .ai-doc .blk-section > h2 { margin-top: 2.2em; margin-bottom: .8em; padding-bottom: .35em; }
+.rd-doc .ai-doc .blk-section:first-child > h2 { margin-top: 0; }
+.rd-doc .ai-doc h3 { margin-top: 1.8em; margin-bottom: .6em; font-family: var(--rd-font); font-size: 1.2em; line-height: 1.45; }
+.rd-doc .ai-doc h4 { font-family: var(--sans); font-size: .95em; }
+.rd-doc .ai-doc p, .rd-doc .ai-doc li { line-height: var(--rd-lh); }
+.rd-doc .ai-doc .pack-nav h2, .rd-doc .ai-doc .doc-nav-links h2, .rd-doc .ai-doc .pack-objectives h2 { font-family: var(--sans); font-size: 13px; letter-spacing: .04em; margin-top: 0; }
+.rd-doc .ai-doc .pack-nav, .rd-doc .ai-doc .doc-nav-links, .rd-doc .ai-doc .pack-objectives { font-family: var(--sans); font-size: .86em; line-height: 1.7; }
+.rd-doc .ai-doc .pack-nav li, .rd-doc .ai-doc .doc-nav-links li, .rd-doc .ai-doc .pack-objectives li { line-height: 1.7; }
+/* 표·그림·상자 — 글자는 고딕, 크기는 em */
+.rd-doc .ai-doc table { font-family: var(--sans); font-size: .82em; line-height: 1.6; }
+.rd-doc .ai-doc table td, .rd-doc .ai-doc table th { line-height: 1.6; }
+.rd-doc .ai-doc figure.fig { border-radius: 12px; }
+.rd-doc .ai-doc figure.fig > figcaption { font-family: var(--sans); font-size: .76em; line-height: 1.65; }
+.rd-doc .ai-doc .blk-note, .rd-doc .ai-doc .lvl-band, .rd-doc .ai-doc .blk-check, .rd-doc .ai-doc .blk-glossary, .rd-doc .ai-doc .kpi, .rd-doc .ai-doc .vtl, .rd-doc .ai-doc .blk-refs, .rd-doc .ai-doc .fig-src { font-family: var(--sans); }
+.rd-doc .ai-doc .blk-note, .rd-doc .ai-doc .lvl-band, .rd-doc .ai-doc .blk-check, .rd-doc .ai-doc .blk-glossary { font-size: .9em; }
+.rd-doc .ai-doc .blk-note p, .rd-doc .ai-doc .blk-note li, .rd-doc .ai-doc .lvl-band p, .rd-doc .ai-doc .lvl-band li { line-height: 1.8; }
+.rd-doc .ai-doc .blk-refs { font-size: .8em; }
+.rd-doc .ai-doc .blk-refs li { line-height: 1.7; }
+.rd-doc .ai-doc .vtl { font-size: .9em; }
+.rd-doc .ai-doc .vtl li { line-height: 1.65; }
+.rd-doc .ai-doc .ai-foot { margin-top: 2.6em; padding-top: 1em; border-top: 1px solid var(--line); font: 12.5px/1.7 var(--sans); color: var(--muted); }
+.rd-doc .ai-doc .ai-foot p { margin: .15em 0; }
+/* 문서의 위치 고정 연표 머리(sticky)는 R8 머리·읽기 막대 아래에 붙게 */
+.rd-doc .ai-doc { --header-h: calc(var(--head-h) + 46px); }
+.rd-doc .ai-doc .anc, .rd-doc .ai-doc [id] { scroll-margin-top: calc(var(--head-h) + 64px); }
+/* 그림 확대: 원고 인라인 SVG */
+.rd-doc .ai-doc figure.fig > svg.rd-zoom { cursor: zoom-in; }
+.rd-doc .ai-doc figure.fig > svg.rd-zoom:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+/* 좁은 화면 */
+@media (max-width: 640px) {
+  .rd-doc .ai-doc h1.doc-title { font-size: 1.7em; }
+  .rd-doc .ai-doc .pack-nav ol { columns: 1; }
+}
+/* 출처 카드(원고 스크립트가 body 끝에 붙임) — R8 색 */
+body > .ref-tip { --bg-elev: var(--bg); --fg: var(--ink); --fg-muted: var(--muted); --border: var(--line); --border-strong: var(--line2); --info-ink: var(--accent-ink); --link: var(--accent-ink); --radius: 10px; font-family: var(--sans); font-size: 13px; line-height: 1.6; }
+/* 영문판: 한국어 제공 안내 */
+.rd-doc .ai-doc + .ko-notice, .rd-doc .ai-head + .ko-notice { margin: -1em 0 2em; }
+/* 인쇄: R8 머리·막대·레일은 r8-read.css가 숨김 */
+@media print { .rd-doc .ai-doc { font-size: 11pt; } }
+
+/* 확대 창 안의 SVG(공용 라이트박스) — 원고 그림 색 토큰을 그대로 쓰도록 같은 범위 안에서 그림 */
+.r8lb-svgbox { display: flex; justify-content: center; align-items: center; border-radius: 8px; background: var(--bg); padding: 14px; box-shadow: 0 20px 60px -20px rgba(0,0,0,.7); overflow: hidden; }
+.r8lb-svgbox[hidden] { display: none; }
+.r8lb-svgbox > .lds { display: block; width: 100%; height: 100%; line-height: 1.4; }
+.r8lb-svgbox svg { display: block; width: 100%; height: 100%; max-width: none; font-family: var(--sans); }
+.r8lb-svgbox > .rd-doc { display: block; width: 100%; height: 100%; font-size: 16px; }
+.r8lb-svgbox .lds.ai-doc { height: 100%; }
+
+/* 학습팩 차례: 장 제목에 이미 번호(0.~19.)가 있어 목록 번호가 겹쳐 보임 → 목록 번호만 숨김(글자는 원문 그대로) */
+.lds .pack-nav ol { list-style: none; padding-left: 0; }

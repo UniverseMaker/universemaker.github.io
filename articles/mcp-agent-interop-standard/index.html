@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="light" data-prerendered="1">
+<html lang="ko" data-prerendered="1" data-r8="1">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,17 +26,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"AI의 HTTP가 된 프로토콜: MCP와 에이전트 상호운용성 표준 전쟁","author":{"@type":"Person","name":"박대승","alternateName":"Daeseung Park"},"publisher":{"@type":"Organization","name":"D. PARK Journal"},"image":"https://daeseungpark.com/articles/mcp-agent-interop-standard/images/cover.png","mainEntityOfPage":"https://daeseungpark.com/articles/mcp-agent-interop-standard/","inLanguage":"ko","datePublished":"2026-07-18"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+KR:wght@400;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="../../assets/css/style.css?v=2f2a6222">
+<link rel="stylesheet" href="../../assets/css/style.css?v=723f4fcc">
 <link rel="stylesheet" href="../../assets/css/article.css?v=c9e013b8">
+<link rel="stylesheet" href="../../assets/css/r8.css?v=7485f922">
+<link rel="stylesheet" href="../../assets/css/r8-read.css?v=185316df">
+<script>try{var r=JSON.parse(localStorage.getItem('r8-reader')||'{}'),d=document.documentElement;['size','lh','font','paper','width'].forEach(function(k){if(r[k])d.setAttribute('data-rd-'+k,r[k])})}catch(e){}</script>
 </head>
-<body data-base="../../">
-<div class="progress-bar" id="progress"></div>
+<body data-base="../../" id="top" class="rd-body" data-header-width="narrow" style="--page-max:var(--rd-trio)">
 <div class="topbar no-print">
   <div class="container-x">
     <span class="tb-date" id="today">—</span>
-    <div class="tb-links" data-prerendered="1"><a href="https://portal.daeseungpark.com" target="_blank" rel="noopener">Portal</a><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener">GitHub</a><a href="https://scholar.google.com/citations?hl=ko&amp;user=qVom0QUAAAAJ" target="_blank" rel="noopener">Scholar</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener">ORCID</a><a href="https://hub.docker.com/u/daeseungpark" target="_blank" rel="noopener">Docker</a><a href="https://codespectrum.net" target="_blank" rel="noopener">Blog</a><a href="../../profile.html#contact">Contact</a><a href="../../notices.html">Notice</a><a href="/en/articles/mcp-agent-interop-standard/" class="tb-lang-link" aria-label="Language">English</a></div>
+    <div class="tb-links" data-prerendered="1"><a href="https://portal.daeseungpark.com" target="_blank" rel="noopener">Portal</a><a href="https://research.daeseungpark.com" target="_blank" rel="noopener">R&amp;D Calls</a><a href="https://paper.daeseungpark.com/" target="_blank" rel="noopener">Paper Compass</a><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener">GitHub</a><a href="https://scholar.google.com/citations?hl=ko&amp;user=qVom0QUAAAAJ" target="_blank" rel="noopener">Scholar</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener">ORCID</a><a href="https://hub.docker.com/u/daeseungpark" target="_blank" rel="noopener">Docker</a><a href="https://codespectrum.net" target="_blank" rel="noopener">Blog</a><a href="../../profile.html#contact">Contact</a><a href="../../notices.html">Notice</a><a href="../../en/articles/mcp-agent-interop-standard/" class="tb-lang-link" aria-label="Language">English</a></div>
   </div>
 </div>
 
@@ -44,10 +46,9 @@
 <header class="site-header no-print">
   <div class="container-x nav-row">
     <a href="../../index.html" class="brand">D<span class="dot">.</span> PARK <small>Journal</small></a>
-    <nav class="main-nav" data-prerendered="1"><a href="../../index.html">Home</a><a href="../../profile.html">Profile</a><a href="../../articles.html">Articles</a><a href="../../portfolio.html">Portfolio</a><a href="../../works.html">Publications</a><a href="../../research.html">Research</a><a href="../../activity.html">Activity</a><a href="../../profile.html#contact">Contact</a></nav>
+    <nav class="main-nav" data-prerendered="1" aria-label="주 메뉴"><a href="../../index.html">홈</a><a href="../../profile.html">프로필</a><a href="../../articles.html" class="active" aria-current="page">기고문</a><a href="../../portfolio.html">포트폴리오</a><a href="../../works.html">논문·특허</a><a href="../../research.html">연구 과제</a><a href="../../activity.html">최근 활동</a><a href="../../profile.html#contact">연락처</a><span class="nav-sep" aria-hidden="true"></span><a href="../../graph.html">연구 지도</a><a href="../../timeline.html">타임라인</a><a href="../../book.html">인공지능</a></nav>
     <div class="nav-actions">
       <button class="icon-btn" id="themeToggle" aria-label="테마 전환"><span id="themeIcon">☾</span></button>
-      <button class="print-cta" id="printBtn">🖶 인쇄 / PDF</button>
       <button class="icon-btn nav-toggle" id="navToggle" aria-label="메뉴">≡</button>
     </div>
   </div>
@@ -60,6 +61,21 @@
   </div>
 </div>
 
+<div class="rd-progress" aria-hidden="true"><i id="rdProgress"></i></div>
+<main id="main" class="rd" data-kind="articles" data-slug="mcp-agent-interop-standard" data-chapter="기고문 · 17 / 23" data-title="AI의 HTTP가 된 프로토콜: MCP와 상호운용성 표준 전쟁">
+  <div class="rd-bar">
+    <div class="wrap rd-bar-in">
+      <a class="rd-bk" href="../../articles.html"><span aria-hidden="true">≣</span> 기고문 목록</a>
+      <p class="rd-pos"><b>기고문</b> · 17 / 23</p>
+      <span class="rd-sp"></span>
+      <button type="button" class="rd-btn" id="rdTocBtn" aria-controls="rdToc" aria-expanded="false">목차</button>
+      <button type="button" class="rd-btn" id="rdPrint">인쇄</button>
+      <button type="button" class="rd-btn" id="rdSetBtn" aria-controls="rdPanel" aria-expanded="false">가<small>가</small> 읽기 설정</button>
+    </div>
+  </div>
+  <div class="wrap rd-grid">
+    <nav class="rd-toc" id="rdToc" aria-label="이 글의 차례"><p class="rd-toc-h">이 글의 차례</p><ol></ol><a class="rd-toc-book" href="../../articles.html">기고문 목록 <span aria-hidden="true">→</span></a></nav>
+    <div class="rd-doc">
 <article data-article-id="17">
   <div class="article-wrap">
     <!-- Masthead -->
@@ -210,7 +226,7 @@
 
       <p>이 긴장은 채택의 현실에서도 그대로 드러난다. 분석기관 가트너(Gartner)의 두 예측을 나란히 놓으면 그림이 선명해진다. 한편으로 가트너는 <strong>2026년 말까지 엔터프라이즈 앱의 40%가 태스크 특화 AI 에이전트를 탑재</strong>할 것으로 내다본다(2025년의 5% 미만에서 급증). 에이전트가 실험을 넘어 제품의 기본 기능으로 들어온다는 전망이다. 그런데 같은 기관이 다른 한편으로 <strong>2027년까지 에이전틱 AI 프로젝트의 40% 이상이 취소</strong>될 것이라고도 예측한다. 비용이 과다하고, 사업적 가치가 불명확하며, 위험 통제가 미흡하다는 이유에서다. 이 두 숫자는 모순이 아니라, 같은 물결의 앞면과 뒷면이다.</p>
 
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>구분</th><th>개별 커스텀 통합</th><th>MCP 표준 통합</th></tr></thead>
         <tbody>
           <tr><td>통합 복잡도</td><td>M×N (조합 폭발)</td><td>M+N (프로토콜로 수렴)</td></tr>
@@ -220,7 +236,7 @@
           <tr><td>거버넌스</td><td>각자 소유·비호환</td><td>중립 재단(AAIF)·폐기 유예 12개월</td></tr>
           <tr><td>핵심 위험</td><td>유지보수 부채</td><td>넓어진 공격면(인젝션·도구 오염)</td></tr>
         </tbody>
-      </table>
+      </table></div>
 
       <p>왜 이런 간극이 생기는가. 기술 채택의 초기에는 언제나 ‘할 수 있다’가 ‘해야 한다’를 앞지른다. 표준이 연결을 값싸게 만들자 많은 조직이 일단 에이전트를 붙여 보았지만, 정작 그 에이전트가 무엇을 대체하고 얼마의 가치를 만드는지는 뒤늦게야 따져 물었다. 파일럿은 화려했으나 운영으로 넘어가는 순간 비용·신뢰성·보안의 청구서가 날아왔다. 가트너가 취소를 예측하는 지점이 바로 여기다. 흥미로운 것은, 이 취소의 물결조차 표준의 실패가 아니라 <em>성숙의 과정</em>이라는 점이다. 걸러질 것이 걸러진 뒤 남는 것이 진짜 쓸모 있는 에이전트일 테니 말이다.</p>
 
@@ -266,18 +282,46 @@
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
         <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
-      <nav class="post-nav no-print" id="postNav" data-prerendered="1"><a class="pn" href="../../articles/ai-datacenter-power-crunch/"><span class="pn-dir">‹ 이전 글</span><span class="pn-t">AI의 진짜 한계는 전기다</span></a><a class="pn pn-list" href="../../articles.html">목록</a><a class="pn pn-right" href="../../articles/rag-architectures-hallucination/"><span class="pn-dir">다음 글 ›</span><span class="pn-t">검색이 지능을 구원하는 네 가지 방법 — Lexical·Semantic·Hybrid·Graph RAG와 환각의 해부</span></a></nav>
+      
     </div>
 </article>
-
 <div class="print-footer">Daeseung Park · D. PARK Journal — AI의 HTTP가 된 프로토콜: MCP와 에이전트 상호운용성 표준 전쟁</div>
+      <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/ai-datacenter-power-crunch/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 16 / 23</span><span class="rd-pg-t">AI의 진짜 한계는 전기다</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/rag-architectures-hallucination/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 18 / 23</span><span class="rd-pg-t">검색이 지능을 구원하는 네 가지 방법 — Lexical·Semantic·Hybrid·Graph RAG와 환각의 해부</span></a></nav>
+    </div>
+    <aside class="rd-aside" aria-label="글 정보">
+      <section><h2>이 글</h2><dl class="rd-info"><div><dt>위치</dt><dd>기고문 · 17 / 23</dd></div><div><dt>분류</dt><dd>AI · 기술해설</dd></div><div><dt>게재</dt><dd>2026.07.18</dd></div><div><dt>분량</dt><dd>14분 읽기</dd></div></dl></section>
+      <section><div class="rd-aside-h"><h2>관계망에서</h2><a href="../../graph.html#node=article%3Amcp-agent-interop-standard">연구 지도 →</a></div><ul class="rel-list"><li><a href="../../graph.html#node=field%3Allm"><span class="k t-field">연구 분야</span><span class="t">생성형 AI·LLM</span></a></li></ul></section>
+    </aside>
+  </div>
+  <div class="rd-resume" id="rdResume" hidden></div>
+</main>
+<div class="rd-panel" id="rdPanel" role="dialog" aria-modal="false" aria-labelledby="rdPanelH" hidden>
+  <div class="rd-panel-h"><h2 id="rdPanelH">읽기 설정</h2><button type="button" class="ibtn sm" data-rd-close aria-label="설정 닫기"><span aria-hidden="true">✕</span></button></div>
+  <div class="rd-opt"><p>글자 크기</p><div class="rd-seg" data-rd="size"><button type="button" data-v="1">가</button><button type="button" data-v="2">가</button><button type="button" data-v="3">가</button><button type="button" data-v="4">가</button><button type="button" data-v="5">가</button></div></div>
+  <div class="rd-opt"><p>줄 간격</p><div class="rd-seg" data-rd="lh"><button type="button" data-v="tight">좁게</button><button type="button" data-v="normal">보통</button><button type="button" data-v="loose">넓게</button></div></div>
+  <div class="rd-opt"><p>서체</p><div class="rd-seg" data-rd="font"><button type="button" data-v="serif" class="f-serif">명조</button><button type="button" data-v="sans" class="f-sans">고딕</button></div></div>
+  <div class="rd-opt"><p>지면</p><div class="rd-seg" data-rd="paper"><button type="button" data-v="white">흰 종이</button><button type="button" data-v="paper">미색 종이</button><button type="button" data-v="dark">어둡게</button></div></div>
+  <div class="rd-opt"><p>본문 폭</p><div class="rd-seg" data-rd="width"><button type="button" data-v="narrow">좁게</button><button type="button" data-v="normal">보통</button></div></div>
+  <p class="rd-panel-note">설정은 이 브라우저에 저장 · 키보드 ← → 로 이전 글·다음 글, Esc로 닫기</p>
+</div>
+<link rel="prev" href="../../articles/ai-datacenter-power-crunch/index.html">
+<link rel="next" href="../../articles/rag-architectures-hallucination/index.html">
 
-<footer class="site-footer no-print" id="contact" data-prerendered="1"><div class="container-x"><div class="footer-grid"><div><div class="footer-brand">D. PARK</div><p style="max-width:34ch;">AI &amp; Software Systems Engineer · KAIST</p><div class="social" style="margin-top:16px;"><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener" aria-label="ORCID">iD</a><a href="mailto:dspark@daeseungpark.com" aria-label="Email">@</a></div></div><div><h6>둘러보기</h6><ul><li><a href="../../index.html">Home</a></li><li><a href="../../profile.html">Profile</a></li><li><a href="../../articles.html">Articles</a></li><li><a href="../../research.html">Research</a></li><li><a href="../../notices.html">Notice</a></li></ul></div><div><h6>기고문</h6><ul class="ft-arts"><li><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a></li><li><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a></li><li><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a></li><li><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a></li><li><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게</a></li></ul></div><div><h6>Contact</h6><ul><li><a href="mailto:dspark@daeseungpark.com">dspark@daeseungpark.com</a></li><li><a href="mailto:dspark@kaist.ac.kr">dspark@kaist.ac.kr</a></li><li><a href="tel:+821064547777">Phone (KR) +82 10 6454 7777</a></li><li><a href="tel:+16574109449">Phone (US) +1 657 410 9449</a></li><li>KAIST, Daejeon, Korea</li></ul></div></div><div class="footer-bottom"><span>© 2026 Daeseung Park. All rights reserved.</span><span>Designed &amp; built as a personal journal for Daeseung Park.</span></div></div></footer>
 
-<div class="mobile-nav" id="mobileNav" data-prerendered="1"><button class="icon-btn close" id="navClose" aria-label="닫기">✕</button><a href="../../index.html">Home</a><a href="../../profile.html">Profile</a><a href="../../articles.html">Articles</a><a href="../../portfolio.html">Portfolio</a><a href="../../works.html">Publications</a><a href="../../research.html">Research</a><a href="../../activity.html">Activity</a><a href="../../profile.html#contact">Contact</a></div>
+<footer class="site-footer no-print" id="contact" data-prerendered="1"><div class="container-x"><div class="r8-foot-grid">
+<div class="r8-foot-brand"><a class="footer-brand" href="../../index.html">D<span class="dot">.</span> PARK<small>Journal</small></a><p>AI &amp; Software Systems Engineer · KAIST</p><p class="r8-foot-note">대형언어모델·시계열 예측·대화형 AI 연구와 생각을 기록하는 개인 저널</p><div class="social"><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener" aria-label="ORCID">iD</a><a href="mailto:dspark@daeseungpark.com" aria-label="Email">@</a></div></div>
+<nav aria-label="둘러보기"><h6>둘러보기</h6><ul class="r8-two"><li><a href="../../index.html">홈</a></li><li><a href="../../profile.html">프로필</a></li><li><a href="../../articles.html">기고문</a></li><li><a href="../../portfolio.html">포트폴리오</a></li><li><a href="../../works.html">논문·특허</a></li><li><a href="../../research.html">연구 과제</a></li><li><a href="../../activity.html">최근 활동</a></li><li><a href="../../notices.html">공지</a></li><li><a href="../../graph.html">연구 지도</a></li><li><a href="../../timeline.html">타임라인</a></li><li><a href="../../book.html">인공지능</a></li></ul></nav>
+<div><h6>최근 기고</h6><ul class="ft-arts"><li><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a></li><li><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a></li><li><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a></li><li><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a></li><li><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게</a></li></ul></div>
+<div><h6>연락처</h6><ul><li><a href="mailto:dspark@daeseungpark.com">dspark@daeseungpark.com</a></li><li><a href="mailto:dspark@kaist.ac.kr">dspark@kaist.ac.kr</a></li><li>KAIST, Daejeon, Korea</li></ul></div>
+</div><div class="footer-bottom"><span>© 2026 Daeseung Park. All rights reserved.</span><span>Designed &amp; built as a personal journal for Daeseung Park.</span><a href="#top">맨 위로 ↑</a></div></div></footer>
+
+<div class="mobile-nav" id="mobileNav" data-prerendered="1"><button class="icon-btn close" id="navClose" aria-label="닫기">✕</button><a href="../../index.html">홈</a><a href="../../profile.html">프로필</a><a href="../../articles.html">기고문</a><a href="../../portfolio.html">포트폴리오</a><a href="../../works.html">논문·특허</a><a href="../../research.html">연구 과제</a><a href="../../activity.html">최근 활동</a><a href="../../profile.html#contact">연락처</a><span class="m-sep" aria-hidden="true"></span><a href="../../graph.html">연구 지도</a><a href="../../timeline.html">타임라인</a><a href="../../book.html">인공지능</a></div>
 
 
 
-<script src="../../assets/js/main.js?v=198fef21"></script>
+<script src="../../assets/js/main.js?v=50578064"></script>
+<script src="../../assets/js/r8.js?v=3d8fc095" defer></script>
+<script src="../../assets/js/reader.js?v=bacff430"></script>
+<script src="../../assets/js/ai-assist.js?v=ad937996" data-css="../../assets/css/ai-assist.css?v=e4cfb969" defer></script>
 </body>
 </html>

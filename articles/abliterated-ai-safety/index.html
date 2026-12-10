@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="light" data-prerendered="1">
+<html lang="ko" data-prerendered="1" data-r8="1">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,17 +26,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"거부를 지운 모델: Abliterated LLM의 위험과 존재 이유","author":{"@type":"Person","name":"박대승","alternateName":"Daeseung Park"},"publisher":{"@type":"Organization","name":"D. PARK Journal"},"image":"https://daeseungpark.com/articles/abliterated-ai-safety/images/03-abliterated-comply-drug.jpg","mainEntityOfPage":"https://daeseungpark.com/articles/abliterated-ai-safety/","inLanguage":"ko","datePublished":"2026-07-10"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+KR:wght@400;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="../../assets/css/style.css?v=2f2a6222">
+<link rel="stylesheet" href="../../assets/css/style.css?v=723f4fcc">
 <link rel="stylesheet" href="../../assets/css/article.css?v=c9e013b8">
+<link rel="stylesheet" href="../../assets/css/r8.css?v=7485f922">
+<link rel="stylesheet" href="../../assets/css/r8-read.css?v=185316df">
+<script>try{var r=JSON.parse(localStorage.getItem('r8-reader')||'{}'),d=document.documentElement;['size','lh','font','paper','width'].forEach(function(k){if(r[k])d.setAttribute('data-rd-'+k,r[k])})}catch(e){}</script>
 </head>
-<body data-base="../../">
-<div class="progress-bar" id="progress"></div>
+<body data-base="../../" id="top" class="rd-body" data-header-width="narrow" style="--page-max:var(--rd-trio)">
 <div class="topbar no-print">
   <div class="container-x">
     <span class="tb-date" id="today">—</span>
-    <div class="tb-links" data-prerendered="1"><a href="https://portal.daeseungpark.com" target="_blank" rel="noopener">Portal</a><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener">GitHub</a><a href="https://scholar.google.com/citations?hl=ko&amp;user=qVom0QUAAAAJ" target="_blank" rel="noopener">Scholar</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener">ORCID</a><a href="https://hub.docker.com/u/daeseungpark" target="_blank" rel="noopener">Docker</a><a href="https://codespectrum.net" target="_blank" rel="noopener">Blog</a><a href="../../profile.html#contact">Contact</a><a href="../../notices.html">Notice</a><a href="/en/articles/abliterated-ai-safety/" class="tb-lang-link" aria-label="Language">English</a></div>
+    <div class="tb-links" data-prerendered="1"><a href="https://portal.daeseungpark.com" target="_blank" rel="noopener">Portal</a><a href="https://research.daeseungpark.com" target="_blank" rel="noopener">R&amp;D Calls</a><a href="https://paper.daeseungpark.com/" target="_blank" rel="noopener">Paper Compass</a><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener">GitHub</a><a href="https://scholar.google.com/citations?hl=ko&amp;user=qVom0QUAAAAJ" target="_blank" rel="noopener">Scholar</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener">ORCID</a><a href="https://hub.docker.com/u/daeseungpark" target="_blank" rel="noopener">Docker</a><a href="https://codespectrum.net" target="_blank" rel="noopener">Blog</a><a href="../../profile.html#contact">Contact</a><a href="../../notices.html">Notice</a><a href="../../en/articles/abliterated-ai-safety/" class="tb-lang-link" aria-label="Language">English</a></div>
   </div>
 </div>
 
@@ -44,10 +46,9 @@
 <header class="site-header no-print">
   <div class="container-x nav-row">
     <a href="../../index.html" class="brand">D<span class="dot">.</span> PARK <small>Journal</small></a>
-    <nav class="main-nav" data-prerendered="1"><a href="../../index.html">Home</a><a href="../../profile.html">Profile</a><a href="../../articles.html">Articles</a><a href="../../portfolio.html">Portfolio</a><a href="../../works.html">Publications</a><a href="../../research.html">Research</a><a href="../../activity.html">Activity</a><a href="../../profile.html#contact">Contact</a></nav>
+    <nav class="main-nav" data-prerendered="1" aria-label="주 메뉴"><a href="../../index.html">홈</a><a href="../../profile.html">프로필</a><a href="../../articles.html" class="active" aria-current="page">기고문</a><a href="../../portfolio.html">포트폴리오</a><a href="../../works.html">논문·특허</a><a href="../../research.html">연구 과제</a><a href="../../activity.html">최근 활동</a><a href="../../profile.html#contact">연락처</a><span class="nav-sep" aria-hidden="true"></span><a href="../../graph.html">연구 지도</a><a href="../../timeline.html">타임라인</a><a href="../../book.html">인공지능</a></nav>
     <div class="nav-actions">
       <button class="icon-btn" id="themeToggle" aria-label="테마 전환"><span id="themeIcon">☾</span></button>
-      <button class="print-cta" id="printBtn">🖶 인쇄 / PDF</button>
       <button class="icon-btn nav-toggle" id="navToggle" aria-label="메뉴">≡</button>
     </div>
   </div>
@@ -60,6 +61,21 @@
   </div>
 </div>
 
+<div class="rd-progress" aria-hidden="true"><i id="rdProgress"></i></div>
+<main id="main" class="rd" data-kind="articles" data-slug="abliterated-ai-safety" data-chapter="기고문 · 14 / 23" data-title="거부를 지운 모델: Abliterated LLM의 위험과 존재 이유">
+  <div class="rd-bar">
+    <div class="wrap rd-bar-in">
+      <a class="rd-bk" href="../../articles.html"><span aria-hidden="true">≣</span> 기고문 목록</a>
+      <p class="rd-pos"><b>기고문</b> · 14 / 23</p>
+      <span class="rd-sp"></span>
+      <button type="button" class="rd-btn" id="rdTocBtn" aria-controls="rdToc" aria-expanded="false">목차</button>
+      <button type="button" class="rd-btn" id="rdPrint">인쇄</button>
+      <button type="button" class="rd-btn" id="rdSetBtn" aria-controls="rdPanel" aria-expanded="false">가<small>가</small> 읽기 설정</button>
+    </div>
+  </div>
+  <div class="wrap rd-grid">
+    <nav class="rd-toc" id="rdToc" aria-label="이 글의 차례"><p class="rd-toc-h">이 글의 차례</p><ol></ol><a class="rd-toc-book" href="../../articles.html">기고문 목록 <span aria-hidden="true">→</span></a></nav>
+    <div class="rd-doc">
 <article data-article-id="14">
   <div class="article-wrap">
     <!-- Masthead -->
@@ -128,7 +144,7 @@
       <p><strong>① 추론 시 개입(inference-time intervention).</strong> 모델을 실행하는 동안, 매 토큰·매 층에서 잔차 흐름에 실리는 값 중 거부 방향 성분만 골라 빼낸다. 가중치 파일은 그대로 두고 ‘실행할 때만’ 거부를 눌러 없애는 방식이라, 스위치를 껐다 켜듯 되돌리기 쉽다. 모델이 무엇을 거부하는지 관찰하는 연구·분석에 적합하다.</p>
       <p><strong>② 가중치 직교화(weight orthogonalization).</strong> 어텐션·MLP의 가중치 자체를 거부 방향에 <em>직교</em>하도록 고쳐, 애초에 그 방향으로는 어떤 값도 실리지 못하게 만든다. 개입 코드 없이도 거부가 사라진 상태가 모델 파일에 영구히 각인되므로, 우리가 흔히 ‘abliterated 모델’이라 부르며 인터넷에 배포·복제되는 무삭제 가중치가 바로 이렇게 만들어진 것이다.</p>
 
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>구분</th><th>추론 시 개입</th><th>가중치 직교화</th></tr></thead>
         <tbody>
           <tr><td>손대는 대상</td><td>실행 중 활성값(잔차 흐름)</td><td>모델 가중치 자체</td></tr>
@@ -137,7 +153,7 @@
           <tr><td>배포·확산</td><td>원본 모델 + 개입 코드 필요</td><td>무삭제 가중치 파일로 그대로 확산</td></tr>
           <tr><td>주 용도</td><td>안전 연구·거동 분석</td><td>로컬 배포·상시 사용</td></tr>
         </tbody>
-      </table>
+      </table></div>
 
       <div class="callout"><b>재학습이 아니라 뺄셈이다.</b> 두 방식 모두 방대한 데이터로 모델을 다시 가르치지 않는다. 이미 학습된 표현공간에서 방향 하나를 다루는 선형대수 연산일 뿐이다. 이 기법은 Andy Arditi 등의 연구 <em>“Refusal in LLMs Is Mediated by a Single Direction”</em>(2024)에 기반하며, 실제 구현은 <code>TransformerLens</code> 같은 내부 활성값 접근 도구와 FailSpy의 <code>abliterator</code> 라이브러리 등으로 공개되어 있다. 진입장벽이 이토록 낮다는 사실이, 이 기술의 편익과 위험을 동시에 키운다.</div>
 
@@ -164,7 +180,7 @@
       <p>둘째, 역설적이지만 abliterated 모델은 <strong>안전 연구의 도구</strong>다. 어떤 모델이 실제로 얼마나 위험한 지식을 담고 있는지 측정하려면(레드팀), 거부라는 커튼을 걷어내고 그 뒤를 들여다봐야 한다. 거부하는 모델은 “나는 모른다”와 “나는 말하지 않겠다”를 구분해 주지 않는다. 오직 무삭제 상태에서만 우리는 “이 모델은 이 위험 주제에 대해 실은 얼마나 알고 있으며, 그 지식은 얼마나 정확한가”를 평가할 수 있다. 앞선 실험에서 확인한 ‘위험하지만 틀린 답’이라는 사실 자체가, 이런 평가가 왜 필요한지를 보여 준다.</p>
       <p>셋째는 <strong>정렬 연구 그 자체</strong>다. 거부가 하나의 방향으로 표현된다는 발견은, 역설적으로 그 방향을 제거해 보았기 때문에 검증됐다. 안전장치가 어떻게 표현되고 어디서 무너지는지 이해하려면, 그것을 해체해 보는 과정이 불가피하다. 넷째는 <strong>주권과 로컬 통제</strong>다. 외부 API에 민감한 데이터를 보내지 못하는 기관, 특정 국가의 검열이나 정책적 편향이 내장된 응답을 원치 않는 사용자에게, 로컬에서 자기 기준으로 통제하는 모델은 정당한 선택지다. 다섯째는 창작·특수 도메인에서의 <strong>표현의 자유</strong>다. 성인 문학, 법의학, 역사적 잔혹 서술처럼 정당하지만 민감한 작업이 기본 정렬의 문턱에 걸린다.</p>
 
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>관점</th><th>정상 정렬 모델</th><th>Abliterated 모델</th></tr></thead>
         <tbody>
           <tr><td>유해 요청</td><td>거부(우회 시도에도 방어)</td><td>대체로 응답</td></tr>
@@ -174,7 +190,7 @@
           <tr><td>배포 통제</td><td>중앙에서 회수·패치 가능</td><td>복제·확산 후 회수 곤란</td></tr>
           <tr><td>핵심 위험</td><td>과소응답</td><td>오남용 + ‘자신 있게 틀림’</td></tr>
         </tbody>
-      </table>
+      </table></div>
 
       <span class="chapter-label">Chapter 6. 균형점</span>
       <h2>‘거부’를 넘어선 안전</h2>
@@ -218,18 +234,46 @@
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
         <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
-      <nav class="post-nav no-print" id="postNav" data-prerendered="1"><a class="pn" href="../../articles/llm-spatial-reasoning/"><span class="pn-dir">‹ 이전 글</span><span class="pn-t">LLM은 공간을 이해하는가</span></a><a class="pn pn-list" href="../../articles.html">목록</a><a class="pn pn-right" href="../../articles/ai-circular-financing-bubble/"><span class="pn-dir">다음 글 ›</span><span class="pn-t">엔비디아에서 엔비디아로</span></a></nav>
+      
     </div>
 </article>
-
 <div class="print-footer">Daeseung Park · D. PARK Journal — 거부를 지운 모델: Abliterated LLM의 위험과 존재 이유</div>
+      <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/llm-spatial-reasoning/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 13 / 23</span><span class="rd-pg-t">LLM은 공간을 이해하는가: 7,650문항 공간추론 벤치마크</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/ai-circular-financing-bubble/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 15 / 23</span><span class="rd-pg-t">엔비디아에서 엔비디아로</span></a></nav>
+    </div>
+    <aside class="rd-aside" aria-label="글 정보">
+      <section><h2>이 글</h2><dl class="rd-info"><div><dt>위치</dt><dd>기고문 · 14 / 23</dd></div><div><dt>분류</dt><dd>AI · 기술해설</dd></div><div><dt>게재</dt><dd>2026.07.10</dd></div><div><dt>분량</dt><dd>13분 읽기</dd></div></dl></section>
+      
+    </aside>
+  </div>
+  <div class="rd-resume" id="rdResume" hidden></div>
+</main>
+<div class="rd-panel" id="rdPanel" role="dialog" aria-modal="false" aria-labelledby="rdPanelH" hidden>
+  <div class="rd-panel-h"><h2 id="rdPanelH">읽기 설정</h2><button type="button" class="ibtn sm" data-rd-close aria-label="설정 닫기"><span aria-hidden="true">✕</span></button></div>
+  <div class="rd-opt"><p>글자 크기</p><div class="rd-seg" data-rd="size"><button type="button" data-v="1">가</button><button type="button" data-v="2">가</button><button type="button" data-v="3">가</button><button type="button" data-v="4">가</button><button type="button" data-v="5">가</button></div></div>
+  <div class="rd-opt"><p>줄 간격</p><div class="rd-seg" data-rd="lh"><button type="button" data-v="tight">좁게</button><button type="button" data-v="normal">보통</button><button type="button" data-v="loose">넓게</button></div></div>
+  <div class="rd-opt"><p>서체</p><div class="rd-seg" data-rd="font"><button type="button" data-v="serif" class="f-serif">명조</button><button type="button" data-v="sans" class="f-sans">고딕</button></div></div>
+  <div class="rd-opt"><p>지면</p><div class="rd-seg" data-rd="paper"><button type="button" data-v="white">흰 종이</button><button type="button" data-v="paper">미색 종이</button><button type="button" data-v="dark">어둡게</button></div></div>
+  <div class="rd-opt"><p>본문 폭</p><div class="rd-seg" data-rd="width"><button type="button" data-v="narrow">좁게</button><button type="button" data-v="normal">보통</button></div></div>
+  <p class="rd-panel-note">설정은 이 브라우저에 저장 · 키보드 ← → 로 이전 글·다음 글, Esc로 닫기</p>
+</div>
+<link rel="prev" href="../../articles/llm-spatial-reasoning/index.html">
+<link rel="next" href="../../articles/ai-circular-financing-bubble/index.html">
 
-<footer class="site-footer no-print" id="contact" data-prerendered="1"><div class="container-x"><div class="footer-grid"><div><div class="footer-brand">D. PARK</div><p style="max-width:34ch;">AI &amp; Software Systems Engineer · KAIST</p><div class="social" style="margin-top:16px;"><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener" aria-label="ORCID">iD</a><a href="mailto:dspark@daeseungpark.com" aria-label="Email">@</a></div></div><div><h6>둘러보기</h6><ul><li><a href="../../index.html">Home</a></li><li><a href="../../profile.html">Profile</a></li><li><a href="../../articles.html">Articles</a></li><li><a href="../../research.html">Research</a></li><li><a href="../../notices.html">Notice</a></li></ul></div><div><h6>기고문</h6><ul class="ft-arts"><li><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a></li><li><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a></li><li><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a></li><li><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a></li><li><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게</a></li></ul></div><div><h6>Contact</h6><ul><li><a href="mailto:dspark@daeseungpark.com">dspark@daeseungpark.com</a></li><li><a href="mailto:dspark@kaist.ac.kr">dspark@kaist.ac.kr</a></li><li><a href="tel:+821064547777">Phone (KR) +82 10 6454 7777</a></li><li><a href="tel:+16574109449">Phone (US) +1 657 410 9449</a></li><li>KAIST, Daejeon, Korea</li></ul></div></div><div class="footer-bottom"><span>© 2026 Daeseung Park. All rights reserved.</span><span>Designed &amp; built as a personal journal for Daeseung Park.</span></div></div></footer>
 
-<div class="mobile-nav" id="mobileNav" data-prerendered="1"><button class="icon-btn close" id="navClose" aria-label="닫기">✕</button><a href="../../index.html">Home</a><a href="../../profile.html">Profile</a><a href="../../articles.html">Articles</a><a href="../../portfolio.html">Portfolio</a><a href="../../works.html">Publications</a><a href="../../research.html">Research</a><a href="../../activity.html">Activity</a><a href="../../profile.html#contact">Contact</a></div>
+<footer class="site-footer no-print" id="contact" data-prerendered="1"><div class="container-x"><div class="r8-foot-grid">
+<div class="r8-foot-brand"><a class="footer-brand" href="../../index.html">D<span class="dot">.</span> PARK<small>Journal</small></a><p>AI &amp; Software Systems Engineer · KAIST</p><p class="r8-foot-note">대형언어모델·시계열 예측·대화형 AI 연구와 생각을 기록하는 개인 저널</p><div class="social"><a href="https://github.com/UniverseMaker" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://orcid.org/0009-0002-3044-2689" target="_blank" rel="noopener" aria-label="ORCID">iD</a><a href="mailto:dspark@daeseungpark.com" aria-label="Email">@</a></div></div>
+<nav aria-label="둘러보기"><h6>둘러보기</h6><ul class="r8-two"><li><a href="../../index.html">홈</a></li><li><a href="../../profile.html">프로필</a></li><li><a href="../../articles.html">기고문</a></li><li><a href="../../portfolio.html">포트폴리오</a></li><li><a href="../../works.html">논문·특허</a></li><li><a href="../../research.html">연구 과제</a></li><li><a href="../../activity.html">최근 활동</a></li><li><a href="../../notices.html">공지</a></li><li><a href="../../graph.html">연구 지도</a></li><li><a href="../../timeline.html">타임라인</a></li><li><a href="../../book.html">인공지능</a></li></ul></nav>
+<div><h6>최근 기고</h6><ul class="ft-arts"><li><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a></li><li><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a></li><li><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a></li><li><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a></li><li><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게</a></li></ul></div>
+<div><h6>연락처</h6><ul><li><a href="mailto:dspark@daeseungpark.com">dspark@daeseungpark.com</a></li><li><a href="mailto:dspark@kaist.ac.kr">dspark@kaist.ac.kr</a></li><li>KAIST, Daejeon, Korea</li></ul></div>
+</div><div class="footer-bottom"><span>© 2026 Daeseung Park. All rights reserved.</span><span>Designed &amp; built as a personal journal for Daeseung Park.</span><a href="#top">맨 위로 ↑</a></div></div></footer>
+
+<div class="mobile-nav" id="mobileNav" data-prerendered="1"><button class="icon-btn close" id="navClose" aria-label="닫기">✕</button><a href="../../index.html">홈</a><a href="../../profile.html">프로필</a><a href="../../articles.html">기고문</a><a href="../../portfolio.html">포트폴리오</a><a href="../../works.html">논문·특허</a><a href="../../research.html">연구 과제</a><a href="../../activity.html">최근 활동</a><a href="../../profile.html#contact">연락처</a><span class="m-sep" aria-hidden="true"></span><a href="../../graph.html">연구 지도</a><a href="../../timeline.html">타임라인</a><a href="../../book.html">인공지능</a></div>
 
 
 
-<script src="../../assets/js/main.js?v=198fef21"></script>
+<script src="../../assets/js/main.js?v=50578064"></script>
+<script src="../../assets/js/r8.js?v=3d8fc095" defer></script>
+<script src="../../assets/js/reader.js?v=bacff430"></script>
+<script src="../../assets/js/ai-assist.js?v=ad937996" data-css="../../assets/css/ai-assist.css?v=e4cfb969" defer></script>
 </body>
 </html>

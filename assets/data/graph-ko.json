@@ -1,0 +1,2937 @@
+{
+ "version": 1,
+ "lang": "ko",
+ "page": "/graph.html",
+ "generatedBy": "tools/build-graph.mjs",
+ "sources": [
+  "assets/js/data.js",
+  "assets/js/articles.js",
+  "assets/js/content-*.js",
+  "assets/js/i18n-en.js",
+  "baked HTML (근거 확인)"
+ ],
+ "deepLink": "/graph.html#node=<id>",
+ "types": {
+  "person": "인물",
+  "field": "분야",
+  "paper": "논문",
+  "patent": "특허",
+  "sw": "SW 등록",
+  "project": "연구 과제",
+  "portfolio": "포트폴리오",
+  "article": "기고"
+ },
+ "rels": {
+  "explain": {
+   "label": "기고 해설",
+   "evidence": true
+  },
+  "output": {
+   "label": "구현·산출",
+   "evidence": true
+  },
+  "related": {
+   "label": "같은 주제",
+   "evidence": true
+  },
+  "field": {
+   "label": "분야 분류",
+   "evidence": false
+  }
+ },
+ "stats": {
+  "nodes": 100,
+  "edges": 176,
+  "evidenceEdges": 61,
+  "fieldEdges": 115,
+  "edgesWithWhy": 176,
+  "byType": {
+   "person": 1,
+   "field": 10,
+   "paper": 25,
+   "patent": 4,
+   "sw": 5,
+   "portfolio": 17,
+   "project": 16,
+   "article": 22
+  },
+  "byRel": {
+   "field": 115,
+   "explain": 44,
+   "output": 9,
+   "related": 8
+  }
+ },
+ "nodes": [
+  {
+   "id": "me",
+   "type": "person",
+   "label": "박대승",
+   "title": "박대승 Daeseung Park",
+   "meta": "AI & Software Systems Engineer · KAIST 연구원",
+   "url": "profile.html",
+   "path": "/profile.html"
+  },
+  {
+   "id": "field:llm",
+   "type": "field",
+   "label": "생성형 AI·LLM",
+   "title": "생성형 AI·LLM",
+   "meta": "홈 저자 카드의 관심분야"
+  },
+  {
+   "id": "field:timeseries",
+   "type": "field",
+   "label": "시계열 예측",
+   "title": "시계열 예측",
+   "meta": "홈 저자 카드의 관심분야"
+  },
+  {
+   "id": "field:dialog",
+   "type": "field",
+   "label": "대화형 AI",
+   "title": "대화형 AI",
+   "meta": "홈 저자 카드의 관심분야"
+  },
+  {
+   "id": "field:indoor",
+   "type": "field",
+   "label": "실내측위·mmWave 센싱",
+   "title": "실내측위·mmWave 센싱",
+   "meta": "홈 저자 카드의 관심분야"
+  },
+  {
+   "id": "field:kg",
+   "type": "field",
+   "label": "지식그래프·GeoLLM",
+   "title": "지식그래프·GeoLLM",
+   "meta": "홈 저자 카드의 관심분야"
+  },
+  {
+   "id": "field:sim",
+   "type": "field",
+   "label": "분산처리·시뮬레이션",
+   "title": "분산처리·시뮬레이션",
+   "meta": "홈 저자 카드의 관심분야"
+  },
+  {
+   "id": "field:safety",
+   "type": "field",
+   "label": "AI 안전",
+   "title": "AI 안전",
+   "meta": "홈 저자 카드의 관심분야"
+  },
+  {
+   "id": "field:health",
+   "type": "field",
+   "label": "디지털 헬스케어",
+   "title": "디지털 헬스케어",
+   "meta": "홈 「주제로 둘러보기」 칩"
+  },
+  {
+   "id": "field:xr",
+   "type": "field",
+   "label": "실감 콘텐츠",
+   "title": "실감 콘텐츠",
+   "meta": "홈 「주제로 둘러보기」 칩"
+  },
+  {
+   "id": "field:dl",
+   "type": "field",
+   "label": "딥러닝",
+   "title": "딥러닝",
+   "meta": "프로필 역량(기술) 칩"
+  },
+  {
+   "id": "paper:ieee-access-distributed-mmwave",
+   "type": "paper",
+   "label": "분산 mmWave 레이더를 활용한 복잡 실내 환경의 강건한 인체 탐지 및 지리참조",
+   "title": "분산 mmWave 레이더를 활용한 복잡 실내 환경의 강건한 인체 탐지 및 지리참조",
+   "titleEn": "Toward Robust Human Detection and Geo-Referencing in Complex Indoor Environments via Distributed mmWave Radar",
+   "sub": "SCIE",
+   "meta": "SCIE · IEEE Access · 2026.07.14 · 주저자 · IF 4.2",
+   "date": "2026.07.14",
+   "url": "works/ieee-access-distributed-mmwave/",
+   "path": "/works/ieee-access-distributed-mmwave/",
+   "ext": [
+    {
+     "href": "https://ieeexplore.ieee.org/document/11609228",
+     "kind": "ieee"
+    }
+   ]
+  },
+  {
+   "id": "paper:ieee-access-geo-kg",
+   "type": "paper",
+   "label": "지역 단위 도시 인프라 분석을 위한 선언적 지리 지식그래프 프레임워크",
+   "title": "지역 단위 도시 인프라 분석을 위한 선언적 지리 지식그래프 프레임워크",
+   "titleEn": "A Declarative Geographic Knowledge Graph Framework for District-Scale Urban Infrastructure Analysis",
+   "sub": "SCIE",
+   "meta": "SCIE · IEEE Access · 2026.06.22 · 공동저자(제2저자) · IF 4.2",
+   "summary": "도시 인프라를 지역(구) 단위로 분석하기 위해, 지리 정보를 선언적(declarative) 지식그래프로 표현하는 프레임워크를 제안한다. 위치·속성·관계를 트리플로 구조화해 복잡한 공간 질의를 규칙 기반으로 풀 수 있게 한다.",
+   "date": "2026.06.22",
+   "url": "works/ieee-access-geo-kg/",
+   "path": "/works/ieee-access-geo-kg/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.1109/ACCESS.2026.3705784",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:ieee-access-gnlm",
+   "type": "paper",
+   "label": "GNLM",
+   "title": "GNLM: 지리 질의응답을 위한 도로명주소 기반 공간추론 그래프-네이티브 언어모델",
+   "titleEn": "GNLM: A Graph-Native Language Model With Road Name Address-Based Spatial Reasoning for Geographic Question Answering",
+   "sub": "SCIE",
+   "meta": "SCIE · IEEE Access · 2026.05.21 · 공동저자(제2저자) · IF 4.2",
+   "summary": "도로명주소 체계를 활용한 공간추론을 언어모델에 내장(graph-native)하여 지리 질의응답 성능을 끌어올린다. RDF 트리플 지식그래프와 다중 전략 추론 라우터, 사실 검증 계층을 결합했다.",
+   "date": "2026.05.21",
+   "url": "works/ieee-access-gnlm/",
+   "path": "/works/ieee-access-gnlm/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.1109/ACCESS.2026.3695549",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:ieee-access-spatial-repr",
+   "type": "paper",
+   "label": "LLM 기반 공간추론을 위한 과제 지향 공간 표현",
+   "title": "LLM 기반 공간추론을 위한 과제 지향 공간 표현: 다층 통제 실증 프레임워크",
+   "titleEn": "Task-Oriented Spatial Representations for LLM-Based Spatial Reasoning: An Empirical Framework With Multi-Layer Controls",
+   "sub": "SCIE",
+   "meta": "SCIE · IEEE Access · 2026.05.06 · 공동저자(제2저자) · IF 4.2",
+   "summary": "좌표·명칭·행정구역·관계·거리의 5단계 공간추상화 계층을 설계하고, 6개 대형언어모델을 7,650문항으로 평가해 공간추론 능력을 해부한다.",
+   "date": "2026.05.06",
+   "url": "works/ieee-access-spatial-repr/",
+   "path": "/works/ieee-access-spatial-repr/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.1109/ACCESS.2026.3690723",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:jwe-prompt-engineering",
+   "type": "paper",
+   "label": "대형언어모델 기반 생성형 AI를 위한 프롬프트 엔지니어링 성능 개선 연구",
+   "title": "대형언어모델 기반 생성형 AI를 위한 프롬프트 엔지니어링 성능 개선 연구",
+   "titleEn": "A Study on Performance Improvement of Prompt Engineering for Generative AI with a Large Language Model",
+   "sub": "SCIE",
+   "meta": "SCIE · Journal of Web Engineering · 2024.02.22 · 주저자 · IF 1.6",
+   "summary": "프롬프트 설계가 생성형 AI 성능에 미치는 영향을 정량적으로 다룬다. 역할 부여·단계적 추론·예시 제공·출력형식 고정·평가 루프 등 재현 가능한 설계 지렛대를 실험한다.",
+   "date": "2024.02.22",
+   "url": "works/jwe-prompt-engineering/",
+   "path": "/works/jwe-prompt-engineering/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.13052/jwe1540-9589.2285",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:cmes-bert-health",
+   "type": "paper",
+   "label": "텍스트 기반 건강상담 데이터의 BERT 분류 성능 연구",
+   "title": "텍스트 기반 건강상담 데이터의 BERT 분류 성능 연구",
+   "titleEn": "A Study of BERT-Based Classification Performance of Text-Based Health Counseling Data",
+   "sub": "SCIE",
+   "meta": "SCIE · CMES — Computer Modeling in Engineering & Sciences · 2022.09.29 · 공동저자(제2저자) · IF 2.9",
+   "summary": "비대면 의료 맥락에서 사용자가 자연어로 쓴 건강상담 글을 9개 진료과로 자동 분류한다. BERT를 CNN·LSTM·GRU·RNN과 비교했다.",
+   "date": "2022.09.29",
+   "url": "works/cmes-bert-health/",
+   "path": "/works/cmes-bert-health/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.32604/cmes.2022.022465",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:iceccme2026-predictive-load-balancing",
+   "type": "paper",
+   "label": "분산 미시교통 시뮬레이션을 위한 시공간 그래프 신경망 기반 예측적 부하 분산",
+   "title": "분산 미시교통 시뮬레이션을 위한 시공간 그래프 신경망 기반 예측적 부하 분산",
+   "titleEn": "Predictive Load Balancing via Spatio-Temporal Graph Neural Networks for Distributed Microscopic Traffic Simulation",
+   "sub": "국제학술",
+   "meta": "국제학술 · ICECCME 2026 (Bali, Indonesia) · 발표 완료 · 2026.10.15–17 · 주저자",
+   "summary": "미시교통 디지털트윈을 실현하려면 도로망을 여러 워커 노드로 분할하는 분산 시뮬레이션이 필요하다. 사실상 표준인 정적 그래프 분할(METIS 등)은 기하·위상 정보만으로 분할을 한 번 결정하므로 통근 누적·돌발 사고처럼 시간에 따라 변하는 연산 부하를 반영하지 못해, 동기화 단계마다 가장 부하가 큰 워커가 전체 속도를 좌우하는 동적 부하 불균형이 발생한다.",
+   "date": "2026.10.15–17",
+   "url": "works/iceccme2026-predictive-load-balancing/",
+   "path": "/works/iceccme2026-predictive-load-balancing/"
+  },
+  {
+   "id": "paper:apcc2024-mmwave-pointcloud",
+   "type": "paper",
+   "label": "mmWave 레이더 센서를 이용한 지리참조 측위용 점군 클러스터링 연구",
+   "title": "mmWave 레이더 센서를 이용한 지리참조 측위용 점군 클러스터링 연구",
+   "titleEn": "A Study on Point Cloud Clustering for Geo-referenced Positioning using mmWave Radar Sensor",
+   "sub": "국제학술",
+   "meta": "국제학술 · APCC 2024 (Bali) · 2024.11.05–07 · 주저자",
+   "summary": "mmWave 레이더의 점군을 클러스터링해 다중 인원을 분리하고, 센서의 GIS 정보와 결합해 실제 위경도로 역산(지리참조)한다.",
+   "date": "2024.11.05–07",
+   "url": "works/apcc2024-mmwave-pointcloud/",
+   "path": "/works/apcc2024-mmwave-pointcloud/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.1109/APCC62576.2024.10767948",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:ictc2023-seq2seq-temp",
+   "type": "paper",
+   "label": "다중 파라미터 Seq2Seq 모델 기반 한국 동해 단기 수온 예측 기법",
+   "title": "다중 파라미터 Seq2Seq 모델 기반 한국 동해 단기 수온 예측 기법",
+   "titleEn": "Short-term Korea East-sea Temperature Forecasting Approach based on Seq2Seq Model using Multi Parameters",
+   "sub": "국제학술",
+   "meta": "국제학술 · ICTC 2023 · 2023.10.11–13 · 주저자",
+   "summary": "기계번역의 Seq2Seq(인코더–디코더) 구조를 다변량 입력으로 확장해 동해 수온을 단기 예측한다.",
+   "date": "2023.10.11–13",
+   "url": "works/ictc2023-seq2seq-temp/",
+   "path": "/works/ictc2023-seq2seq-temp/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.1109/ICTC58733.2023.10393499",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:ictc2023-electricity-demand",
+   "type": "paper",
+   "label": "단기 전력 수요 예측을 위한 시계열 예측 기법 비교 분석",
+   "title": "단기 전력 수요 예측을 위한 시계열 예측 기법 비교 분석",
+   "titleEn": "A Comparative Analysis of Time Series Forecasting Methods for Short-Term Electricity Demand Prediction",
+   "sub": "국제학술",
+   "meta": "국제학술 · ICTC 2023 · 2023.10.11–13 · 공동저자(제2저자)",
+   "summary": "단기 전력수요 예측을 위해 여러 시계열 기법을 동일 조건에서 비교한다.",
+   "date": "2023.10.11–13",
+   "url": "works/ictc2023-electricity-demand/",
+   "path": "/works/ictc2023-electricity-demand/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.1109/ICTC58733.2023.10392314",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:iaser-multiturn-weather",
+   "type": "paper",
+   "label": "Dialogflow 기반 날씨 정보 멀티턴 챗봇 구현",
+   "title": "Dialogflow 기반 날씨 정보 멀티턴 챗봇 구현",
+   "titleEn": "Implementation of Multi-Turn Chatbot with Weather Information Based on Dialogflow",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2022 · 2022.07.20–22 · 주저자",
+   "summary": "Dialogflow로 문맥을 유지하는 멀티턴 대화 챗봇을 구현하고 날씨 정보 응답 시나리오에 적용한다.",
+   "date": "2022.07.20–22",
+   "url": "works/iaser-multiturn-weather/",
+   "path": "/works/iaser-multiturn-weather/"
+  },
+  {
+   "id": "paper:iaser-dvi-signage",
+   "type": "paper",
+   "label": "실감형 디지털 사이니지 콘텐츠를 위한 AI 챗봇 기반 대화형 음성 인터페이스(DVI) 연구",
+   "title": "실감형 디지털 사이니지 콘텐츠를 위한 AI 챗봇 기반 대화형 음성 인터페이스(DVI) 연구",
+   "titleEn": "A Study on DVI (Dialogue Voice Interface) based on AI Chatbot for Immersive Digital Signage Content",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2022 · 2022.07.20–22 · 주저자",
+   "summary": "디지털 사이니지에 대화형 음성 인터페이스(DVI)를 결합해 관람객과 상호작용하는 실감 콘텐츠를 설계한다.",
+   "date": "2022.07.20–22",
+   "url": "works/iaser-dvi-signage/",
+   "path": "/works/iaser-dvi-signage/"
+  },
+  {
+   "id": "paper:iaser-webdb-signage",
+   "type": "paper",
+   "label": "웹-데이터베이스 기반 실감형 디지털 사이니지 콘텐츠 제어 연구",
+   "title": "웹-데이터베이스 기반 실감형 디지털 사이니지 콘텐츠 제어 연구",
+   "titleEn": "A Study on Web-Database-based Immersive Digital Signage Content Control",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2022 · 2022.07.20–22 · 주저자",
+   "summary": "웹-DB 구조로 사이니지 콘텐츠를 원격·동적으로 제어하는 방식을 제안한다.",
+   "date": "2022.07.20–22",
+   "url": "works/iaser-webdb-signage/",
+   "path": "/works/iaser-webdb-signage/"
+  },
+  {
+   "id": "paper:iaser-multimodel-chatbot",
+   "type": "paper",
+   "label": "다중 모델 챗봇 구조 연구",
+   "title": "다중 모델 챗봇 구조 연구",
+   "titleEn": "A Study of Multi-Model Chatbot Structure",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2022 · 2022.07.20–22 · 주저자",
+   "summary": "전문 분야별로 독립 학습한 다중 모델을 라우팅하는 챗봇 구조를 제안한다.",
+   "date": "2022.07.20–22",
+   "url": "works/iaser-multimodel-chatbot/",
+   "path": "/works/iaser-multimodel-chatbot/"
+  },
+  {
+   "id": "paper:iaser-emotion-chatbot",
+   "type": "paper",
+   "label": "NLP·NLU를 활용한 감정 인식 대화형 AI 챗봇 설계 연구",
+   "title": "NLP·NLU를 활용한 감정 인식 대화형 AI 챗봇 설계 연구",
+   "titleEn": "A Study of Designing Conversational AI Chatbot with Emotion Using NLP and NLU",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2021 · 2021.07.21–23 · 주저자",
+   "summary": "자연어 이해로 사용자의 감정을 인식하고 이에 반응하는 챗봇을 설계한다.",
+   "date": "2021.07.21–23",
+   "url": "works/iaser-emotion-chatbot/",
+   "path": "/works/iaser-emotion-chatbot/"
+  },
+  {
+   "id": "paper:iaser-indoor-signage",
+   "type": "paper",
+   "label": "상황인지 추천 기반 실내 인터랙티브 디지털 사이니지 연구",
+   "title": "상황인지 추천 기반 실내 인터랙티브 디지털 사이니지 연구",
+   "titleEn": "A Study of Indoor Interactive Digital Signage with Context-Awareness Recommendation",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2021 · 2021.07.21–23 · 주저자",
+   "summary": "실내 환경·사용자 맥락을 인지해 콘텐츠를 추천하는 인터랙티브 사이니지를 연구한다.",
+   "date": "2021.07.21–23",
+   "url": "works/iaser-indoor-signage/",
+   "path": "/works/iaser-indoor-signage/"
+  },
+  {
+   "id": "paper:iaser-contactless-mirror",
+   "type": "paper",
+   "label": "라즈베리파이 기반 스마트미러를 이용한 비접촉 개인 건강 모니터링 시스템",
+   "title": "라즈베리파이 기반 스마트미러를 이용한 비접촉 개인 건강 모니터링 시스템",
+   "titleEn": "A Contactless Personal Health Monitoring System Using Raspberry Pi Based Smart Mirror",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2020 · 2020.12.21–22 · 공동저자(제3저자)",
+   "summary": "스마트미러 카메라로 비접촉 생체신호를 측정하는 저비용 건강 모니터링 시스템.",
+   "date": "2020.12.21–22",
+   "url": "works/iaser-contactless-mirror/",
+   "path": "/works/iaser-contactless-mirror/"
+  },
+  {
+   "id": "paper:iaser-ml-signage",
+   "type": "paper",
+   "label": "디지털 사이니지를 위한 머신러닝 기반 스마트 콘텐츠 관리 시스템 연구",
+   "title": "디지털 사이니지를 위한 머신러닝 기반 스마트 콘텐츠 관리 시스템 연구",
+   "titleEn": "A Study of Smart Contents Management System Using Machine Learning for Digital Signage",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2020 · 2020.12.21–22 · 주저자",
+   "summary": "머신러닝으로 사이니지 콘텐츠 편성을 자동 최적화하는 관리 시스템.",
+   "date": "2020.12.21–22",
+   "url": "works/iaser-ml-signage/",
+   "path": "/works/iaser-ml-signage/"
+  },
+  {
+   "id": "paper:iaser-proxy-signage",
+   "type": "paper",
+   "label": "멀티스크린 디지털 사이니지의 프록시 기반 정보 크롤링 연구",
+   "title": "멀티스크린 디지털 사이니지의 프록시 기반 정보 크롤링 연구",
+   "titleEn": "A Study of Proxy Based Information Crawling on Multi-Screen Digital Signage",
+   "sub": "국제학술",
+   "meta": "국제학술 · EEECS 2020 · 2020.12.21–22 · 공동저자(제2저자)",
+   "summary": "프록시 구조로 외부 정보를 수집해 멀티스크린 사이니지에 배포하는 방식.",
+   "date": "2020.12.21–22",
+   "url": "works/iaser-proxy-signage/",
+   "path": "/works/iaser-proxy-signage/"
+  },
+  {
+   "id": "paper:kci-wordgroup-rnn",
+   "type": "paper",
+   "label": "단어 그룹 확장 기법을 활용한 순환신경망(RNN) 알고리즘 성능 개선 연구",
+   "title": "단어 그룹 확장 기법을 활용한 순환신경망(RNN) 알고리즘 성능 개선 연구",
+   "titleEn": "Performance Improvement of RNN Algorithm using Word Group Expansion Technique",
+   "sub": "KCI",
+   "meta": "KCI · 산업융합연구 / 대한산업경영학회 · 2022.04 · 주저자",
+   "summary": "표준국어대사전 유의어로 학습데이터를 그룹 단위로 확장(확장학습)해 순환신경망(RNN·GRU·LSTM) 추론 성능을 개선한다.",
+   "date": "2022.04",
+   "url": "works/kci-wordgroup-rnn/",
+   "path": "/works/kci-wordgroup-rnn/",
+   "ext": [
+    {
+     "href": "https://doi.org/10.22678/jic.2022.20.4.023",
+     "kind": "doi"
+    }
+   ]
+  },
+  {
+   "id": "paper:kci-interactive-signage",
+   "type": "paper",
+   "label": "이기종 디바이스를 이용한 인터랙티브 디지털 사이니지 시스템 연구",
+   "title": "이기종 디바이스를 이용한 인터랙티브 디지털 사이니지 시스템 연구",
+   "titleEn": "A Study of Interactive Digital Signage System using Heterogeneous Device",
+   "sub": "KCI",
+   "meta": "KCI · 반도체디스플레이학회 · 2021.09 · 주저자",
+   "summary": "서로 다른 기기를 연동해 하나의 인터랙티브 사이니지로 동작시키는 시스템을 제안한다(특허 연계).",
+   "date": "2021.09",
+   "url": "works/kci-interactive-signage/",
+   "path": "/works/kci-interactive-signage/"
+  },
+  {
+   "id": "paper:dcs2026-indoor-network-tool",
+   "type": "paper",
+   "label": "실내이동경로 정량적인 생성을 위한 실내 이동 네트워크 도구 개발 연구",
+   "title": "실내이동경로 정량적인 생성을 위한 실내 이동 네트워크 도구 개발 연구",
+   "titleEn": "Development of an Indoor Movement Network Tool for Quantitative Indoor Route Generation",
+   "sub": "국내학술",
+   "meta": "국내학술 · 한국디지털콘텐츠학회 2026 하계종합학술대회 (제주, 오션스위츠 제주호텔) · 발표번호 A7-04 · 2026.07.01–03 · 공동저자(제2저자)",
+   "summary": "노드-링크 기반 실내 이동 네트워크는 그동안 상당 부분 수작업에 의존해, 동일 공간에서도 작성자에 따라 결과가 달라지고 정량적 재현이 어려웠다. 본 연구는 SHP 기반 실내공간을 정량적으로 분할하고 네트워크를 자동 생성·편집하는 도구로 이 한계를 다룬다.",
+   "date": "2026.07.01–03",
+   "url": "works/dcs2026-indoor-network-tool/",
+   "path": "/works/dcs2026-indoor-network-tool/"
+  },
+  {
+   "id": "paper:dom-elu-activation",
+   "type": "paper",
+   "label": "ELU와 로지스틱 회귀의 비대칭 조합 함수를 활용한 순환신경망 성능 개선 연구",
+   "title": "ELU와 로지스틱 회귀의 비대칭 조합 함수를 활용한 순환신경망 성능 개선 연구",
+   "titleEn": "RNN Performance Improvement using Asymmetric Combination of ELU and Logistic Regression",
+   "sub": "국내학술",
+   "meta": "국내학술 · 한국산업정보학회 춘계학술대회 · 2022.10 · 주저자",
+   "summary": "ELU와 로지스틱/Tanh를 비대칭으로 조합한 활성함수로 기울기 소실을 완화한다.",
+   "date": "2022.10",
+   "url": "works/dom-elu-activation/",
+   "path": "/works/dom-elu-activation/"
+  },
+  {
+   "id": "paper:dom-opensource-chatbot",
+   "type": "paper",
+   "label": "AI 대화형 챗봇 설계를 위한 오픈소스 플랫폼 사례 연구",
+   "title": "AI 대화형 챗봇 설계를 위한 오픈소스 플랫폼 사례 연구",
+   "titleEn": "A Case Study of Open-Source Platforms for Designing AI Conversational Chatbots",
+   "sub": "국내학술",
+   "meta": "국내학술 · 한국정보통신설비학회 하계학술대회 · 2021.08 · 공동저자(제4저자)",
+   "summary": "Dialogflow·Rasa 등 오픈소스 챗봇 플랫폼을 비교·분석한다.",
+   "date": "2021.08",
+   "url": "works/dom-opensource-chatbot/",
+   "path": "/works/dom-opensource-chatbot/"
+  },
+  {
+   "id": "paper:dom-dialogflow-healthcare",
+   "type": "paper",
+   "label": "Dialogflow를 활용한 헬스케어 챗봇 구조 연구",
+   "title": "Dialogflow를 활용한 헬스케어 챗봇 구조 연구",
+   "titleEn": "A Study of Healthcare Chatbot Structure using Dialogflow",
+   "sub": "국내학술",
+   "meta": "국내학술 · 한국정보통신설비학회 하계학술대회 · 2021.08 · 공동저자(제4저자)",
+   "summary": "Dialogflow 기반으로 헬스케어 챗봇의 대화 구조를 설계한다.",
+   "date": "2021.08",
+   "url": "works/dom-dialogflow-healthcare/",
+   "path": "/works/dom-dialogflow-healthcare/"
+  },
+  {
+   "id": "patent:pat-mmwave-pointcloud-geopositioning",
+   "type": "patent",
+   "label": "mmWave 레이더 센서를 이용한 포인트 클라우드 클러스터링 기반 지리참조 위치 측위 방법",
+   "title": "mmWave 레이더 센서를 이용한 포인트 클라우드 클러스터링 기반 지리참조 위치 측위 방법",
+   "titleEn": "Geo-referenced Positioning Method using Point Cloud Clustering with mmWave Radar Sensor",
+   "sub": "특허 출원",
+   "meta": "특허 출원 · 2025.08.27 출원",
+   "summary": "mmWave 레이더가 포착한 포인트 클라우드를 클러스터링해 지리좌표계 기준으로 대상의 위치를 측정하는 방법. 카메라 없이 실내 공간을 지리참조 측위한다.",
+   "date": "2025.08.27 출원",
+   "url": "works/pat-mmwave-pointcloud-geopositioning/",
+   "path": "/works/pat-mmwave-pointcloud-geopositioning/"
+  },
+  {
+   "id": "patent:pat-hierarchical-chatbot",
+   "type": "patent",
+   "label": "선택적 적시 챗봇 프로비저닝 기능을 구비한 계층적 다중 챗봇 디지털 헬스케어 시스템",
+   "title": "선택적 적시 챗봇 프로비저닝 기능을 구비한 계층적 다중 챗봇 디지털 헬스케어 시스템",
+   "titleEn": "Hierarchical Multi-Chatbot Digital Healthcare System with Selective Just-in-time Chatbot Provisioning",
+   "sub": "특허 출원",
+   "meta": "특허 출원 · 2022",
+   "summary": "사용자 의도에 따라 필요한 전문 챗봇을 적시에 선택·제공하는 계층적 다중 챗봇 헬스케어 시스템.",
+   "date": "2022",
+   "url": "works/pat-hierarchical-chatbot/",
+   "path": "/works/pat-hierarchical-chatbot/",
+   "ext": [
+    {
+     "href": "https://patents.google.com/patent/KR20230137642A/ko",
+     "kind": "patent"
+    }
+   ]
+  },
+  {
+   "id": "patent:pat-multimodel-healthcare",
+   "type": "patent",
+   "label": "선택적 모델 적용 기능을 구비한 멀티 모델 헬스케어 챗봇 시스템",
+   "title": "선택적 모델 적용 기능을 구비한 멀티 모델 헬스케어 챗봇 시스템",
+   "titleEn": "Multi-Model Healthcare Chatbot System with Selective Model Application",
+   "sub": "특허 등록",
+   "meta": "특허 등록 · 2025.12 등록",
+   "summary": "질의 특성에 따라 서로 다른 모델을 선택 적용하는 멀티모델 헬스케어 챗봇 시스템.",
+   "date": "2025.12 등록",
+   "url": "works/pat-multimodel-healthcare/",
+   "path": "/works/pat-multimodel-healthcare/",
+   "ext": [
+    {
+     "href": "https://patents.google.com/patent/KR102894533B1/ko",
+     "kind": "patent"
+    }
+   ]
+  },
+  {
+   "id": "patent:pat-dualscreen-signage",
+   "type": "patent",
+   "label": "이기종 디바이스 간 디지털 사이니지 듀얼 스크린 시스템",
+   "title": "이기종 디바이스 간 디지털 사이니지 듀얼 스크린 시스템",
+   "titleEn": "Digital Signage Dual-Screen System Between Heterogeneous Devices",
+   "sub": "특허 등록",
+   "meta": "특허 등록 · 2025.03 등록",
+   "summary": "서로 다른 기기를 하나의 사이니지 듀얼 스크린으로 연동·확장하는 시스템.",
+   "date": "2025.03 등록",
+   "url": "works/pat-dualscreen-signage/",
+   "path": "/works/pat-dualscreen-signage/",
+   "ext": [
+    {
+     "href": "https://patents.google.com/patent/KR102780132B1/ko",
+     "kind": "patent"
+    }
+   ]
+  },
+  {
+   "id": "sw:sw-signage-template",
+   "type": "sw",
+   "label": "대형 디스플레이 디지털 사이니지용 웹기반 템플릿",
+   "title": "대형 디스플레이 디지털 사이니지용 웹기반 템플릿",
+   "sub": "SW 등록",
+   "meta": "SW 등록 · 2022",
+   "summary": "대형 디스플레이 사이니지 콘텐츠를 빠르게 구성하는 웹 기반 템플릿 소프트웨어.",
+   "date": "2022",
+   "url": "works/sw-signage-template/",
+   "path": "/works/sw-signage-template/"
+  },
+  {
+   "id": "sw:sw-health-qa-bigdata",
+   "type": "sw",
+   "label": "건강상담사이트 질의응답 빅데이터 구성 SW",
+   "title": "건강상담사이트 질의응답 빅데이터 구성 SW",
+   "sub": "SW 등록",
+   "meta": "SW 등록 · 2022",
+   "summary": "건강상담 사이트의 질의응답을 수집·정제해 학습용 빅데이터로 구성하는 도구.",
+   "date": "2022",
+   "url": "works/sw-health-qa-bigdata/",
+   "path": "/works/sw-health-qa-bigdata/"
+  },
+  {
+   "id": "sw:sw-portal-health-qa",
+   "type": "sw",
+   "label": "포탈사이트 건강 질의응답 빅데이터 구성 SW",
+   "title": "포탈사이트 건강 질의응답 빅데이터 구성 SW",
+   "sub": "SW 등록",
+   "meta": "SW 등록 · 2022",
+   "summary": "포털의 건강 질의응답을 대규모로 수집·구조화하는 데이터 구성 도구.",
+   "date": "2022",
+   "url": "works/sw-portal-health-qa/",
+   "path": "/works/sw-portal-health-qa/"
+  },
+  {
+   "id": "sw:sw-dialogflow-tool",
+   "type": "sw",
+   "label": "챗봇 Dialogflow 학습데이터 분석·작성 지원 도구",
+   "title": "챗봇 Dialogflow 학습데이터 분석·작성 지원 도구",
+   "sub": "SW 등록",
+   "meta": "SW 등록 · 2022",
+   "summary": "Dialogflow 인텐트·엔티티 학습데이터를 분석하고 작성을 돕는 지원 도구.",
+   "date": "2022",
+   "url": "works/sw-dialogflow-tool/",
+   "path": "/works/sw-dialogflow-tool/"
+  },
+  {
+   "id": "sw:sw-rasa-tool",
+   "type": "sw",
+   "label": "챗봇 Rasa 학습데이터 분석·작성 지원 도구",
+   "title": "챗봇 Rasa 학습데이터 분석·작성 지원 도구",
+   "sub": "SW 등록",
+   "meta": "SW 등록 · 2022",
+   "summary": "Rasa NLU 학습데이터를 분석·작성하는 지원 도구.",
+   "date": "2022",
+   "url": "works/sw-rasa-tool/",
+   "path": "/works/sw-rasa-tool/"
+  },
+  {
+   "id": "pf:pf-geollm",
+   "type": "portfolio",
+   "label": "GeoLLM",
+   "title": "GeoLLM — 지리정보 질의응답 시스템",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2023–2026",
+   "summary": "Llama-3 8B 파인튜닝 + RAG(FAISS/PostGIS) + Function Calling 5단계 파이프라인으로 지도 질의에 답하는 지리특화 언어모델. 지식그래프(GNLM)로 QA 정확도 88.4% 달성.",
+   "date": "2023–2026",
+   "url": "works/pf-geollm/",
+   "path": "/works/pf-geollm/"
+  },
+  {
+   "id": "pf:pf-waterpipe",
+   "type": "portfolio",
+   "label": "상수도 관로 파손·누수 예측 시스템",
+   "title": "상수도 관로 파손·누수 예측 시스템",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2024–2025",
+   "summary": "불규칙 시계열 데이터로 관로 파손·누수를 예측하고, 언어모델로 보전방안까지 추론해 통합 안전관리 플랫폼에 배포.",
+   "date": "2024–2025",
+   "url": "works/pf-waterpipe/",
+   "path": "/works/pf-waterpipe/"
+  },
+  {
+   "id": "pf:pf-khnp-forecast",
+   "type": "portfolio",
+   "label": "원전 발전량 예측",
+   "title": "원전 발전량 예측 (한수원)",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2022–2024",
+   "summary": "64개 매개변수를 피어슨 상관분석으로 선별하고 Encoder-Decoder(Seq2Seq)를 발전량 예측에 적용해 R² 0.9274 달성.",
+   "date": "2022–2024",
+   "url": "works/pf-khnp-forecast/",
+   "path": "/works/pf-khnp-forecast/"
+  },
+  {
+   "id": "pf:pf-mmwave-monitoring",
+   "type": "portfolio",
+   "label": "mmWave 분산 재실 모니터링",
+   "title": "mmWave 분산 재실 모니터링",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2024–2026",
+   "summary": "60GHz 다중 레이더를 분산 배치하고 MQTT로 통합 관제해 경기장 규모 실내 재실 현황을 실시간 모니터링.",
+   "date": "2024–2026",
+   "url": "works/pf-mmwave-monitoring/",
+   "path": "/works/pf-mmwave-monitoring/"
+  },
+  {
+   "id": "pf:pf-digital-signage",
+   "type": "portfolio",
+   "label": "인터랙티브 디지털 사이니지",
+   "title": "인터랙티브 디지털 사이니지",
+   "sub": "시스템 · 임베디드",
+   "meta": "시스템 · 임베디드 · 2020–2022",
+   "summary": "이기종 디바이스 연동, 서버리스 제어, 상황인지 콘텐츠 추천을 갖춘 인터랙티브 디지털 사이니지(특허·논문 다수).",
+   "date": "2020–2022",
+   "url": "works/pf-digital-signage/",
+   "path": "/works/pf-digital-signage/"
+  },
+  {
+   "id": "pf:pf-smart-mirror",
+   "type": "portfolio",
+   "label": "스마트미러 비접촉 생체신호 측정",
+   "title": "스마트미러 비접촉 생체신호 측정",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2023",
+   "summary": "카메라 기반 PPG로 맥박 등 생체신호를 비접촉 측정하는 스마트미러 헬스 모니터링.",
+   "date": "2023",
+   "url": "works/pf-smart-mirror/",
+   "path": "/works/pf-smart-mirror/"
+  },
+  {
+   "id": "pf:pf-3d-audio-ip",
+   "type": "portfolio",
+   "label": "모바일 3D 오디오 사운드 렌더링 IP",
+   "title": "모바일 3D 오디오 사운드 렌더링 IP",
+   "sub": "시스템 · 임베디드",
+   "meta": "시스템 · 임베디드 · 2020–2022",
+   "summary": "모바일 기기 내장형 실시간 3D 오디오 렌더링 IP. 리눅스 SW, 칩셋 API 프로토콜, 드라이버 개발.",
+   "date": "2020–2022",
+   "url": "works/pf-3d-audio-ip/",
+   "path": "/works/pf-3d-audio-ip/"
+  },
+  {
+   "id": "pf:pf-incheon-parking-nav",
+   "type": "portfolio",
+   "label": "인천공항 스마트주차 내비게이션 앱",
+   "title": "인천공항 스마트주차 내비게이션 앱",
+   "sub": "실내측위 · 내비",
+   "meta": "실내측위 · 내비 · 2025",
+   "summary": "첨단기술과 주소정보를 융합한 실시간 실내·외 길안내 서비스. 집→실외 내비게이션→실내 주차장→주차 위치→보행 내비게이션→출국장까지 인천공항 주차 동선을 연속 안내한다.",
+   "date": "2025",
+   "url": "works/pf-incheon-parking-nav/",
+   "path": "/works/pf-incheon-parking-nav/"
+  },
+  {
+   "id": "pf:pf-winter-veg-remote-sensing",
+   "type": "portfolio",
+   "label": "항공촬영 기반 월동채소 재배·출하면적 조사",
+   "title": "항공촬영 기반 월동채소 재배·출하면적 조사",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2025",
+   "summary": "항공촬영 영상과 딥러닝(전이학습·객체탐지)을 활용해 월동채소 재배 및 출하 면적을 조사한 AI 원격탐사 과제(1권역 최종보고서).",
+   "date": "2025",
+   "url": "works/pf-winter-veg-remote-sensing/",
+   "path": "/works/pf-winter-veg-remote-sensing/"
+  },
+  {
+   "id": "pf:pf-firefighter-sim",
+   "type": "portfolio",
+   "label": "소방관 체험 시뮬레이션",
+   "title": "소방관 체험 시뮬레이션 (Unity)",
+   "sub": "시뮬레이션 · XR",
+   "meta": "시뮬레이션 · XR · 2024",
+   "summary": "소방안전도시 사업의 소방관 체험 시뮬레이션. Unity로 개발한 체험형 콘텐츠(Windows 실행 빌드)로 현장 시연에 활용했다.",
+   "date": "2024",
+   "url": "works/pf-firefighter-sim/",
+   "path": "/works/pf-firefighter-sim/"
+  },
+  {
+   "id": "pf:pf-indoor-nav-frontend",
+   "type": "portfolio",
+   "label": "화재안전 실내 내비게이션 관제",
+   "title": "화재안전 실내 내비게이션 관제 (프런트엔드)",
+   "sub": "실내측위 · 내비",
+   "meta": "실내측위 · 내비 · 2023",
+   "summary": "KAIST 공과대학 융복합연구센터의 화재안전 실내 내비게이션 관제 시스템 파일럿 서비스 프런트엔드.",
+   "date": "2023",
+   "url": "works/pf-indoor-nav-frontend/",
+   "path": "/works/pf-indoor-nav-frontend/",
+   "ext": [
+    {
+     "href": "https://github.com/UniverseMaker/Indoor-Navigation-Front-end",
+     "kind": "github"
+    }
+   ]
+  },
+  {
+   "id": "pf:pf-indoor-route-php",
+   "type": "portfolio",
+   "label": "노드망 기반 실내 최단경로 엔진",
+   "title": "노드망 기반 실내 최단경로 엔진 (PHP)",
+   "sub": "실내측위 · 내비",
+   "meta": "실내측위 · 내비 · 2023",
+   "summary": "노드망(Node Network)을 이용해 실내 최단경로를 계산하는 PHP 기반 경로탐색 백엔드 모듈.",
+   "date": "2023",
+   "url": "works/pf-indoor-route-php/",
+   "path": "/works/pf-indoor-route-php/",
+   "ext": [
+    {
+     "href": "https://github.com/UniverseMaker/PHP-based-Indoor-Route-Navigation-Module-using-Node-Network",
+     "kind": "github"
+    }
+   ]
+  },
+  {
+   "id": "pf:pf-geojson-nodenet",
+   "type": "portfolio",
+   "label": "GeoJSON → 내비게이션 노드망 변환기",
+   "title": "GeoJSON → 내비게이션 노드망 변환기",
+   "sub": "실내측위 · 내비",
+   "meta": "실내측위 · 내비 · 2023",
+   "summary": "GeoJSON은 선(line) 간 링크 정보가 없어 경로탐색에 바로 쓸 수 없다. 이 도구는 GeoJSON을 최단경로 탐색이 가능한 노드망 JSON으로 변환해 실내·외 내비게이션 모듈의 전처리를 담당한다.",
+   "date": "2023",
+   "url": "works/pf-geojson-nodenet/",
+   "path": "/works/pf-geojson-nodenet/",
+   "ext": [
+    {
+     "href": "https://github.com/UniverseMaker/Geojson-to-Navigation-Node-Network",
+     "kind": "github"
+    }
+   ]
+  },
+  {
+   "id": "pf:pf-seq2seq-watertemp",
+   "type": "portfolio",
+   "label": "Seq2Seq 해수 수온 예측 모델",
+   "title": "Seq2Seq 해수 수온 예측 모델",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2023",
+   "summary": "다변량 입력을 사용하는 Seq2Seq(인코더–디코더) 시계열 모델로 해수 수온을 예측한다. ICTC 2023 발표 논문의 Python·TensorFlow 구현.",
+   "date": "2023",
+   "url": "works/pf-seq2seq-watertemp/",
+   "path": "/works/pf-seq2seq-watertemp/",
+   "ext": [
+    {
+     "href": "https://github.com/UniverseMaker/Seq2Seq-Water-Temperature-Prediction-using-Multivariate-Model",
+     "kind": "github"
+    }
+   ]
+  },
+  {
+   "id": "pf:pf-addresskg",
+   "type": "portfolio",
+   "label": "AddressKG",
+   "title": "AddressKG — 국가주소정보 지식그래프",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2026",
+   "summary": "도로명주소 데이터를 노드와 링크로 분해해 Neo4j 위에 세운 주소 지식그래프. 표준 온톨로지를 따르는 Core Network(HSM — 계층·공간·의미)와 공공데이터를 잇는 External Network(ESC)로 구성되며, 환각 없는 주소 에이전트 ADDi와 3D 시각화, 전 기능 제어 API + 웹 콘솔을 함께 제공한다.",
+   "date": "2026",
+   "url": "works/pf-addresskg/",
+   "path": "/works/pf-addresskg/"
+  },
+  {
+   "id": "pf:pf-citysafety-ai-api",
+   "type": "portfolio",
+   "label": "도시안전 AI API",
+   "title": "도시안전 AI API — 재난 상황 인지 멀티모달 모델 서빙 소프트웨어",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2026",
+   "summary": "영상·센서·공간정보·텍스트 4개 모달리티를 하나의 LLM 백본 위에서 함께 읽어 화재·침수·붕괴 상황을 인지하고, 그 결과를 기관 간 표준 스키마로 주고받는 도시안전 AI 추론 서빙 소프트웨어.",
+   "date": "2026",
+   "url": "works/pf-citysafety-ai-api/",
+   "path": "/works/pf-citysafety-ai-api/"
+  },
+  {
+   "id": "pf:pf-chatbot-platform",
+   "type": "portfolio",
+   "label": "LLM Lab",
+   "title": "LLM Lab — 범용 LLM 테스트·연구 플랫폼",
+   "sub": "AI · R&D",
+   "meta": "AI · R&D · 2026",
+   "summary": "특정 모델이나 벤더에 묶이지 않고, OpenAI 호환 API를 제공하는 어떤 LLM 서버든 연결 프로필 JSON 한 장으로 붙여 곧바로 시험할 수 있게 만든 순수 프런트엔드 연구 플랫폼이다. 빌드 도구도 프레임워크도 없이 index.html을 열면 그대로 실행되며, API 키와 연결 정보는 서버로 올라가지 않고 사용자의 브라우저 저장소에만 남는다.",
+   "date": "2026",
+   "url": "works/pf-chatbot-platform/",
+   "path": "/works/pf-chatbot-platform/",
+   "ext": [
+    {
+     "href": "https://github.com/UniverseMaker/Universal-LLM-Test-Research-Platform",
+     "kind": "github"
+    }
+   ]
+  },
+  {
+   "id": "project:prj-citysafety-ai",
+   "type": "project",
+   "label": "도시안전 AI 모델 개발 및 실증",
+   "title": "도시안전 AI 모델 개발 및 실증",
+   "sub": "산업통상자원부",
+   "meta": "산업통상자원부 · 2026.04–2026.12",
+   "summary": "지역혁신클러스터육성(R&D) 사업의 도시안전 AI 모델 개발·실증.",
+   "date": "2026.04–2026.12",
+   "url": "research.html#:~:text=%EB%8F%84%EC%8B%9C%EC%95%88%EC%A0%84%20AI%20%EB%AA%A8%EB%8D%B8%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%8B%A4%EC%A6%9D",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-dt-health",
+   "type": "project",
+   "label": "AI 기반 디지털 트윈 헬스케어 플랫폼 구축",
+   "title": "AI 기반 디지털 트윈 헬스케어 플랫폼 구축",
+   "sub": "대전광역시청",
+   "meta": "대전광역시청 · 2025.04–2025.12",
+   "summary": "디지털 트윈 기반 헬스케어 플랫폼 구축.",
+   "date": "2025.04–2025.12",
+   "url": "research.html#:~:text=AI%20%EA%B8%B0%EB%B0%98%20%EB%94%94%EC%A7%80%ED%84%B8%20%ED%8A%B8%EC%9C%88%20%ED%97%AC%EC%8A%A4%EC%BC%80%EC%96%B4%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EA%B5%AC%EC%B6%95",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-indoormap",
+   "type": "project",
+   "label": "차세대 실내지도 데이터 구축 및 표준화 방안 연구",
+   "title": "차세대 실내지도 데이터 구축 및 표준화 방안 연구",
+   "sub": "민간 기업",
+   "meta": "민간 기업 · 2024.11–2025.06",
+   "summary": "차세대 실내지도 데이터 구축·표준화 방안 연구.",
+   "date": "2024.11–2025.06",
+   "url": "research.html#:~:text=%EC%B0%A8%EC%84%B8%EB%8C%80%20%EC%8B%A4%EB%82%B4%EC%A7%80%EB%8F%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B5%AC%EC%B6%95%20%EB%B0%8F%20%ED%91%9C%EC%A4%80%ED%99%94%20%EB%B0%A9%EC%95%88%20%EC%97%B0%EA%B5%AC",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-mobility",
+   "type": "project",
+   "label": "광역권 도시를 위한 차세대 AI 융합 모빌리티 시뮬레이션 및 예측·활용 기술 개발",
+   "title": "광역권 도시를 위한 차세대 AI 융합 모빌리티 시뮬레이션 및 예측·활용 기술 개발",
+   "sub": "과학기술정보통신부",
+   "meta": "과학기술정보통신부 · 2024.07–2027.12",
+   "summary": "광역권 도시 차세대 AI 융합 모빌리티 시뮬레이션·예측 기술 개발.",
+   "date": "2024.07–2027.12",
+   "url": "research.html#:~:text=%EA%B4%91%EC%97%AD%EA%B6%8C%20%EB%8F%84%EC%8B%9C%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EC%B0%A8%EC%84%B8%EB%8C%80%20AI%20%EC%9C%B5%ED%95%A9%20%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0%20%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%B0%8F%20%EC%98%88%EC%B8%A1%C2%B7%ED%99%9C%EC%9A%A9%20%EA%B8%B0%EC%88%A0%20%EA%B0%9C%EB%B0%9C",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-parking",
+   "type": "project",
+   "label": "주소기반 주차정보 구축 및 주차내비게이션 서비스 모델 실증",
+   "title": "주소기반 주차정보 구축 및 주차내비게이션 서비스 모델 실증",
+   "sub": "국토교통부",
+   "meta": "국토교통부 · 2024.07–2025.01",
+   "summary": "주소기반 주차정보·주차내비게이션 서비스 모델 실증.",
+   "date": "2024.07–2025.01",
+   "url": "research.html#:~:text=%EC%A3%BC%EC%86%8C%EA%B8%B0%EB%B0%98%20%EC%A3%BC%EC%B0%A8%EC%A0%95%EB%B3%B4%20%EA%B5%AC%EC%B6%95%20%EB%B0%8F%20%EC%A3%BC%EC%B0%A8%EB%82%B4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EB%AA%A8%EB%8D%B8%20%EC%8B%A4%EC%A6%9D",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-waterpipe",
+   "type": "project",
+   "label": "불규칙 시계열 데이터 예측을 위한 AI 모델 협력 연구개발",
+   "title": "불규칙 시계열 데이터 예측을 위한 AI 모델 협력 연구개발",
+   "sub": "대전광역시청",
+   "meta": "대전광역시청 · 2024.04–2026.12",
+   "summary": "불규칙 시계열 예측 AI모델(상수도 관로 파손·누수 예측) 협력 연구개발.",
+   "date": "2024.04–2026.12",
+   "url": "research.html#:~:text=%EB%B6%88%EA%B7%9C%EC%B9%99%20%EC%8B%9C%EA%B3%84%EC%97%B4%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%98%88%EC%B8%A1%EC%9D%84%20%EC%9C%84%ED%95%9C%20AI%20%EB%AA%A8%EB%8D%B8%20%ED%98%91%EB%A0%A5%20%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-indoornav",
+   "type": "project",
+   "label": "대단위 입체공간 주소기반 실내내비게이션 구현",
+   "title": "대단위 입체공간 주소기반 실내내비게이션 구현",
+   "sub": "대전광역시청",
+   "meta": "대전광역시청 · 2023.09–2024.04",
+   "summary": "대단위 입체공간 주소기반 실내내비게이션 구현.",
+   "date": "2023.09–2024.04",
+   "url": "research.html#:~:text=%EB%8C%80%EB%8B%A8%EC%9C%84%20%EC%9E%85%EC%B2%B4%EA%B3%B5%EA%B0%84%20%EC%A3%BC%EC%86%8C%EA%B8%B0%EB%B0%98%20%EC%8B%A4%EB%82%B4%EB%82%B4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98%20%EA%B5%AC%ED%98%84",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-khnp",
+   "type": "project",
+   "label": "한수원 원전 빅데이터 플랫폼 AI 분석모델 개발 및 딥러닝 선행모델 조사·자문",
+   "title": "한수원 원전 빅데이터 플랫폼 AI 분석모델 개발 및 딥러닝 선행모델 조사·자문",
+   "sub": "한국수력원자력",
+   "meta": "한국수력원자력 · 2023.06–2024.04",
+   "summary": "한수원 원전 빅데이터 플랫폼 AI 분석·딥러닝 선행모델 자문.",
+   "date": "2023.06–2024.04",
+   "url": "research.html#:~:text=%ED%95%9C%EC%88%98%EC%9B%90%20%EC%9B%90%EC%A0%84%20%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20AI%20%EB%B6%84%EC%84%9D%EB%AA%A8%EB%8D%B8%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EB%94%A5%EB%9F%AC%EB%8B%9D%20%EC%84%A0%ED%96%89%EB%AA%A8%EB%8D%B8%20%EC%A1%B0%EC%82%AC%C2%B7%EC%9E%90%EB%AC%B8",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-ar-sports",
+   "type": "project",
+   "label": "AR 증강현실 스포츠 고도화 연구",
+   "title": "AR 증강현실 스포츠 고도화 연구",
+   "sub": "민간 기업",
+   "meta": "민간 기업 · 2023.05–2025.04",
+   "summary": "AR·증강현실 스포츠 고도화 연구.",
+   "date": "2023.05–2025.04",
+   "url": "research.html#:~:text=AR%20%EC%A6%9D%EA%B0%95%ED%98%84%EC%8B%A4%20%EC%8A%A4%ED%8F%AC%EC%B8%A0%20%EA%B3%A0%EB%8F%84%ED%99%94%20%EC%97%B0%EA%B5%AC",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-firesafe",
+   "type": "project",
+   "label": "융·복합 데이터 활용 실감형 소방안전도시 구축",
+   "title": "융·복합 데이터 활용 실감형 소방안전도시 구축",
+   "sub": "대전광역시청",
+   "meta": "대전광역시청 · 2023.05–2025.09",
+   "summary": "융복합 데이터 기반 실감형 소방안전도시 구축.",
+   "date": "2023.05–2025.09",
+   "url": "research.html#:~:text=%EC%9C%B5%C2%B7%EB%B3%B5%ED%95%A9%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%99%9C%EC%9A%A9%20%EC%8B%A4%EA%B0%90%ED%98%95%20%EC%86%8C%EB%B0%A9%EC%95%88%EC%A0%84%EB%8F%84%EC%8B%9C%20%EA%B5%AC%EC%B6%95",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-infection",
+   "type": "project",
+   "label": "신종 감염병 해외유입 예측 및 지능적 차단 기술개발",
+   "title": "신종 감염병 해외유입 예측 및 지능적 차단 기술개발",
+   "sub": "행정안전부",
+   "meta": "행정안전부 · 2023.05–2023.12",
+   "summary": "역학조사관 보조 에이전트·시계열 예측 기반 신종 감염병 해외유입 예측·차단.",
+   "date": "2023.05–2023.12",
+   "url": "research.html#:~:text=%EC%8B%A0%EC%A2%85%20%EA%B0%90%EC%97%BC%EB%B3%91%20%ED%95%B4%EC%99%B8%EC%9C%A0%EC%9E%85%20%EC%98%88%EC%B8%A1%20%EB%B0%8F%20%EC%A7%80%EB%8A%A5%EC%A0%81%20%EC%B0%A8%EB%8B%A8%20%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-health-server",
+   "type": "project",
+   "label": "건강정보 관리용 서버 구성 기획 및 요소기술 개발",
+   "title": "건강정보 관리용 서버 구성 기획 및 요소기술 개발",
+   "sub": "민간 기업",
+   "meta": "민간 기업 · 2023.05–2024.11",
+   "summary": "건강정보 관리 서버 구성 기획·요소기술 개발.",
+   "date": "2023.05–2024.11",
+   "url": "research.html#:~:text=%EA%B1%B4%EA%B0%95%EC%A0%95%EB%B3%B4%20%EA%B4%80%EB%A6%AC%EC%9A%A9%20%EC%84%9C%EB%B2%84%20%EA%B5%AC%EC%84%B1%20%EA%B8%B0%ED%9A%8D%20%EB%B0%8F%20%EC%9A%94%EC%86%8C%EA%B8%B0%EC%88%A0%20%EA%B0%9C%EB%B0%9C",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-smarthealth",
+   "type": "project",
+   "label": "스마트 헬스 시스템을 활용한 1인가구 건강 모니터링",
+   "title": "스마트 헬스 시스템을 활용한 1인가구 건강 모니터링",
+   "sub": "과학기술정보통신부",
+   "meta": "과학기술정보통신부 · 2023.05–2023.11",
+   "summary": "생활환경 맞춤형 스마트 헬스 기반 1인가구 건강 모니터링.",
+   "date": "2023.05–2023.11",
+   "url": "research.html#:~:text=%EC%8A%A4%EB%A7%88%ED%8A%B8%20%ED%97%AC%EC%8A%A4%20%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%201%EC%9D%B8%EA%B0%80%EA%B5%AC%20%EA%B1%B4%EA%B0%95%20%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-chatbot",
+   "type": "project",
+   "label": "독거 중고령자 디지털 헬스케어 AI 치료적 의사소통 챗봇 연구",
+   "title": "독거 중고령자 디지털 헬스케어 AI 치료적 의사소통 챗봇 연구",
+   "sub": "과학기술정보통신부",
+   "meta": "과학기술정보통신부 · 2021.06–2023.02",
+   "summary": "독거 중고령자 대상 AI 기반 치료적 의사소통 챗봇 연구.",
+   "date": "2021.06–2023.02",
+   "url": "research.html#:~:text=%EB%8F%85%EA%B1%B0%20%EC%A4%91%EA%B3%A0%EB%A0%B9%EC%9E%90%20%EB%94%94%EC%A7%80%ED%84%B8%20%ED%97%AC%EC%8A%A4%EC%BC%80%EC%96%B4%20AI%20%EC%B9%98%EB%A3%8C%EC%A0%81%20%EC%9D%98%EC%82%AC%EC%86%8C%ED%86%B5%20%EC%B1%97%EB%B4%87%20%EC%97%B0%EA%B5%AC",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-immersive",
+   "type": "project",
+   "label": "실감콘텐츠 단말 기술 연구개발",
+   "title": "실감콘텐츠 단말 기술 연구개발",
+   "sub": "과학기술정보통신부",
+   "meta": "과학기술정보통신부 · 2020.07–2022.12",
+   "summary": "실감콘텐츠 단말 기술 연구개발.",
+   "date": "2020.07–2022.12",
+   "url": "research.html#:~:text=%EC%8B%A4%EA%B0%90%EC%BD%98%ED%85%90%EC%B8%A0%20%EB%8B%A8%EB%A7%90%20%EA%B8%B0%EC%88%A0%20%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C",
+   "path": "/research.html"
+  },
+  {
+   "id": "project:prj-3daudio",
+   "type": "project",
+   "label": "모바일 내장형 실시간 3D 오디오 사운드 렌더링 IP 개발",
+   "title": "모바일 내장형 실시간 3D 오디오 사운드 렌더링 IP 개발",
+   "sub": "산업통상자원부",
+   "meta": "산업통상자원부 · 2020.06–2022.07",
+   "summary": "모바일 내장형 실시간 3D 오디오 사운드 렌더링 IP 개발.",
+   "date": "2020.06–2022.07",
+   "url": "research.html#:~:text=%EB%AA%A8%EB%B0%94%EC%9D%BC%20%EB%82%B4%EC%9E%A5%ED%98%95%20%EC%8B%A4%EC%8B%9C%EA%B0%84%203D%20%EC%98%A4%EB%94%94%EC%98%A4%20%EC%82%AC%EC%9A%B4%EB%93%9C%20%EB%A0%8C%EB%8D%94%EB%A7%81%20IP%20%EA%B0%9C%EB%B0%9C",
+   "path": "/research.html"
+  },
+  {
+   "id": "article:openai-fine-tuning-data-format",
+   "type": "article",
+   "label": "OpenAI ChatGPT Fine-tuning Data Format / 학습데이터 작성 방법",
+   "title": "OpenAI ChatGPT Fine-tuning Data Format / 학습데이터 작성 방법",
+   "sub": "블로그 · LLM",
+   "meta": "AI · 노트 · LLM · 2024-04-18",
+   "summary": "OpenAI 파인튜닝용 학습데이터는 .jsonl 파일로 작성한다. 대화형, 프롬프트 쌍, 멀티턴(weight) 세 가지 형식의 예시와 Python으로 간단히 출력하는 코드.",
+   "date": "2024-04-18",
+   "url": "articles/openai-fine-tuning-data-format/",
+   "path": "/articles/openai-fine-tuning-data-format/"
+  },
+  {
+   "id": "article:ontology-schema-first-knowledge-graph",
+   "type": "article",
+   "label": "데이터보다 스키마가 먼저다",
+   "title": "데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-09-01",
+   "summary": "지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다.…",
+   "date": "2026-09-01",
+   "url": "articles/ontology-schema-first-knowledge-graph/",
+   "path": "/articles/ontology-schema-first-knowledge-graph/"
+  },
+  {
+   "id": "article:address-graph-disaster-perception-stack",
+   "type": "article",
+   "label": "어디서 무슨 일이 일어났는가",
+   "title": "어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-08-31",
+   "summary": "재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.",
+   "date": "2026-08-31",
+   "url": "articles/address-graph-disaster-perception-stack/",
+   "path": "/articles/address-graph-disaster-perception-stack/"
+  },
+  {
+   "id": "article:genai-copyright-data-licensing",
+   "type": "article",
+   "label": "학습이라는 이름의 채굴",
+   "title": "학습이라는 이름의 채굴: 생성형 AI 저작권·데이터 라이선싱 전쟁",
+   "sub": "특별기고 · AI 정책",
+   "meta": "Tech · 이슈 · AI 정책 · 2026-08-26",
+   "summary": "생성형 AI는 인류가 수백 년 쌓아 온 글과 그림과 코드를 삼켜 만들어졌다. 그 삼킴은 공정이용이라는 오래된 방패 뒤에 서 있다. 그러나 2025년, 법정과 시장은 방패의 크기를 다시 재기 시작했다. 소송과 15억 달러의 합의, 조용히 확산되는 라이선싱 딜, 웹의 문을 닫는 ‘콘텐츠 시그널’, 그리고 출처를 되묻는 기술 — 학습 데이터를 둘러싼 이 전쟁의 지형을 차분히 그려 본다.",
+   "date": "2026-08-26",
+   "url": "articles/genai-copyright-data-licensing/",
+   "path": "/articles/genai-copyright-data-licensing/"
+  },
+  {
+   "id": "article:ai-agent-reliability-evals",
+   "type": "article",
+   "label": "데모는 되는데, 프로덕션에서 무너지는 이유",
+   "title": "데모는 되는데, 프로덕션에서 무너지는 이유",
+   "sub": "특별기고 · AI 에이전트",
+   "meta": "AI · 기술해설 · AI 에이전트 · 2026-08-25",
+   "summary": "회의실 시연에서는 흠잡을 데 없던 AI 에이전트가, 막상 실전 트래픽 위에 올려놓으면 무너진다. 문제는 대개 모델의 지능이 아니라 신뢰성이다. 한 번 성공하는 것과 매번 성공하는 것은 전혀 다른 공학이기 때문이다. 이 글은 에이전트가 왜 무너지는지, 그것을 어떻게 평가(evals)하고, 무너져도 안전하도록 어떤 가드레일을 깔아야 하는지를 실전 배치의 관점에서 차분히 정리한다.",
+   "date": "2026-08-25",
+   "url": "articles/ai-agent-reliability-evals/",
+   "path": "/articles/ai-agent-reliability-evals/"
+  },
+  {
+   "id": "article:reasoning-models-test-time-compute",
+   "type": "article",
+   "label": "더 키우기보다 더 생각하게",
+   "title": "더 키우기보다 더 생각하게: 추론형 LLM과 테스트타임 컴퓨트의 경제학",
+   "sub": "특별기고 · AI 모델",
+   "meta": "AI · 기술해설 · AI 모델 · 2026-08-24",
+   "summary": "지난 몇 해 AI의 성장 공식은 단순했다. 더 큰 모델, 더 많은 데이터, 더 많은 학습 컴퓨트. 그런데 2024년 말부터 무게중심이 조용히 옮겨갔다. 모델을 키우는 대신 추론하는 순간에 더 오래 생각하게 만드는 쪽으로. 이 글은 그 전환의 배경과 원리, 그리고 토큰·지연·비용이 얽힌 새로운 경제학을 차분히 해부한다.",
+   "date": "2026-08-24",
+   "url": "articles/reasoning-models-test-time-compute/",
+   "path": "/articles/reasoning-models-test-time-compute/"
+  },
+  {
+   "id": "article:rag-architectures-hallucination",
+   "type": "article",
+   "label": "검색이 지능을 구원하는 네 가지 방법",
+   "title": "검색이 지능을 구원하는 네 가지 방법 — Lexical·Semantic·Hybrid·Graph RAG와 환각의 해부",
+   "sub": "RAG · 검색증강",
+   "meta": "AI · 기술해설 · RAG · 검색증강 · 2026-07-27",
+   "summary": "대형언어모델의 지식은 학습이 끝나는 순간 굳어 버린다. 검색증강생성(RAG)은 모델 바깥의 문서를 끌어와 그 빈틈을 메운다. Lexical·Semantic·Hybrid·Graph 네 검색 아키텍처를 원리부터 해부하고, 그것이 환각을 어떻게 줄이며 무엇이 여전히 남는지를 짚는다.",
+   "date": "2026-07-27",
+   "url": "articles/rag-architectures-hallucination/",
+   "path": "/articles/rag-architectures-hallucination/"
+  },
+  {
+   "id": "article:mcp-agent-interop-standard",
+   "type": "article",
+   "label": "AI의 HTTP가 된 프로토콜",
+   "title": "AI의 HTTP가 된 프로토콜: MCP와 상호운용성 표준 전쟁",
+   "sub": "특별기고 · AI 에이전트",
+   "meta": "AI · 기술해설 · AI 에이전트 · 2026-07-18",
+   "summary": "챗봇이 ‘행동하는 에이전트’로 바뀌는 순간, 병목은 지능이 아니라 연결의 표준이 된다. Anthropic이 공개한 MCP가 사실상 표준이 되기까지, 그 구조와 정치학, 남은 보안 숙제를 해부한다.",
+   "date": "2026-07-18",
+   "url": "articles/mcp-agent-interop-standard/",
+   "path": "/articles/mcp-agent-interop-standard/"
+  },
+  {
+   "id": "article:abliterated-ai-safety",
+   "type": "article",
+   "label": "거부를 지운 모델",
+   "title": "거부를 지운 모델: Abliterated LLM의 위험과 존재 이유",
+   "sub": "AI 안전",
+   "meta": "AI · 기술해설 · AI 안전 · 2026-07-10",
+   "summary": "언어모델의 ‘거부’는 가중치 속 한 방향으로 표현된다. 그 방향만 지운 무삭제 모델을 정상판과 나란히 시험한 기록, 그리고 위험과 필요 사이의 균형.",
+   "date": "2026-07-10",
+   "url": "articles/abliterated-ai-safety/",
+   "path": "/articles/abliterated-ai-safety/"
+  },
+  {
+   "id": "article:prompt-engineering",
+   "type": "article",
+   "label": "프롬프트 엔지니어링의 과학",
+   "title": "프롬프트 엔지니어링의 과학: 언어모델 성능을 끌어올리는 설계 원리",
+   "sub": "생성형 AI",
+   "meta": "AI · 기술해설 · 생성형 AI · 2026-06-05",
+   "summary": "같은 모델이라도 어떻게 묻느냐에 따라 답이 달라진다. 프롬프트를 ‘기교’가 아니라 ‘공학’으로 다루는 법.",
+   "date": "2026-06-05",
+   "url": "articles/prompt-engineering/",
+   "path": "/articles/prompt-engineering/"
+  },
+  {
+   "id": "article:seq2seq-forecasting",
+   "type": "article",
+   "label": "시계열을 번역하다",
+   "title": "시계열을 번역하다: Seq2Seq로 미래를 예측하는 법",
+   "sub": "시계열·딥러닝",
+   "meta": "AI · 기술해설 · 시계열·딥러닝 · 2026-06-09",
+   "summary": "기계번역에 쓰이던 인코더–디코더 구조가 어떻게 수온과 전력 수요, 원전 발전량을 예측하게 되었나.",
+   "date": "2026-06-09",
+   "url": "articles/seq2seq-forecasting/",
+   "path": "/articles/seq2seq-forecasting/"
+  },
+  {
+   "id": "article:infection-curve",
+   "type": "article",
+   "label": "감염병의 곡선을 미리 그리다",
+   "title": "감염병의 곡선을 미리 그리다: 위상 지연을 줄인 예측 모델",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-06-13",
+   "summary": "급변하는 확진자 수를 며칠 늦게 따라가던 모델을, 어떻게 ‘제때’ 반응하게 만들었나.",
+   "date": "2026-06-13",
+   "url": "articles/infection-curve/",
+   "path": "/articles/infection-curve/"
+  },
+  {
+   "id": "article:edge-llm",
+   "type": "article",
+   "label": "GPU 없이 추론하는 언어모델",
+   "title": "GPU 없이 추론하는 언어모델: 현장을 위한 경량 LLM과 GeoLLM",
+   "sub": "경량 LLM",
+   "meta": "AI · 기술해설 · 경량 LLM · 2026-06-17",
+   "summary": "서버도 GPU도 없는 지하시설물 현장에서, 언어모델은 어떻게 작동할 수 있을까.",
+   "date": "2026-06-17",
+   "url": "articles/edge-llm/",
+   "path": "/articles/edge-llm/"
+  },
+  {
+   "id": "article:empathetic-chatbot",
+   "type": "article",
+   "label": "공감하는 기계",
+   "title": "공감하는 기계: 감정 인식 헬스케어 챗봇을 설계하다",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-06-21",
+   "summary": "독거 중고령자의 마음을 읽는 챗봇. 다중 모델과 감정 인식으로 ‘대화의 질’을 끌어올린 기록.",
+   "date": "2026-06-21",
+   "url": "articles/empathetic-chatbot/",
+   "path": "/articles/empathetic-chatbot/"
+  },
+  {
+   "id": "article:contactless-biosignals",
+   "type": "article",
+   "label": "비접촉으로 생체신호를 읽다",
+   "title": "비접촉으로 생체신호를 읽다: 스마트미러와 실감 콘텐츠",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-06-25",
+   "summary": "카메라만으로 맥박을 측정하는 PPG, 그리고 사람을 알아보는 디지털 사이니지 이야기.",
+   "date": "2026-06-25",
+   "url": "articles/contactless-biosignals/",
+   "path": "/articles/contactless-biosignals/"
+  },
+  {
+   "id": "article:bert-medical-classification",
+   "type": "article",
+   "label": "어느 과로 가야 할까",
+   "title": "어느 과로 가야 할까: BERT로 건강상담 글을 분류하다",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-06-27",
+   "summary": "비대면 의료가 일상이 된 시대, 사람들은 병명 대신 증상을 문장으로 털어놓는다. 그 서툰 문장을 읽고 올바른 진료과로 안내하는 다섯 모델의 대결.",
+   "date": "2026-06-27",
+   "url": "articles/bert-medical-classification/",
+   "path": "/articles/bert-medical-classification/"
+  },
+  {
+   "id": "article:data-augmentation-activation",
+   "type": "article",
+   "label": "데이터와 활성함수, 두 개의 작은 지렛대",
+   "title": "데이터와 활성함수, 두 개의 작은 지렛대",
+   "sub": "딥러닝",
+   "meta": "AI · 기술해설 · 딥러닝 · 2026-06-28",
+   "summary": "모델을 키우지 않고도 신경망 성능을 끌어올리는 법 — 유의어 군집으로 데이터를 늘리고, 활성함수를 비대칭으로 조합하다.",
+   "date": "2026-06-28",
+   "url": "articles/data-augmentation-activation/",
+   "path": "/articles/data-augmentation-activation/"
+  },
+  {
+   "id": "article:waterpipe-prediction",
+   "type": "article",
+   "label": "보이지 않는 관로를 예측하다",
+   "title": "보이지 않는 관로를 예측하다: 불규칙 시계열과 앙상블·언어모델",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-06-30",
+   "summary": "도시의 발밑, 언제 터질지 모르는 상수도 관로. ‘언제 터질까’를 넘어 ‘무엇을 어떻게 고칠까’까지 하나의 시스템으로 이었다.",
+   "date": "2026-06-30",
+   "url": "articles/waterpipe-prediction/",
+   "path": "/articles/waterpipe-prediction/"
+  },
+  {
+   "id": "article:parallel-simulation-ape",
+   "type": "article",
+   "label": "시간이 곧 성능이다",
+   "title": "시간이 곧 성능이다: 적응형 병렬처리로 시뮬레이션을 가속하다",
+   "sub": "시스템·HPC",
+   "meta": "AI · 기술해설 · 시스템·HPC · 2026-07-01",
+   "summary": "대도시 규모의 교통 시뮬레이션은 정확해질수록 느려진다. AI가 부하를 예측해 24개 코어에 계산을 나눠 담는 APE의 기록.",
+   "date": "2026-07-01",
+   "url": "articles/parallel-simulation-ape/",
+   "path": "/articles/parallel-simulation-ape/"
+  },
+  {
+   "id": "article:mmwave-georeferencing",
+   "type": "article",
+   "label": "카메라 없이 지도 위에 사람을 그리다",
+   "title": "카메라 없이 지도 위에 사람을 그리다: mmWave 지리참조",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-07-03",
+   "summary": "밀리미터파 레이더는 사람을 영상이 아니라 한 무리의 ‘점’으로 본다. 평균 3.5cm 오차로 실내를 지리참조하고, 이를 경기장 규모로 키운 이야기.",
+   "date": "2026-07-03",
+   "url": "articles/mmwave-georeferencing/",
+   "path": "/articles/mmwave-georeferencing/"
+  },
+  {
+   "id": "article:geollm-knowledge-graph",
+   "type": "article",
+   "label": "지도를 읽는 언어모델",
+   "title": "지도를 읽는 언어모델: GeoLLM과 지식그래프",
+   "sub": "생성형 AI",
+   "meta": "AI · 기술해설 · 생성형 AI · 2026-07-04",
+   "summary": "“가장 가까운 소각장이 어디냐”는 물음에 언어모델은 그럴듯하지만 틀린 답을 낸다. RAG·PostGIS·지식그래프로 그 빈틈을 메운 GeoLLM/GNLM 구축기.",
+   "date": "2026-07-04",
+   "url": "articles/geollm-knowledge-graph/",
+   "path": "/articles/geollm-knowledge-graph/"
+  },
+  {
+   "id": "article:llm-spatial-reasoning",
+   "type": "article",
+   "label": "LLM은 공간을 이해하는가",
+   "title": "LLM은 공간을 이해하는가: 7,650문항 공간추론 벤치마크",
+   "sub": "연구 회고",
+   "meta": "Research · 회고 · 연구 회고 · 2026-07-05",
+   "summary": "지도를 읽는 일은 사람에게 너무 당연하다. 6개 대형언어모델을 7,650문항으로 해부하며 ‘공간을 이해한다’는 말의 무게를 다시 쟀다.",
+   "date": "2026-07-05",
+   "url": "articles/llm-spatial-reasoning/",
+   "path": "/articles/llm-spatial-reasoning/"
+  }
+ ],
+ "edges": [
+  {
+   "s": "me",
+   "t": "field:llm",
+   "r": "field",
+   "why": "홈 저자 카드의 관심분야",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "홈 저자 카드의 관심분야",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "홈 저자 카드의 관심분야",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "홈 저자 카드의 관심분야",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:kg",
+   "r": "field",
+   "why": "홈 저자 카드의 관심분야",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:sim",
+   "r": "field",
+   "why": "홈 저자 카드의 관심분야",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:safety",
+   "r": "field",
+   "why": "홈 저자 카드의 관심분야",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:health",
+   "r": "field",
+   "why": "홈 「주제로 둘러보기」 칩",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:xr",
+   "r": "field",
+   "why": "홈 「주제로 둘러보기」 칩",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "me",
+   "t": "field:dl",
+   "r": "field",
+   "why": "프로필 역량(기술) 칩",
+   "basis": [
+    "site-label"
+   ]
+  },
+  {
+   "s": "paper:ieee-access-distributed-mmwave",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「mmWave」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:ieee-access-geo-kg",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「지식그래프」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:ieee-access-gnlm",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「언어모델」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:ieee-access-gnlm",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「공간추론」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:ieee-access-spatial-repr",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:ieee-access-spatial-repr",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「공간추론」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:jwe-prompt-engineering",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「언어모델」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:cmes-bert-health",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「건강」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:cmes-bert-health",
+   "t": "field:dl",
+   "r": "field",
+   "why": "제목에 「BERT」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iceccme2026-predictive-load-balancing",
+   "t": "field:sim",
+   "r": "field",
+   "why": "제목에 「부하 분산」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:apcc2024-mmwave-pointcloud",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「mmWave」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:ictc2023-seq2seq-temp",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "제목에 「Seq2Seq」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:ictc2023-electricity-demand",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "제목에 「시계열」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-multiturn-weather",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-dvi-signage",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-dvi-signage",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「실감」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-webdb-signage",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「실감」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-multimodel-chatbot",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-emotion-chatbot",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-indoor-signage",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「사이니지」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-contactless-mirror",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「건강」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-ml-signage",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「사이니지」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:iaser-proxy-signage",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「사이니지」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:kci-wordgroup-rnn",
+   "t": "field:dl",
+   "r": "field",
+   "why": "제목에 「RNN」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:kci-interactive-signage",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「사이니지」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:dcs2026-indoor-network-tool",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「실내이동」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:dom-elu-activation",
+   "t": "field:dl",
+   "r": "field",
+   "why": "제목에 「순환신경망」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:dom-opensource-chatbot",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:dom-dialogflow-healthcare",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "paper:dom-dialogflow-healthcare",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「헬스」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "patent:pat-mmwave-pointcloud-geopositioning",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「mmWave」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "patent:pat-hierarchical-chatbot",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "patent:pat-hierarchical-chatbot",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「헬스」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "patent:pat-multimodel-healthcare",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "patent:pat-multimodel-healthcare",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「헬스」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "patent:pat-dualscreen-signage",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「사이니지」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "sw:sw-signage-template",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「사이니지」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "sw:sw-health-qa-bigdata",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「건강」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "sw:sw-portal-health-qa",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「건강」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "sw:sw-dialogflow-tool",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "sw:sw-rasa-tool",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-geollm",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-geollm",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「GeoLLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-waterpipe",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "태그에 「시계열」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-khnp-forecast",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "태그에 「시계열」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-mmwave-monitoring",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「mmWave」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-digital-signage",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「사이니지」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-smart-mirror",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「생체신호」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-incheon-parking-nav",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「내비게이션」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-winter-veg-remote-sensing",
+   "t": "field:dl",
+   "r": "field",
+   "why": "태그에 「딥러닝」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-firefighter-sim",
+   "t": "field:xr",
+   "r": "field",
+   "why": "분류에 「XR」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-indoor-nav-frontend",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「내비게이션」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-indoor-route-php",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「노드망」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-geojson-nodenet",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「노드망」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-seq2seq-watertemp",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "제목에 「Seq2Seq」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-addresskg",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「지식그래프」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-citysafety-ai-api",
+   "t": "field:llm",
+   "r": "field",
+   "why": "태그에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "pf:pf-chatbot-platform",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-dt-health",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「헬스」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-indoormap",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「실내지도」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-mobility",
+   "t": "field:sim",
+   "r": "field",
+   "why": "제목에 「모빌리티 시뮬레이션」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-parking",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「내비게이션」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-waterpipe",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "제목에 「시계열」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-indoornav",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「내비게이션」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-khnp",
+   "t": "field:dl",
+   "r": "field",
+   "why": "제목에 「딥러닝」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-ar-sports",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「증강현실」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-firesafe",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「실감」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-infection",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "설명에 「시계열」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-health-server",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「건강」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-smarthealth",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「헬스」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-chatbot",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-chatbot",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「헬스」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "project:prj-immersive",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「실감」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:openai-fine-tuning-data-format",
+   "t": "field:llm",
+   "r": "field",
+   "why": "태그에 「파인튜닝」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:ontology-schema-first-knowledge-graph",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「지식그래프」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:address-graph-disaster-perception-stack",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「지식그래프」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:genai-copyright-data-licensing",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「생성형」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:ai-agent-reliability-evals",
+   "t": "field:llm",
+   "r": "field",
+   "why": "태그에 「AI에이전트」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:reasoning-models-test-time-compute",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:rag-architectures-hallucination",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「RAG」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:rag-architectures-hallucination",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「Graph RAG」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:mcp-agent-interop-standard",
+   "t": "field:llm",
+   "r": "field",
+   "why": "태그에 「AI에이전트」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:abliterated-ai-safety",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:abliterated-ai-safety",
+   "t": "field:safety",
+   "r": "field",
+   "why": "태그에 「AI안전」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:prompt-engineering",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「언어모델」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:seq2seq-forecasting",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "제목에 「시계열」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:seq2seq-forecasting",
+   "t": "field:dl",
+   "r": "field",
+   "why": "태그에 「딥러닝」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:infection-curve",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "태그에 「시계열」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:edge-llm",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:edge-llm",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「GeoLLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "field:dialog",
+   "r": "field",
+   "why": "제목에 「챗봇」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「헬스」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「생체신호」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "field:xr",
+   "r": "field",
+   "why": "제목에 「실감」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:bert-medical-classification",
+   "t": "field:health",
+   "r": "field",
+   "why": "제목에 「건강」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:bert-medical-classification",
+   "t": "field:dl",
+   "r": "field",
+   "why": "제목에 「BERT」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:data-augmentation-activation",
+   "t": "field:dl",
+   "r": "field",
+   "why": "제목에 「활성함수」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:waterpipe-prediction",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「언어모델」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:waterpipe-prediction",
+   "t": "field:timeseries",
+   "r": "field",
+   "why": "제목에 「시계열」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:parallel-simulation-ape",
+   "t": "field:sim",
+   "r": "field",
+   "why": "제목에 「병렬」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:mmwave-georeferencing",
+   "t": "field:indoor",
+   "r": "field",
+   "why": "제목에 「mmWave」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:geollm-knowledge-graph",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:geollm-knowledge-graph",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「지식그래프」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:llm-spatial-reasoning",
+   "t": "field:llm",
+   "r": "field",
+   "why": "제목에 「LLM」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:llm-spatial-reasoning",
+   "t": "field:kg",
+   "r": "field",
+   "why": "제목에 「공간추론」",
+   "basis": [
+    "keyword"
+   ]
+  },
+  {
+   "s": "article:mmwave-georeferencing",
+   "t": "paper:ieee-access-distributed-mmwave",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:geollm-knowledge-graph",
+   "t": "paper:ieee-access-geo-kg",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:geollm-knowledge-graph",
+   "t": "paper:ieee-access-gnlm",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:llm-spatial-reasoning",
+   "t": "paper:ieee-access-spatial-repr",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결 / 기고 「7,650문항 공간추론 벤치마크」 ↔ 논문 「6개 대형언어모델을 7,650문항으로 평가」",
+   "basis": [
+    "site-link",
+    "quote"
+   ]
+  },
+  {
+   "s": "article:prompt-engineering",
+   "t": "paper:jwe-prompt-engineering",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:bert-medical-classification",
+   "t": "paper:cmes-bert-health",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:mmwave-georeferencing",
+   "t": "paper:apcc2024-mmwave-pointcloud",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:seq2seq-forecasting",
+   "t": "paper:ictc2023-seq2seq-temp",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:seq2seq-forecasting",
+   "t": "paper:ictc2023-electricity-demand",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "paper:iaser-multiturn-weather",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "paper:iaser-dvi-signage",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "paper:iaser-webdb-signage",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "paper:iaser-multimodel-chatbot",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "paper:iaser-emotion-chatbot",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "paper:iaser-indoor-signage",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "paper:iaser-contactless-mirror",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "paper:iaser-ml-signage",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "paper:iaser-proxy-signage",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:data-augmentation-activation",
+   "t": "paper:kci-wordgroup-rnn",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "paper:kci-interactive-signage",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:data-augmentation-activation",
+   "t": "paper:dom-elu-activation",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "paper:dom-dialogflow-healthcare",
+   "r": "explain",
+   "why": "논문 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:mmwave-georeferencing",
+   "t": "patent:pat-mmwave-pointcloud-geopositioning",
+   "r": "explain",
+   "why": "특허 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "patent:pat-hierarchical-chatbot",
+   "r": "explain",
+   "why": "특허 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "patent:pat-multimodel-healthcare",
+   "r": "explain",
+   "why": "특허 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "patent:pat-dualscreen-signage",
+   "r": "explain",
+   "why": "특허 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:geollm-knowledge-graph",
+   "t": "pf:pf-geollm",
+   "r": "explain",
+   "why": "포트폴리오 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:waterpipe-prediction",
+   "t": "pf:pf-waterpipe",
+   "r": "explain",
+   "why": "포트폴리오 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:seq2seq-forecasting",
+   "t": "pf:pf-khnp-forecast",
+   "r": "explain",
+   "why": "포트폴리오 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:mmwave-georeferencing",
+   "t": "pf:pf-mmwave-monitoring",
+   "r": "explain",
+   "why": "포트폴리오 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "pf:pf-digital-signage",
+   "r": "explain",
+   "why": "포트폴리오 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:contactless-biosignals",
+   "t": "pf:pf-smart-mirror",
+   "r": "explain",
+   "why": "포트폴리오 상세 페이지가 이 기고를 관련 기고로 연결",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:ontology-schema-first-knowledge-graph",
+   "t": "pf:pf-addresskg",
+   "r": "explain",
+   "why": "기고 본문이 이 상세 페이지를 직접 링크",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:ontology-schema-first-knowledge-graph",
+   "t": "paper:ieee-access-geo-kg",
+   "r": "explain",
+   "why": "기고 본문이 이 상세 페이지를 직접 링크",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:ontology-schema-first-knowledge-graph",
+   "t": "paper:ieee-access-gnlm",
+   "r": "explain",
+   "why": "기고 본문이 이 상세 페이지를 직접 링크",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:ontology-schema-first-knowledge-graph",
+   "t": "pf:pf-citysafety-ai-api",
+   "r": "explain",
+   "why": "기고 본문이 이 상세 페이지를 직접 링크",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:address-graph-disaster-perception-stack",
+   "t": "pf:pf-addresskg",
+   "r": "explain",
+   "why": "기고 본문이 이 상세 페이지를 직접 링크",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "article:address-graph-disaster-perception-stack",
+   "t": "pf:pf-citysafety-ai-api",
+   "r": "explain",
+   "why": "기고 본문이 이 상세 페이지를 직접 링크",
+   "basis": [
+    "site-link"
+   ]
+  },
+  {
+   "s": "pf:pf-citysafety-ai-api",
+   "t": "project:prj-citysafety-ai",
+   "r": "output",
+   "why": "포트폴리오 메타 「지역혁신클러스터육성(R&D) 도시안전 AI」 ↔ 과제명 「도시안전 AI 모델 개발 및 실증」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-waterpipe",
+   "t": "project:prj-waterpipe",
+   "r": "output",
+   "why": "포트폴리오 「불규칙 시계열 데이터로 관로 파손·누수를 예측」 ↔ 과제 설명 「상수도 관로 파손·누수 예측」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-khnp-forecast",
+   "t": "project:prj-khnp",
+   "r": "output",
+   "why": "포트폴리오 「원전 발전량 예측 (한수원)」 ↔ 과제명 「한수원 원전 빅데이터 플랫폼 AI 분석모델 개발…」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-firefighter-sim",
+   "t": "project:prj-firesafe",
+   "r": "output",
+   "why": "포트폴리오 「소방안전도시 사업의 소방관 체험 시뮬레이션」 ↔ 과제명 「융·복합 데이터 활용 실감형 소방안전도시 구축」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-digital-signage",
+   "t": "project:prj-immersive",
+   "r": "output",
+   "why": "포트폴리오 메타 「실감콘텐츠 단말」 ↔ 과제명 「실감콘텐츠 단말 기술 연구개발」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-3d-audio-ip",
+   "t": "project:prj-3daudio",
+   "r": "output",
+   "why": "포트폴리오 「모바일 기기 내장형 실시간 3D 오디오 렌더링 IP」 ↔ 과제명 「모바일 내장형 실시간 3D 오디오 사운드 렌더링 IP 개발」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-incheon-parking-nav",
+   "t": "project:prj-parking",
+   "r": "related",
+   "why": "포트폴리오 「주소정보를 융합한 실시간 실내·외 길안내」 ↔ 과제명 「주소기반 주차정보 구축 및 주차내비게이션 서비스 모델 실증」 — 같은 주제",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-seq2seq-watertemp",
+   "t": "paper:ictc2023-seq2seq-temp",
+   "r": "output",
+   "why": "포트폴리오 설명 「ICTC 2023 발표 논문의 Python·TensorFlow 구현」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-geollm",
+   "t": "paper:ieee-access-gnlm",
+   "r": "output",
+   "why": "포트폴리오 설명 「지식그래프(GNLM)로 QA 정확도 88.4% 달성」 ↔ 논문 「GNLM」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-mmwave-monitoring",
+   "t": "paper:ieee-access-distributed-mmwave",
+   "r": "related",
+   "why": "포트폴리오 메타 「대전 월드컵경기장 실증」 ↔ 논문 도판 「대전 월드컵경기장 도면 위 분산 센서 배치」 — 같은 실증 현장",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-mmwave-monitoring",
+   "t": "paper:apcc2024-mmwave-pointcloud",
+   "r": "related",
+   "why": "포트폴리오 「단일 센서로 평균 3.5cm 지리참조 정밀도를 달성한 연구를 다중 센서·경기장 규모로 확장」 ↔ 논문 「평균 3.5cm 오차」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-geojson-nodenet",
+   "t": "pf:pf-indoor-route-php",
+   "r": "related",
+   "why": "변환기 설명 「GeoJSON을 최단경로 탐색이 가능한 노드망 JSON으로 변환」 ↔ 「노드망 기반 실내 최단경로 엔진」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "pf:pf-chatbot-platform",
+   "t": "article:abliterated-ai-safety",
+   "r": "explain",
+   "why": "포트폴리오 「비검열(abliterated) 모델을 공개 시연하는 페이지」 — 상세 페이지가 이 기고를 링크",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "patent:pat-mmwave-pointcloud-geopositioning",
+   "t": "paper:apcc2024-mmwave-pointcloud",
+   "r": "related",
+   "why": "특허 설명 「APCC 2024 발표 논문 기반」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "patent:pat-dualscreen-signage",
+   "t": "paper:kci-interactive-signage",
+   "r": "related",
+   "why": "논문 설명 「이기종 듀얼스크린 특허 … 학술적 근거」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "patent:pat-multimodel-healthcare",
+   "t": "paper:iaser-multimodel-chatbot",
+   "r": "related",
+   "why": "특허 「멀티 모델 헬스케어 챗봇」 ↔ 논문 「다중 모델 챗봇 구조 연구」 — 같은 주제",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "sw:sw-health-qa-bigdata",
+   "t": "paper:cmes-bert-health",
+   "r": "output",
+   "why": "SW 설명 「BERT 건강상담 분류 연구(SCIE)의 데이터 파이프라인」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "article:empathetic-chatbot",
+   "t": "project:prj-chatbot",
+   "r": "explain",
+   "why": "기고 본문 「독거 중고령 가구의 디지털 헬스케어를 위한 AI 기반 치료적 의사소통 챗봇」 과제 회고",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "article:infection-curve",
+   "t": "project:prj-infection",
+   "r": "explain",
+   "why": "기고 본문 「‘신종 감염병 해외유입 예측 및 지능적 차단 기술개발’ 과제에서」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "article:parallel-simulation-ape",
+   "t": "project:prj-mobility",
+   "r": "explain",
+   "why": "기고 본문 「광역권 도시를 위한 차세대 AI 융합 모빌리티 시뮬레이션」 과제",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "article:parallel-simulation-ape",
+   "t": "paper:iceccme2026-predictive-load-balancing",
+   "r": "related",
+   "why": "기고 요약 「AI가 부하를 예측해 24개 코어에 계산을 나눠 담는 APE」 ↔ 논문 「예측적 부하 분산」 — 같은 주제",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "article:waterpipe-prediction",
+   "t": "project:prj-waterpipe",
+   "r": "explain",
+   "why": "기고 본문 「‘불규칙 시계열 상수도 관로 파손·누수 예측’이라는 과제명」",
+   "basis": [
+    "quote"
+   ]
+  },
+  {
+   "s": "article:edge-llm",
+   "t": "pf:pf-geollm",
+   "r": "explain",
+   "why": "기고 제목 「경량 LLM과 GeoLLM」",
+   "basis": [
+    "quote"
+   ]
+  }
+ ]
+}

@@ -83,6 +83,213 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://daeseungpark.com/graph.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/graph.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/graph.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/graph.html"/>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/timeline.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/timeline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/timeline.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/timeline.html"/>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/book.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/book.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/book.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/00-guide-master-timeline.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/00-guide-master-timeline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/00-guide-master-timeline.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/00-guide-master-timeline.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/01-origins-computation.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/01-origins-computation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/01-origins-computation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/01-origins-computation.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/02-birth-golden-age.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/02-birth-golden-age.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/02-birth-golden-age.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/02-birth-golden-age.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/03-winters-expert-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/03-winters-expert-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/03-winters-expert-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/03-winters-expert-systems.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/04-connectionism-returns.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/04-connectionism-returns.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/04-connectionism-returns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/04-connectionism-returns.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/05-statistical-ml-data.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/05-statistical-ml-data.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/05-statistical-ml-data.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/05-statistical-ml-data.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/06-deep-learning-revolution.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/06-deep-learning-revolution.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/06-deep-learning-revolution.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/06-deep-learning-revolution.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/07-transformers-pretraining.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/07-transformers-pretraining.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/07-transformers-pretraining.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/07-transformers-pretraining.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/08-llm-generative-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/08-llm-generative-era.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/08-llm-generative-era.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/08-llm-generative-era.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/09-inside-llm.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/09-inside-llm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/09-inside-llm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/09-inside-llm.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/10-alignment-safety-evaluation.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/10-alignment-safety-evaluation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/10-alignment-safety-evaluation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/10-alignment-safety-evaluation.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/11-reasoning-test-time-compute.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/11-reasoning-test-time-compute.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/11-reasoning-test-time-compute.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/11-reasoning-test-time-compute.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/12-agentic-ai.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/12-agentic-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/12-agentic-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/12-agentic-ai.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/13-physical-ai-robotics.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/13-physical-ai-robotics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/13-physical-ai-robotics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/13-physical-ai-robotics.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/14-hardware-compute.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/14-hardware-compute.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/14-hardware-compute.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/14-hardware-compute.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/15-data-scaling-economics.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/15-data-scaling-economics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/15-data-scaling-economics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/15-data-scaling-economics.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/16-society-policy-governance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/16-society-policy-governance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/16-society-policy-governance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/16-society-policy-governance.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/17-frontier-2026-outlook.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/17-frontier-2026-outlook.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/17-frontier-2026-outlook.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/17-frontier-2026-outlook.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/18-frontier-models-report-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/18-frontier-models-report-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/18-frontier-models-report-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/18-frontier-models-report-2026.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/ai/19-key-papers-library.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/19-key-papers-library.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/19-key-papers-library.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/19-key-papers-library.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://daeseungpark.com/works/apcc2024-mmwave-pointcloud/</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/apcc2024-mmwave-pointcloud/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/apcc2024-mmwave-pointcloud/"/>
@@ -1152,6 +1359,213 @@
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/graph.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/graph.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/graph.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/graph.html"/>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/timeline.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/timeline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/timeline.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/timeline.html"/>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/book.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/book.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/book.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/book.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/00-guide-master-timeline.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/00-guide-master-timeline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/00-guide-master-timeline.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/00-guide-master-timeline.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/01-origins-computation.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/01-origins-computation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/01-origins-computation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/01-origins-computation.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/02-birth-golden-age.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/02-birth-golden-age.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/02-birth-golden-age.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/02-birth-golden-age.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/03-winters-expert-systems.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/03-winters-expert-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/03-winters-expert-systems.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/03-winters-expert-systems.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/04-connectionism-returns.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/04-connectionism-returns.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/04-connectionism-returns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/04-connectionism-returns.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/05-statistical-ml-data.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/05-statistical-ml-data.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/05-statistical-ml-data.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/05-statistical-ml-data.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/06-deep-learning-revolution.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/06-deep-learning-revolution.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/06-deep-learning-revolution.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/06-deep-learning-revolution.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/07-transformers-pretraining.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/07-transformers-pretraining.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/07-transformers-pretraining.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/07-transformers-pretraining.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/08-llm-generative-era.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/08-llm-generative-era.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/08-llm-generative-era.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/08-llm-generative-era.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/09-inside-llm.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/09-inside-llm.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/09-inside-llm.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/09-inside-llm.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/10-alignment-safety-evaluation.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/10-alignment-safety-evaluation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/10-alignment-safety-evaluation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/10-alignment-safety-evaluation.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/11-reasoning-test-time-compute.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/11-reasoning-test-time-compute.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/11-reasoning-test-time-compute.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/11-reasoning-test-time-compute.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/12-agentic-ai.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/12-agentic-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/12-agentic-ai.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/12-agentic-ai.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/13-physical-ai-robotics.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/13-physical-ai-robotics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/13-physical-ai-robotics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/13-physical-ai-robotics.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/14-hardware-compute.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/14-hardware-compute.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/14-hardware-compute.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/14-hardware-compute.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/15-data-scaling-economics.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/15-data-scaling-economics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/15-data-scaling-economics.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/15-data-scaling-economics.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/16-society-policy-governance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/16-society-policy-governance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/16-society-policy-governance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/16-society-policy-governance.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/17-frontier-2026-outlook.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/17-frontier-2026-outlook.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/17-frontier-2026-outlook.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/17-frontier-2026-outlook.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/18-frontier-models-report-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/18-frontier-models-report-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/18-frontier-models-report-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/18-frontier-models-report-2026.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://daeseungpark.com/en/ai/19-key-papers-library.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/ai/19-key-papers-library.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/ai/19-key-papers-library.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/ai/19-key-papers-library.html"/>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://daeseungpark.com/en/works/apcc2024-mmwave-pointcloud/</loc>

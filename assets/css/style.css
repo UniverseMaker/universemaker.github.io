@@ -114,7 +114,10 @@ img { max-width: 100%; display: block; }
 .brand { font-family: var(--display); font-weight: 600; font-size: 1.7rem; letter-spacing: -.01em; display: flex; align-items: baseline; gap: 2px; }
 .brand .dot { color: var(--accent); }
 .brand small { font-family: var(--sans); font-weight: 500; font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-left: 6px; }
-.main-nav { display: flex; gap: 30px; font-weight: 600; font-size: .95rem; }
+/* v108: 메뉴 10개(Graph·Timeline 추가). 글자폭 합 약 567px라 간격 30px×9면 헤더 한 줄에 약 1,250px가 필요해
+   1121px~컨테이너 최대폭(1200px) 전 구간에서 넘치고 우측 아이콘 버튼이 찌그러진다 → 간격만 화면 폭에 맞춰 11~21px로 줄인다
+   (글자 크기 불변, 우측 버튼이 더 긴 EN 「View profile」 기준 1121px에서도 여유 약 12px) */
+.main-nav { display: flex; gap: clamp(11px, calc((100vw - 1022px) / 9), 21px); font-weight: 600; font-size: .95rem; }
 .main-nav a { position: relative; padding: 4px 0; color: var(--ink-soft); }
 .main-nav a::after { content: ""; position: absolute; left: 0; bottom: -2px; height: 2px; width: 0; background: var(--accent); transition: width .25s ease; }
 .main-nav a:hover, .main-nav a.active { color: var(--ink); }
@@ -331,7 +334,7 @@ body[data-theme="light"][data-hero="photo"] .feat-large:hover .bg::after {
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 1120px) {
-  /* 전체 메뉴(8개)는 한 줄에 ~1097px 이상 필요 → 그 이하 태블릿·소형 노트북에선 햄버거로 전환(상단 메뉴 가로 오버플로 방지). 데스크톱(>1120px)은 기존 가로 메뉴 유지 */
+  /* (v108: 메뉴 10개 — 간격은 위 .main-nav clamp 참고) 전체 메뉴(8개)는 한 줄에 ~1097px 이상 필요 → 그 이하 태블릿·소형 노트북에선 햄버거로 전환(상단 메뉴 가로 오버플로 방지). 데스크톱(>1120px)은 기존 가로 메뉴 유지 */
   .main-nav, .topbar .tb-links { display: none; }
   .nav-toggle { display: grid; }
 }
@@ -640,7 +643,7 @@ body[data-theme="light"][data-hero="photo"] .feat-large:hover .bg::after {
    visibility 는 이산(discrete) 속성이라 transition 에 넣으면 지연만 걸린다 —
    닫을 때는 슬라이드아웃 .3s 가 끝난 뒤 숨기고(delay .3s), 열 때는 즉시 보이게(delay 0) 해야
    기존 트랜지션이 그대로 유지된다. */
-.mobile-nav { position: fixed; inset: 0; background: var(--bg); z-index: 1100; transform: translateX(100%); visibility: hidden; pointer-events: none; transition: transform .3s, visibility 0s linear .3s; padding: 28px 24px; display: flex; flex-direction: column; gap: 4px; }
+.mobile-nav { position: fixed; inset: 0; background: var(--bg); z-index: 1100; transform: translateX(100%); visibility: hidden; pointer-events: none; transition: transform .3s, visibility 0s linear .3s; padding: 28px 24px; display: flex; flex-direction: column; gap: 4px; overflow-y: auto; overscroll-behavior: contain; } /* v108: 메뉴 10개면 약 750px라 낮은 화면에서 아래 항목이 잘리지 않게 세로 스크롤 */
 .mobile-nav.open { transform: none; visibility: visible; pointer-events: auto; transition: transform .3s, visibility 0s linear 0s; }
 .mobile-nav a { font-family: var(--display); font-size: 1.5rem; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .mobile-nav .close { align-self: flex-end; margin-bottom: 16px; }
