@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" class="intro-lock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Daeseung Park | D. PARK Journal</title>
+<meta name="description" content="A motion-graphics introduction to the research and work of Daeseung Park, a KAIST research engineer. Large language models, time-series forecasting, conversational AI, and mmWave indoor positioning.">
+<link rel="canonical" href="https://daeseungpark.com/en/intro/">
+<link rel="alternate" hreflang="ko" href="https://daeseungpark.com/intro/">
+<link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/intro/">
+<link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/intro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="D. PARK Journal">
+<meta property="og:title" content="About Daeseung Park | D. PARK Journal">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:description" content="A motion-graphics introduction to the research and work of Daeseung Park, a KAIST research engineer.">
+<meta property="og:url" content="https://daeseungpark.com/en/intro/">
+<meta property="og:image" content="https://daeseungpark.com/en/intro/assets/img/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.css">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.min.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.core.min.js">
+<link rel="stylesheet" href="assets/css/style.css?v=b8dc7ae7">
+<script type="importmap">
+{"imports":{
+ "three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.min.js",
+ "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"
+}}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1MMKKGR3MF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-1MMKKGR3MF");</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="poster" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="logo" href="https://daeseungpark.com/en/" aria-label="D. PARK Journal home">D<span class="dot">.</span> PARK <small>Journal</small></a>
+  <div class="badge"><a href="https://daeseungpark.com/en/">Back to the Journal</a> · <a href="https://daeseungpark.com/intro/" lang="ko" hreflang="ko" aria-label="Korean version">한국어</a></div>
+</header>
+<nav id="rail" aria-label="Chapters"></nav>
+<div id="hud" aria-hidden="true"><b id="hud-ch"></b><div id="hud-live">Waiting for live render</div><canvas id="hud-spark" width="120" height="22"></canvas></div>
+<div class="ctl">
+  <button type="button" id="skip">Skip (Esc)</button>
+  <button type="button" id="sound" aria-pressed="false"><span>Sound off</span></button>
+</div>
+<div id="cursor" aria-hidden="true"></div>
+<div id="intro" aria-hidden="true">
+  <div class="i-logo">D<span class="dot">.</span> PARK<small>Journal</small></div>
+  <div class="i-sub"><img src="assets/img/profile.jpg" width="900" height="1259" alt=""><b>Daeseung Park · 박대승</b>AI &amp; Software Systems Engineer · KAIST</div>
+  <div class="i-bar" id="intro-bar"></div>
+</div>
+
+<main>
+  <section class="ch ch-hero" data-name="Daeseung Park">
+    <div class="stage">
+      <p class="live"><b class="pcount">262,144</b> particles from a profile photo<br>Real-time on the GPU, cursor-reactive</p>
+      <div class="hero-in">
+        <p class="eyebrow">AI &amp; Software Systems Engineer · KAIST</p>
+        <h1><span class="ln"><span>Daeseung</span></span><span class="ln"><span>Park<span class="ko">박대승</span></span></span></h1>
+        <div class="hero-row">
+          <div class="who"><img src="assets/img/profile.jpg" width="900" height="1259" alt="Profile photo of Daeseung Park"></div>
+          <p class="lead"><strong>A KAIST research engineer studying large language models, time-series forecasting, and conversational AI</strong>I turn the essence of a problem into code. Before it is compressed into a single line of a paper, I record how the research actually unfolded: the judgments and the trial and error.</p>
+        </div>
+      </div>
+      <p class="hint">Scroll down</p>
+    </div>
+  </section>
+
+  <section class="ch" data-name="AddressKG">
+    <div class="stage">
+      <div class="mega" aria-hidden="true">AddressKG <b>Neo4j</b></div>
+      <article class="panel r">
+        <p class="eyebrow">AI · R&amp;D</p>
+        <h2>AddressKG: National Address Information Knowledge Graph</h2>
+        <p class="meta">2026 · Neo4j · FastAPI · Python</p>
+        <p class="sum">A knowledge graph of Korean road-name addresses, built on Neo4j by decomposing the source data into nodes and links. It pairs a Core Network (HSM: hierarchical, spatial, and semantic relations) that follows the national standard ontology with an External Network (ESC) that links public datasets to address elements, and serves the result through ADDi, a hallucination-free address agent, alongside 3D visualisation and a full control API with a web console.</p>
+        <a class="go" href="https://daeseungpark.com/en/works/pf-addresskg/">View details <span aria-hidden="true">→</span></a>
+        <p class="note">City and graph layout: decorative schematic</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="Urban Safety AI">
+    <div class="stage">
+      <div class="mega low" aria-hidden="true">Urban Safety AI <b>API</b></div>
+      <article class="panel">
+        <p class="eyebrow">AI · R&amp;D</p>
+        <h2>Urban Safety AI API: Multimodal Disaster Situational-Awareness Serving Software</h2>
+        <p class="meta">2026 · KAIST · Regional Innovation Cluster R&amp;D: Urban Safety AI</p>
+        <p class="sum">Research software that reads video, sensor, geospatial, and text modalities on a single LLM backbone to recognise fire, flood, and collapse situations, and hands the result to partner systems through standard schemas.</p>
+        <a class="go" href="https://daeseungpark.com/en/works/pf-citysafety-ai-api/">View details <span aria-hidden="true">→</span></a>
+        <p class="note">Hazard sites and ripples: decorative schematic</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="GeoLLM">
+    <div class="stage">
+      <div class="mega" aria-hidden="true">GeoLLM <b>PostGIS</b></div>
+      <article class="panel r">
+        <p class="eyebrow">AI · R&amp;D</p>
+        <h2>GeoLLM: Geographic-Information Question Answering</h2>
+        <p class="meta">2023–2026 · KAIST · In partnership with MOLIT / National Geographic Information Institute</p>
+        <p class="sum">A geography-specialized language model that answers map queries through a five-stage pipeline: Llama-3 8B fine-tuning + RAG (FAISS/PostGIS) + function calling. Reached 88.4% QA accuracy with a knowledge graph (GNLM).</p>
+        <a class="go" href="https://daeseungpark.com/en/works/pf-geollm/">View details <span aria-hidden="true">→</span></a>
+        <p class="note">Token flow and map: decorative schematic</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="mmWave">
+    <div class="stage">
+      <div class="mega low" aria-hidden="true">mmWave <b>60 GHz</b></div>
+      <article class="panel">
+        <p class="eyebrow">AI · R&amp;D</p>
+        <h2>mmWave Distributed Occupancy Monitoring</h2>
+        <p class="meta">2024–2026 · KAIST · Daejeon World Cup Stadium field trial</p>
+        <p class="sum">Deployed distributed 60 GHz radars and integrated them via MQTT to monitor stadium-scale indoor occupancy in real time.</p>
+        <a class="go" href="https://daeseungpark.com/en/works/pf-mmwave-monitoring/">View details <span aria-hidden="true">→</span></a>
+        <p class="note">Point clouds and sweep: decorative schematic</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="Portfolio">
+    <div class="stage">
+      <div class="mega" aria-hidden="true">Portfolio <b>GitHub</b></div>
+      <p class="eyebrow tools-h">Portfolio: things I built myself</p>
+      <nav class="tools" aria-label="Four portfolio items">
+        <a data-slab="0" href="https://daeseungpark.com/en/works/pf-chatbot-platform/"><h3>LLM Lab: Universal LLM Test &amp; Research Platform</h3><p>2026 · GitHub · Vanilla JS · PHP/Python</p></a>
+        <a data-slab="1" href="https://daeseungpark.com/en/works/pf-universal-login/"><h3>ulogin: Universal Login and SSO Server That Keeps API Keys Out of Local Apps</h3><p>2026 · GitHub · PHP 7.2+ / MySQL</p></a>
+        <a data-slab="2" href="https://daeseungpark.com/en/works/pf-flowboard/"><h3>Flowboard (coming soon)</h3><p>In development · Coming soon</p></a>
+        <a data-slab="3" href="https://daeseungpark.com/en/works/pf-redeye-engine/"><h3>Red-Eye-Engine: All-in-One C# Library for HTTP Communication</h3><p>2023 · GitHub · C#/.NET Framework 3.5 (DLL)</p></a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="ch" data-name="Research Map">
+    <div class="stage">
+      <div class="mega low" aria-hidden="true">Research Map <b>Knowledge Graph</b></div>
+      <article class="panel">
+        <p class="eyebrow">Research Map</p>
+        <h2>Research Map</h2>
+        <p class="sum">Papers, patents, software, portfolio, research projects, and articles on one map. Solid lines are connections confirmed by the site's own links or wording; dashed lines are field classification.</p>
+        <ul class="legend" aria-label="Node types">
+          <li><i style="color:#fff;background:#fff"></i>Person</li><li><i style="color:#8d9cff;background:#8d9cff"></i>Field</li><li><i style="color:#a9bbff;background:#a9bbff"></i>Paper</li><li><i style="color:#f2c66d;background:#f2c66d"></i>Patent</li><li><i style="color:#86e0cb;background:#86e0cb"></i>Software</li><li><i style="color:#cdb8ff;background:#cdb8ff"></i>Project</li><li><i style="color:#c6ccff;background:#c6ccff"></i>Portfolio</li><li><i style="color:#ff8f7a;background:#ff8f7a"></i>Article</li>
+        </ul>
+        <a class="go" href="https://daeseungpark.com/en/graph.html">Open the Research Map <span aria-hidden="true">→</span></a>
+        <p class="note">Built from the site's public graph data; the 3D layout is for this page only</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="Timeline">
+    <div class="stage">
+      <div class="mega" aria-hidden="true">Timeline <b>2019–2027</b></div>
+      <article class="panel" style="top:auto;bottom:10vh;transform:none">
+        <p class="eyebrow">Timeline</p>
+        <h2>Timeline</h2>
+        <p class="sum"><strong>At a glance</strong><br>2019–2027 · projects as duration bars, papers as dots, patents &amp; software as diamonds (month-level dates only)</p>
+        <a class="go" href="https://daeseungpark.com/en/timeline.html">Open the Timeline <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="AI">
+    <div class="stage">
+      <div class="mega low" aria-hidden="true">AI Panorama <b>20 chapters</b></div>
+      <article class="panel r">
+        <p class="eyebrow">D. PARK Journal · AI</p>
+        <h2>AI Panorama</h2>
+        <p class="meta">From history to LLMs, agents and physical AI · Introduction · 4 parts · appendix (20 chapters)</p>
+        <ol id="toc" aria-label="Chapters">
+          <li data-t="Introduction: How to Read · Master Timeline · Study Map">Introduction: How to Read · Master Timeline · Study Map</li>
+          <li data-t="Intellectual Origins and the Theory of Computation (Antiquity–1950)">Intellectual Origins and the Theory of Computation (Antiquity–1950)</li>
+          <li data-t="The Birth of AI and Its First Golden Age (1943–1974)">The Birth of AI and Its First Golden Age (1943–1974)</li>
+          <li data-t="AI Winters and Expert Systems (1974–1993)">AI Winters and Expert Systems (1974–1993)</li>
+          <li data-t="The Return of Connectionism (1982–2006)">The Return of Connectionism (1982–2006)</li>
+          <li data-t="The Age of Statistical ML and Data (1995–2012)">The Age of Statistical ML and Data (1995–2012)</li>
+          <li data-t="The Deep Learning Revolution (2012–2017)">The Deep Learning Revolution (2012–2017)</li>
+          <li data-t="Transformers and Pretraining (2017–2020)">Transformers and Pretraining (2017–2020)</li>
+          <li data-t="The Era of LLMs and Generative AI (2020–2023)">The Era of LLMs and Generative AI (2020–2023)</li>
+          <li data-t="Inside LLMs: Architecture in Depth">Inside LLMs: Architecture in Depth</li>
+          <li data-t="Alignment, Safety, and Evaluation">Alignment, Safety, and Evaluation</li>
+          <li data-t="Reasoning Models and Test-Time Compute (2022–2026)">Reasoning Models and Test-Time Compute (2022–2026)</li>
+          <li data-t="Agentic AI">Agentic AI</li>
+          <li data-t="Physical AI and Robots">Physical AI and Robots</li>
+          <li data-t="Hardware, Compute, and Infrastructure">Hardware, Compute, and Infrastructure</li>
+          <li data-t="Data, Scaling, and Economics">Data, Scaling, and Economics</li>
+          <li data-t="Society, Policy, and Governance: From Ethics to Law, from Declarations to Enforcement">Society, Policy, and Governance: From Ethics to Law, from Declarations to Enforcement</li>
+          <li data-t="Research Frontiers 2026 and Outlook: The AGI Debate, the End of Scaling, AI for Science, and a 100-Paper Reading Roadmap">Research Frontiers 2026 and Outlook: The AGI Debate, the End of Scaling, AI for Science, and a 100-Paper Reading Roadmap</li>
+          <li data-t="Frontier Models Report 2026: Lineage, Strengths, Performance, Pricing, and Trends">Frontier Models Report 2026: Lineage, Strengths, Performance, Pricing, and Trends</li>
+          <li data-t="Key Papers Library: 150 Must-Read Papers from 90 Years of AI (with Direct Links to the Originals)">Key Papers Library: 150 Must-Read Papers from 90 Years of AI (with Direct Links to the Originals)</li>
+        </ol>
+        <a class="go" href="https://daeseungpark.com/en/book.html">Start from the beginning <span aria-hidden="true">→</span></a>
+        <p class="note">Source: English translation of the study pack “AI Panorama”</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch ch-end" data-name="D. PARK Journal">
+    <div class="stage">
+      <div class="end-in">
+        <p class="end-who"><img src="assets/img/profile.jpg" width="900" height="1259" alt="" loading="lazy"><span><b>Daeseung Park · 박대승</b>AI &amp; Software Systems Engineer · KAIST</span></p>
+        <p class="end-t">Looking for problems to build together</p>
+        <p class="end-s">I welcome research collaboration, technical advising, and conversations about interesting problems anytime.</p>
+        <ul class="cta" aria-label="Site menu">
+          <li><a href="https://daeseungpark.com/en/articles.html">Articles</a></li>
+          <li><a href="https://daeseungpark.com/en/portfolio.html">Portfolio</a></li>
+          <li><a href="https://daeseungpark.com/en/works.html">Publications</a></li>
+          <li><a href="https://daeseungpark.com/en/research.html">Research</a></li>
+          <li><a href="https://daeseungpark.com/en/graph.html">Research Map</a></li>
+          <li><a href="https://daeseungpark.com/en/timeline.html">Timeline</a></li>
+          <li><a href="https://daeseungpark.com/en/book.html">AI</a></li>
+          <li><a href="https://daeseungpark.com/en/profile.html">Profile</a></li>
+          <li><a href="https://daeseungpark.com/en/profile.html#contact">Contact</a></li>
+        </ul>
+        <ul class="quick" aria-label="Quick links">
+          <li><a href="https://portal.daeseungpark.com">Portal</a></li>
+          <li><a href="https://research.daeseungpark.com">R&amp;D Calls</a></li>
+          <li><a href="https://paper.daeseungpark.com/">Paper Compass</a></li>
+          <li><a href="https://github.com/UniverseMaker">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?hl=ko&amp;user=qVom0QUAAAAJ">Scholar</a></li>
+          <li><a href="https://orcid.org/0009-0002-3044-2689">ORCID</a></li>
+          <li><a href="https://codespectrum.net">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+    <footer>
+      <p>© 2026 Daeseung Park. All rights reserved.</p>
+      <p>About this page: the city, point clouds, tokens and book layout are decorative, procedurally generated schematics. Only the Research Map and Timeline chapters use the site's public data (type, field, date).</p>
+    </footer>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script src="assets/js/data.js?v=863878b0"></script>
+<script src="assets/js/shapes.js?v=b8696685"></script>
+<script src="assets/js/engine.js?v=09116976"></script>
+<script src="assets/js/ui.js?v=ed1f6516"></script>
+<script type="module">
+  const guard = setTimeout(() => { if (!window.FL || !window.FL.engine) window.FL_fail && window.FL_fail(); }, 12000);
+  try {
+    const [THREE, a, b, c, d, e, f, g] = await Promise.all([
+      import('three'),
+      import('three/addons/postprocessing/EffectComposer.js'),
+      import('three/addons/postprocessing/RenderPass.js'),
+      import('three/addons/postprocessing/UnrealBloomPass.js'),
+      import('three/addons/postprocessing/ShaderPass.js'),
+      import('three/addons/postprocessing/OutputPass.js'),
+      import('three/addons/misc/GPUComputationRenderer.js'),
+      import('three/addons/environments/RoomEnvironment.js')
+    ]);
+    window.FL_start({ THREE, EffectComposer: a.EffectComposer, RenderPass: b.RenderPass, UnrealBloomPass: c.UnrealBloomPass, ShaderPass: d.ShaderPass, OutputPass: e.OutputPass, GPUComputationRenderer: f.GPUComputationRenderer, RoomEnvironment: g.RoomEnvironment });
+  } catch (err) { clearTimeout(guard); window.FL_fail && window.FL_fail(); }
+</script>
+</body>
+</html>
