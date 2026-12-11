@@ -110,6 +110,7 @@
       s = a.pathname + a.search + a.hash;
     } else if (/^[a-z][a-z0-9+.\-]*:|^\/\//i.test(s)) return null;
     if (/[\\\s<>"']/.test(s)) return null;
+    s = s.replace(/^(\/?(?:en\/)?)(index|profile|articles|portfolio|works|research|activity|notices|landing|graph|timeline)\/?(?=[?#]|$)/, "$1$2.html");   /* /en/profile · /en/profile/ → .html 보정 */
     var u = pu(s.replace(/^\/+/, ""), ROOT);
     if (!u || u.origin !== pu(ROOT).origin || u.pathname.indexOf(ROOT_PATH) !== 0) return null;
     if (!PAGE.test(u.pathname.slice(ROOT_PATH.length))) return null;
@@ -208,7 +209,11 @@
     paintAll();
     if (chat.open && !mq("(max-width: 640px)")) open(true, true); /* 탐색 후 이어서(포커스는 빼앗지 않음) */
   }
-  function grow() { input.style.height = "auto"; input.style.height = Math.min(input.scrollHeight, 140) + "px"; }
+  function grow() {   /* border-box: scrollHeight 에 테두리를 더해야 빈 칸에서 스크롤바가 안 생김 */
+    input.style.height = "auto";
+    var h = input.scrollHeight + input.offsetHeight - input.clientHeight;
+    input.style.height = Math.min(h, 140) + "px"; input.style.overflowY = h > 140 ? "auto" : "hidden";
+  }
   function open(o, quiet) {
     if (!panel) return;
     panel.hidden = !o; fab.setAttribute("aria-expanded", o ? "true" : "false");
@@ -284,6 +289,8 @@
   function marker(h) {
     var m = /^action:([a-z_]{3,24})(?:\?(.*))?$/.exec(h.trim()), a = {}, q, i;
     if (!m) return null;
+    var al = /^(?:open|go|goto|view|show|navigate)_(index|home|profile|articles|portfolio|works|research|activity|notices|papers|publications)$/.exec(m[1]);   /* open_profile 같은 별칭 → navigate */
+    if (al) return { name: "navigate", args: { path: { home: "index", papers: "works", publications: "works" }[al[1]] || al[1] } };
     function dec(v, keepPlus) { if (!keepPlus) v = v.replace(/\+/g, " "); try { return decodeURIComponent(v); } catch (e) { return v; } }
     q = m[2] || ""; i = q.search(/(^|&)path=/);
     if (i >= 0) { a.path = dec(q.slice(q.indexOf("path=", i) + 5), 1); q = q.slice(0, i); }
@@ -368,7 +375,9 @@
     switch (n) {
       case "navigate":
         /* 메뉴 페이지와 상세만(PAGE). landing 은 메뉴 밖 페이지라 이동 대상에서 제외 */
-        return (u = site(a.path)) && !/(^|\/)landing\.html$/.test(u.pathname) && { d: decodeURI(u.pathname.slice(ROOT_PATH.length)) || "/", run: chk(u) };
+        v = String(a.path || a.url || a.href || a.page || "").trim().replace(/^["']+|["']+$/g, "");
+        if (EN && v && !/^(\/|[a-z][a-z0-9+.\-]*:|en\/)/i.test(v)) v = "en/" + v;   /* 영문 쪽에서 상대 경로는 영문 페이지로 */
+        return (u = site(v)) && !/(^|\/)landing\.html$/.test(u.pathname) && { d: decodeURI(u.pathname.slice(ROOT_PATH.length)) || "/", run: chk(u) };
       case "open_graph":   /* _GRAPH_NOTES.md 6절: #node=<id>&view=graph|list, #q=<검색어> */
         if (a.node != null && !ID.test(a.node)) return null;
         if (a.node != null && (!GF.test(a.node) || !gid(a.node))) return glist();
