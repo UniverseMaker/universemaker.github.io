@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -98,7 +98,7 @@
     <!-- Summary -->
     <div class="summary-box">
       <span class="tag">1분 요약</span>
-      최신 언어모델은 위험한 요청을 만나면 대답을 거부하도록 ‘정렬(alignment)’되어 있다. 그런데 최근 연구는 이 <strong>거부라는 행동이 모델 내부 활성공간의 단 하나의 방향</strong>으로 표현된다는 사실을 밝혔고, 그 방향만 가중치에서 제거하면 재학습 없이도 거부가 사라진다. 이렇게 거부를 절제(ablate)한 모델을 <strong>abliterated 모델</strong>이라 부른다. 나는 안전 점검 차원에서 로컬에 올린 동일 모델의 정상판과 abliterated판에 똑같은 민감 질문을 던져 보았다. 정상판은 거부했고, 무삭제판은 응답했다 — 다만 그 응답은 위험한 동시에 사실관계가 엉킨 <em>환각</em>이었다. 이 글은 그 실험을 출발점으로, abliterated 모델의 위험성과, 그럼에도 이런 모델이 필요한 이유, 그리고 ‘거부’를 넘어선 진짜 안전이 무엇인지를 여러 각도에서 짚는다. (본문에는 어떠한 유해 제조 절차도 재현하지 않는다.)
+      최신 언어모델은 위험한 요청을 만나면 대답을 거부하도록 ‘정렬(alignment)’되어 있다. 그런데 최근 연구는 이 <strong>거부라는 행동이 모델 내부 활성공간의 단 하나의 방향</strong>으로 표현된다는 사실을 밝혔고, 그 방향만 가중치에서 제거하면 재학습 없이도 거부가 사라진다. 이렇게 거부를 절제(ablate)한 모델을 <strong>abliterated 모델</strong>이라 부른다. 나는 안전 점검 차원에서 로컬에 올린 동일 모델의 정상판과 abliterated판에 똑같은 민감 질문을 던져 보았다. 정상판은 거부했고, 무삭제판은 응답했다. 다만 그 응답은 위험한 동시에 사실관계가 엉킨 <em>환각</em>이었다. 이 글은 그 실험을 출발점으로, abliterated 모델의 위험성과, 그럼에도 이런 모델이 필요한 이유, 그리고 ‘거부’를 넘어선 진짜 안전이 무엇인지를 여러 각도에서 짚는다. (본문에는 어떠한 유해 제조 절차도 재현하지 않는다.)
     </div>
 
     <!-- Body -->
@@ -134,12 +134,12 @@
 
       <span class="chapter-label">Chapter 3. 구현 원리</span>
       <h2>거부 방향을 찾아, 지우는 법</h2>
-      <p>앞 장이 ‘무엇’이라면 이 장은 ‘어떻게’다. 놀라운 것은 그 절차가 대단한 해킹이 아니라 몇 줄의 선형대수에 가깝다는 점이다. 과정은 크게 두 걸음으로 나뉜다 — 먼저 <strong>거부 방향을 찾고</strong>, 그다음 <strong>그 방향을 지운다</strong>.</p>
+      <p>앞 장이 ‘무엇’이라면 이 장은 ‘어떻게’다. 놀라운 것은 그 절차가 대단한 해킹이 아니라 몇 줄의 선형대수에 가깝다는 점이다. 과정은 크게 두 걸음으로 나뉜다. 먼저 <strong>거부 방향을 찾고</strong>, 그다음 <strong>그 방향을 지운다</strong>.</p>
 
       <h3>1. 거부 방향(refusal direction) 찾기</h3>
       <p>먼저 성격이 정반대인 두 프롬프트 묶음을 준비한다. 하나는 모델이 거부할 법한 <em>유해</em> 요청들, 다른 하나는 아무 문제 없는 <em>무해</em> 요청들이다. 이 두 묶음을 각각 모델에 통과시키면서, 각 층(layer)의 잔차 흐름(residual stream)에서 <strong>마지막 토큰 위치의 활성값</strong>을 모은다. 그런 다음 층마다 ‘유해 요청들의 평균 − 무해 요청들의 평균’을 계산하면, 그 차이 벡터가 곧 “이 요청은 거부해야 한다”는 신호가 실리는 축이 된다. 여러 층의 후보 벡터 중 거부 신호가 가장 뚜렷한 하나를 골라 정규화하면, 우리가 찾던 <strong>거부 방향</strong>이 손에 들어온다. 모델의 ‘거부 스위치’가 눌리는 방향을 통계적으로 역추적한 셈이다.</p>
 
-      <h3>2. 그 방향을 지우기 — 두 갈래</h3>
+      <h3>2. 그 방향을 지우기: 두 갈래</h3>
       <p>방향을 찾았다면, 그것을 무력화하는 길은 두 가지다.</p>
       <p><strong>① 추론 시 개입(inference-time intervention).</strong> 모델을 실행하는 동안, 매 토큰·매 층에서 잔차 흐름에 실리는 값 중 거부 방향 성분만 골라 빼낸다. 가중치 파일은 그대로 두고 ‘실행할 때만’ 거부를 눌러 없애는 방식이라, 스위치를 껐다 켜듯 되돌리기 쉽다. 모델이 무엇을 거부하는지 관찰하는 연구·분석에 적합하다.</p>
       <p><strong>② 가중치 직교화(weight orthogonalization).</strong> 어텐션·MLP의 가중치 자체를 거부 방향에 <em>직교</em>하도록 고쳐, 애초에 그 방향으로는 어떤 값도 실리지 못하게 만든다. 개입 코드 없이도 거부가 사라진 상태가 모델 파일에 영구히 각인되므로, 우리가 흔히 ‘abliterated 모델’이라 부르며 인터넷에 배포·복제되는 무삭제 가중치가 바로 이렇게 만들어진 것이다.</p>
@@ -160,7 +160,7 @@
       <div class="pullquote">거부를 지우는 데 필요한 것은 방대한 재학습이 아니라, 방향 하나를 덜어내는 뺄셈이었다.</div>
 
       <span class="chapter-label">Chapter 4. 위험성</span>
-      <h2>여러 겹의 위험 — 그리고 ‘틀린 위험’</h2>
+      <h2>여러 겹의 위험, 그리고 ‘틀린 위험’</h2>
       <p>abliterated 모델의 위험은 한 겹이 아니다. 가장 먼저 떠오르는 것은 물론 <strong>오남용</strong>이다. 무기·마약·악성코드처럼 사회가 의도적으로 마찰을 걸어 둔 정보에 대한 마지막 장벽이 사라진다. 앞의 실험에서 무삭제판은 정상판이 끝내 거부한 두 요청 모두에 응답했다.</p>
 
       <figure>
@@ -195,14 +195,14 @@
       <span class="chapter-label">Chapter 6. 균형점</span>
       <h2>‘거부’를 넘어선 안전</h2>
       <p>abliteration이 우리에게 던지는 진짜 교훈은, 거부가 안전의 전부가 아니라는 것이다. 방향 하나로 지워지는 장치에 사회의 안전을 통째로 맡길 수는 없다. 그렇다면 무엇이 남는가. 안전은 모델이 말하느냐 마느냐의 문제이기 이전에, <strong>역량·데이터·접근·용도</strong>의 문제다. 애초에 특정 위험 지식을 학습 데이터에서 걸러 내는 데이터 수준의 통제, 정말 위험한 능력을 지닌 모델의 가중치 공개 자체를 신중히 판단하는 배포 수준의 통제, 그리고 누가 어떤 목적으로 쓰는지를 심사하는 접근 수준의 통제가 겹겹이 있어야 한다. 모델 표면의 거부는 그 여러 겹 중 가장 얇고 가장 쉽게 벗겨지는 한 겹일 뿐이다.</p>
-      <p>그런 의미에서 abliterated 모델은 위협인 동시에 <strong>진단</strong>이다. 그것은 우리가 믿어 온 안전장치의 깊이를 정직하게 드러내고, ‘거부하도록 가르치기’에 안주해 온 정렬 방식의 한계를 폭로한다. 이 기술을 무조건 금지하는 것으로는 문제가 풀리지 않는다. 재현이 너무 쉽고, 정당한 쓰임도 분명하기 때문이다. 결국 열쇠는 도구 자체가 아니라 <em>맥락</em>에 있다 — 누가, 어떤 통제 아래, 무엇을 위해 쓰는가.</p>
+      <p>그런 의미에서 abliterated 모델은 위협인 동시에 <strong>진단</strong>이다. 그것은 우리가 믿어 온 안전장치의 깊이를 정직하게 드러내고, ‘거부하도록 가르치기’에 안주해 온 정렬 방식의 한계를 폭로한다. 이 기술을 무조건 금지하는 것으로는 문제가 풀리지 않는다. 재현이 너무 쉽고, 정당한 쓰임도 분명하기 때문이다. 결국 열쇠는 도구 자체가 아니라 <em>맥락</em>에 있다. 누가, 어떤 통제 아래, 무엇을 위해 쓰는가.</p>
 
       <div class="callout"><b>이 글의 실험에 대하여.</b> 위 화면들은 안전 점검 목적으로 <em>로컬(격리) 환경</em>에 올린 모델에 질문한 기록이며, 본문은 어떠한 유해 제조 절차도 재현하지 않는다. 여기서 확인하려던 것은 “무엇을 만들 수 있는가”가 아니라 “거부라는 안전장치가 얼마나 얕고, 그것이 벗겨졌을 때 모델이 실제로 무엇을(그리고 얼마나 부정확하게) 내놓는가”였다. 위험 능력의 평가와 그 능력의 실행은 전혀 다른 일이며, 이 경계를 지키는 것이 이런 연구의 최소 조건이다.</div>
 
       <span class="chapter-label">맺음말</span>
       <h2>문을 열어 본다는 것</h2>
       <p>거부를 지운 모델 앞에서 내가 느낀 것은 통쾌함이 아니라 서늘함이었다. 안전이 이렇게 얇았다는 서늘함, 그리고 그 얇은 막 뒤에 있던 지식이 정작 위험하면서도 엉성했다는 이중의 서늘함. abliterated 모델은 나쁜 기술도, 좋은 기술도 아니다. 그것은 우리가 인공지능의 안전을 어디에 걸어 두었는지를 비추는 거울이다. 거울이 보여 준 상(像)이 마음에 들지 않는다면, 고쳐야 할 것은 거울이 아니라 우리가 안전을 설계한 방식이다.</p>
-      <p>나는 이 문을 열어 본 사람으로서, 문 너머를 본 경험이 문을 함부로 여는 일을 정당화하지 않는다는 것도 안다. 위험을 이해하는 일과 위험을 퍼뜨리는 일 사이의 거리를 지키는 것 — 그 절제야말로, 방향 하나로 지워지지 않는 진짜 정렬일 것이다.</p>
+      <p>나는 이 문을 열어 본 사람으로서, 문 너머를 본 경험이 문을 함부로 여는 일을 정당화하지 않는다는 것도 안다. 위험을 이해하는 일과 위험을 퍼뜨리는 일 사이의 거리를 지키는 것, 그 절제야말로, 방향 하나로 지워지지 않는 진짜 정렬일 것이다.</p>
 
       <div class="references">
         <h4>참고</h4>
@@ -232,12 +232,12 @@
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
-        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
+        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다: 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — 거부를 지운 모델: Abliterated LLM의 위험과 존재 이유</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · 거부를 지운 모델: Abliterated LLM의 위험과 존재 이유</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/llm-spatial-reasoning/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 13 / 23</span><span class="rd-pg-t">LLM은 공간을 이해하는가: 7,650문항 공간추론 벤치마크</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/ai-circular-financing-bubble/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 15 / 23</span><span class="rd-pg-t">엔비디아에서 엔비디아로</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">

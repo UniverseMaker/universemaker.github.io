@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>[WordPress] Cloudflare 적용 후 ERR_TOO_MANY_REDIRECTS 초간단 해결방법 - Daeseung Park Journal</title>
-<meta name="description" content="스팸 댓글 때문에 Cloudflare를 적용했더니 로그인에서 ERR_TOO_MANY_REDIRECTS가 났다. 원인은 SSL 가변 모드에서 생기는 https와 http 사이의 루프 — 암호화 모드를 '전체'로 바꿔 해결한다.">
+<meta name="description" content="스팸 댓글 때문에 Cloudflare를 적용했더니 로그인에서 ERR_TOO_MANY_REDIRECTS가 났다. 원인은 SSL 가변 모드에서 생기는 https와 http 사이의 루프. 암호화 모드를 '전체'로 바꿔 해결한다.">
 <link rel="canonical" href="https://daeseungpark.com/articles/wordpress-cloudflare-too-many-redirects/">
 <!-- seo-i18n:start -->
 <link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/wordpress-cloudflare-too-many-redirects/">
@@ -15,13 +15,13 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="D. PARK Journal">
 <meta property="og:title" content="[WordPress] Cloudflare 적용 후 ERR_TOO_MANY_REDIRECTS 초간단 해결방법">
-<meta property="og:description" content="스팸 댓글 때문에 Cloudflare를 적용했더니 로그인에서 ERR_TOO_MANY_REDIRECTS가 났다. 원인은 SSL 가변 모드에서 생기는 https와 http 사이의 루프 — 암호화 모드를 '전체'로 바꿔 해결한다.">
+<meta property="og:description" content="스팸 댓글 때문에 Cloudflare를 적용했더니 로그인에서 ERR_TOO_MANY_REDIRECTS가 났다. 원인은 SSL 가변 모드에서 생기는 https와 http 사이의 루프. 암호화 모드를 '전체'로 바꿔 해결한다.">
 <meta property="og:url" content="https://daeseungpark.com/articles/wordpress-cloudflare-too-many-redirects/">
 <meta property="og:image" content="https://daeseungpark.com/assets/img/profile/img3.jpg">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="[WordPress] Cloudflare 적용 후 ERR_TOO_MANY_REDIRECTS 초간단 해결방법">
-<meta name="twitter:description" content="스팸 댓글 때문에 Cloudflare를 적용했더니 로그인에서 ERR_TOO_MANY_REDIRECTS가 났다. 원인은 SSL 가변 모드에서 생기는 https와 http 사이의 루프 — 암호화 모드를 '전체'로 바꿔 해결한다.">
+<meta name="twitter:description" content="스팸 댓글 때문에 Cloudflare를 적용했더니 로그인에서 ERR_TOO_MANY_REDIRECTS가 났다. 원인은 SSL 가변 모드에서 생기는 https와 http 사이의 루프. 암호화 모드를 '전체'로 바꿔 해결한다.">
 <meta name="twitter:image" content="https://daeseungpark.com/assets/img/profile/img3.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"[WordPress] Cloudflare 적용 후 ERR_TOO_MANY_REDIRECTS 초간단 해결방법","author":{"@type":"Person","name":"박대승","alternateName":"Daeseung Park"},"publisher":{"@type":"Organization","name":"D. PARK Journal"},"image":"https://daeseungpark.com/assets/img/profile/img3.jpg","mainEntityOfPage":"https://daeseungpark.com/articles/wordpress-cloudflare-too-many-redirects/","inLanguage":"ko","datePublished":"2024-10-16"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -82,7 +82,7 @@
     <header class="art-head">
       <span class="cat-pill dark">Dev · 노트</span>
       <h1>[WordPress] Cloudflare 적용 후 ERR_TOO_MANY_REDIRECTS 초간단 해결방법</h1>
-      <p class="deck">스팸 댓글 때문에 Cloudflare를 적용했더니 로그인에서 ERR_TOO_MANY_REDIRECTS가 났다. 원인은 SSL 가변 모드에서 생기는 https와 http 사이의 루프 — 암호화 모드를 '전체'로 바꿔 해결한다.</p>
+      <p class="deck">스팸 댓글 때문에 Cloudflare를 적용했더니 로그인에서 ERR_TOO_MANY_REDIRECTS가 났다. 원인은 SSL 가변 모드에서 생기는 https와 http 사이의 루프. 암호화 모드를 '전체'로 바꿔 해결한다.</p>
       <div class="art-byline">
         <div class="av">DP</div>
         <div class="who">
@@ -139,7 +139,7 @@
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — [WordPress] Cloudflare 적용 후 ERR_TOO_MANY_REDIRECTS 초간단 해결방법</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · [WordPress] Cloudflare 적용 후 ERR_TOO_MANY_REDIRECTS 초간단 해결방법</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/docker-mattermost-connection-refused/index.html"><span class="rd-pg-k">이전 글 · 블로그 · 5 / 11</span><span class="rd-pg-t">[Docker] Mattermost 외부접속 불가: Connection Refused, Mattermost-preview</span></a><a class="rd-pg-book" href="../../articles.html?cat=blog">블로그 목록</a><a class="rd-pg next" rel="next" href="../../articles/ubuntu-server-cli-4k-font-size/index.html"><span class="rd-pg-k">다음 글 · 블로그 · 7 / 11</span><span class="rd-pg-t">Ubuntu Server Cli 모드 4K 고해상도 모니터 초간단 폰트크기 키우기</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">

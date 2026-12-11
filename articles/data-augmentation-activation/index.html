@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>데이터와 활성함수, 두 개의 작은 지렛대 - Daeseung Park Journal</title>
-<meta name="description" content="모델을 키우기 전에 점검할 두 축 — 유의어 군집으로 학습데이터를 늘리는 법과 ELU·Tanh 비대칭 조합으로 활성함수를 바꾸는 법.">
+<meta name="description" content="모델을 키우기 전에 점검할 두 축: 유의어 군집으로 학습데이터를 늘리는 법과 ELU·Tanh 비대칭 조합으로 활성함수를 바꾸는 법.">
 <link rel="canonical" href="https://daeseungpark.com/articles/data-augmentation-activation/">
 <!-- seo-i18n:start -->
 <link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/data-augmentation-activation/">
@@ -15,13 +15,13 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="D. PARK Journal">
 <meta property="og:title" content="데이터와 활성함수, 두 개의 작은 지렛대">
-<meta property="og:description" content="모델을 키우기 전에 점검할 두 축 — 유의어 군집으로 학습데이터를 늘리는 법과 ELU·Tanh 비대칭 조합으로 활성함수를 바꾸는 법.">
+<meta property="og:description" content="모델을 키우기 전에 점검할 두 축: 유의어 군집으로 학습데이터를 늘리는 법과 ELU·Tanh 비대칭 조합으로 활성함수를 바꾸는 법.">
 <meta property="og:url" content="https://daeseungpark.com/articles/data-augmentation-activation/">
 <meta property="og:image" content="https://daeseungpark.com/assets/img/extracted/portfolio/wordcluster-accuracy-heatmap.png">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="데이터와 활성함수, 두 개의 작은 지렛대">
-<meta name="twitter:description" content="모델을 키우기 전에 점검할 두 축 — 유의어 군집으로 학습데이터를 늘리는 법과 ELU·Tanh 비대칭 조합으로 활성함수를 바꾸는 법.">
+<meta name="twitter:description" content="모델을 키우기 전에 점검할 두 축: 유의어 군집으로 학습데이터를 늘리는 법과 ELU·Tanh 비대칭 조합으로 활성함수를 바꾸는 법.">
 <meta name="twitter:image" content="https://daeseungpark.com/assets/img/extracted/portfolio/wordcluster-accuracy-heatmap.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"데이터와 활성함수, 두 개의 작은 지렛대","author":{"@type":"Person","name":"박대승","alternateName":"Daeseung Park"},"publisher":{"@type":"Organization","name":"D. PARK Journal"},"image":"https://daeseungpark.com/assets/img/extracted/portfolio/wordcluster-accuracy-heatmap.png","mainEntityOfPage":"https://daeseungpark.com/articles/data-augmentation-activation/","inLanguage":"ko","datePublished":"2026-06"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -82,7 +82,7 @@
     <header class="art-head">
       <span class="cat-pill">AI · 기술해설</span>
       <h1>데이터와 활성함수, 두 개의 작은 지렛대</h1>
-      <p class="deck">신경망의 성능은 모델을 키워야만 오르는 것이 아니다. 학습데이터를 유의어 군집으로 늘리는 일과, 활성함수를 비대칭으로 조합하는 일 — 크기를 건드리지 않고도 결과를 밀어 올리는 두 개의 작은 지렛대가 있다.</p>
+      <p class="deck">신경망의 성능은 모델을 키워야만 오르는 것이 아니다. 학습데이터를 유의어 군집으로 늘리는 일과, 활성함수를 비대칭으로 조합하는 일, 크기를 건드리지 않고도 결과를 밀어 올리는 두 개의 작은 지렛대가 있다.</p>
       <div class="art-byline">
         <div class="av">DP</div>
         <div class="who">
@@ -98,7 +98,7 @@
     <!-- Summary -->
     <div class="summary-box">
       <span class="tag">1분 요약</span>
-      신경망 성능을 끌어올리는 길은 ‘더 큰 모델’ 하나가 아니다. 이 글은 크기를 건드리지 않고도 성능을 곱하는 두 개의 지렛대를 다룬다. 첫째, 학습데이터의 단어를 표준국어대사전의 유의어로 ‘그룹 단위’ 확장하는 기법이다. CNN·RNN·LSTM·BiLSTM·GRU·KoBERT까지 총 108개 실험 모델로 검증한 결과, 순환신경망 계열의 성능이 평균 0.75%포인트, 최대 2.68%포인트 올랐다. 둘째, 지수 선형 단위(ELU)와 로지스틱·Tanh를 층마다 비대칭으로 조합해 기울기 소실(Vanishing Gradient)을 완화하는 아키텍처 기법이다. 평균 1.024%포인트 개선, ELU-Tanh 조합이 0.9600으로 최고 성능을 냈다. 두 실험이 가리키는 방향은 같다 — 모델을 키우기 전에, ‘곱하기로 작동하는’ 작은 요소부터 점검하라.
+      신경망 성능을 끌어올리는 길은 ‘더 큰 모델’ 하나가 아니다. 이 글은 크기를 건드리지 않고도 성능을 곱하는 두 개의 지렛대를 다룬다. 첫째, 학습데이터의 단어를 표준국어대사전의 유의어로 ‘그룹 단위’ 확장하는 기법이다. CNN·RNN·LSTM·BiLSTM·GRU·KoBERT까지 총 108개 실험 모델로 검증한 결과, 순환신경망 계열의 성능이 평균 0.75%포인트, 최대 2.68%포인트 올랐다. 둘째, 지수 선형 단위(ELU)와 로지스틱·Tanh를 층마다 비대칭으로 조합해 기울기 소실(Vanishing Gradient)을 완화하는 아키텍처 기법이다. 평균 1.024%포인트 개선, ELU-Tanh 조합이 0.9600으로 최고 성능을 냈다. 두 실험이 가리키는 방향은 같다: 모델을 키우기 전에, ‘곱하기로 작동하는’ 작은 요소부터 점검하라.
     </div>
 
     <!-- Body -->
@@ -110,7 +110,7 @@
 
       <div class="pullquote">모델을 키우기 전에, 데이터와 활성함수처럼 ‘작지만 곱하기로 작동하는’ 지렛대를 먼저 점검하라.</div>
 
-      <p>한쪽은 <strong>데이터를 늘리는 법</strong>이다. 학습 문장에 등장하는 단어를 표준국어대사전의 유의어로 그룹 단위 확장해, 같은 데이터에서 더 풍부한 표현 변이를 만들어 낸다. 다른 한쪽은 <strong>아키텍처를 바꾸는 법</strong>이다. 층마다 서로 다른 활성함수를 비대칭으로 조합해, 깊은 신경망의 고질병인 기울기 소실을 완화한다. 접근은 다르지만 철학은 하나다 — 크기가 아니라 구성으로 성능을 얻는다.</p>
+      <p>한쪽은 <strong>데이터를 늘리는 법</strong>이다. 학습 문장에 등장하는 단어를 표준국어대사전의 유의어로 그룹 단위 확장해, 같은 데이터에서 더 풍부한 표현 변이를 만들어 낸다. 다른 한쪽은 <strong>아키텍처를 바꾸는 법</strong>이다. 층마다 서로 다른 활성함수를 비대칭으로 조합해, 깊은 신경망의 고질병인 기울기 소실을 완화한다. 접근은 다르지만 철학은 하나다: 크기가 아니라 구성으로 성능을 얻는다.</p>
 
       <span class="chapter-label">Chapter 2. 데이터를 늘리는 법</span>
       <h2>유의어 군집으로 학습데이터를 확장하다</h2>
@@ -122,7 +122,7 @@
         <figcaption>표준국어대사전의 유의어 관계로 원문 단어를 의미가 가까운 후보 묶음으로 확장하는 개념도. 개별 치환이 아니라 그룹 단위 확장이 핵심이다.</figcaption>
       </figure>
 
-      <p>검증은 최대한 넓게 설계했다. 어느 특정 구조에서만 통하는 요행이 아님을 보이기 위해, 표현 계열이 다른 여러 아키텍처를 나란히 세웠다. 합성곱 계열의 CNN, 순환신경망 계열의 RNN·LSTM·BiLSTM·GRU, 그리고 사전학습 트랜스포머인 KoBERT까지 — 데이터 조건과 하이퍼파라미터를 교차해 <strong>총 108개의 실험 모델</strong>을 구성하고, 증강 전후의 정확도를 조건별로 비교했다.</p>
+      <p>검증은 최대한 넓게 설계했다. 어느 특정 구조에서만 통하는 요행이 아님을 보이기 위해, 표현 계열이 다른 여러 아키텍처를 나란히 세웠다. 합성곱 계열의 CNN, 순환신경망 계열의 RNN·LSTM·BiLSTM·GRU, 그리고 사전학습 트랜스포머인 KoBERT까지, 데이터 조건과 하이퍼파라미터를 교차해 <strong>총 108개의 실험 모델</strong>을 구성하고, 증강 전후의 정확도를 조건별로 비교했다.</p>
 
       <div class="callout"><b>왜 사전 기반인가.</b> 워드 임베딩의 코사인 유사도로 유의어를 뽑는 방법도 있지만, 그 경우 반의어나 상·하위어가 ‘가깝다’고 잘못 섞여 들어오기 쉽다. 표준국어대사전의 유의어 관계는 사람이 검수한 사전적 근거이므로, 증강의 신뢰도를 데이터 자원 자체가 담보한다. 지식 자원과 통계적 방법 중 무엇이 절대적으로 옳다기보다, 한국어 의미 보존이 중요한 과제에서는 사전이 더 안전한 출발점이었다.</div>
 
@@ -140,7 +140,7 @@
         </tbody>
       </table></div>
 
-      <p>절댓값만 보면 0.75%포인트는 소박해 보일 수 있다. 그러나 이 이득의 성격을 짚어야 한다. 첫째, 새 데이터를 수집하지 않고 <strong>이미 가진 데이터에서</strong> 얻은 이득이다. 라벨링 비용이 0이라는 뜻이다. 둘째, 모델 크기·구조를 그대로 둔 채 얻은 이득이므로, 다른 개선 기법과 <strong>중첩해서</strong> 쌓을 수 있다. 위 히트맵이 보여주듯 효과의 크기는 아키텍처와 조건에 따라 달라지지만, 방향은 대체로 일관되게 양(+)이었다. 공짜에 가까운 지렛대가 대개 이런 모습이다 — 극적이지 않지만 거의 언제나 도움이 된다.</p>
+      <p>절댓값만 보면 0.75%포인트는 소박해 보일 수 있다. 그러나 이 이득의 성격을 짚어야 한다. 첫째, 새 데이터를 수집하지 않고 <strong>이미 가진 데이터에서</strong> 얻은 이득이다. 라벨링 비용이 0이라는 뜻이다. 둘째, 모델 크기·구조를 그대로 둔 채 얻은 이득이므로, 다른 개선 기법과 <strong>중첩해서</strong> 쌓을 수 있다. 위 히트맵이 보여주듯 효과의 크기는 아키텍처와 조건에 따라 달라지지만, 방향은 대체로 일관되게 양(+)이었다. 공짜에 가까운 지렛대가 대개 이런 모습이다: 극적이지 않지만 거의 언제나 도움이 된다.</p>
 
       <figure>
         <div class="fig-box"><img src="../../assets/img/extracted/portfolio/wordcluster-accuracy-heatmap.png" alt="조건별 실험 모델의 정확도 히트맵" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
@@ -186,7 +186,7 @@
       <span class="chapter-label">맺음말</span>
       <h2>크기가 아니라 구성으로</h2>
       <p>두 연구는 서로 다른 지점을 건드렸지만 같은 결론을 가리킨다. 유의어 군집 확장은 데이터 쪽에서, 비대칭 활성함수 조합은 아키텍처 쪽에서, 각각 모델의 크기를 그대로 둔 채 성능을 밀어 올렸다. 향상 폭은 각각 최대 2.68%포인트, 평균 1.024%포인트로 극적이지 않다. 그러나 이런 이득은 라벨링 비용도, 연산 비용도 거의 요구하지 않으며, 서로 그리고 다른 개선 기법과 겹쳐 쌓을 수 있다는 데 진짜 가치가 있다.</p>
-      <p>더 큰 모델은 언제나 유혹적이다. 하지만 성능이라는 결과에 곱셈으로 작동하는 지점 — 모든 학습 단계에 스며드는 데이터, 모든 뉴런을 통과하는 활성함수 — 을 먼저 다듬는 것이 공학적으로 더 정직하고 대개 더 경제적이다. 모델을 키우는 결정은, 이 작은 지렛대들을 모두 당겨 본 뒤에 내려도 늦지 않다.</p>
+      <p>더 큰 모델은 언제나 유혹적이다. 하지만 성능이라는 결과에 곱셈으로 작동하는 지점(모든 학습 단계에 스며드는 데이터, 모든 뉴런을 통과하는 활성함수)을 먼저 다듬는 것이 공학적으로 더 정직하고 대개 더 경제적이다. 모델을 키우는 결정은, 이 작은 지렛대들을 모두 당겨 본 뒤에 내려도 늦지 않다.</p>
 
       <div class="references">
         <h4>참고</h4>
@@ -214,12 +214,12 @@
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
-        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
+        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다: 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — 데이터와 활성함수, 두 개의 작은 지렛대</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · 데이터와 활성함수, 두 개의 작은 지렛대</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/bert-medical-classification/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 7 / 23</span><span class="rd-pg-t">어느 과로 가야 할까: BERT로 건강상담 글을 분류하다</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/waterpipe-prediction/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 9 / 23</span><span class="rd-pg-t">보이지 않는 관로를 예측하다: 불규칙 시계열과 앙상블·언어모델</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">

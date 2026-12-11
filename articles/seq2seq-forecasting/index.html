@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -98,24 +98,24 @@
     <!-- Summary -->
     <div class="summary-box">
       <span class="tag">1분 요약</span>
-      Seq2Seq(인코더-디코더)는 본래 한 언어의 문장을 다른 언어의 문장으로 ‘번역’하기 위해 고안된 구조다. 그런데 시계열 예측 — 과거의 관측 구간을 미래의 구간으로 옮기는 일 — 역시 본질적으로 ‘하나의 순서열을 다른 순서열로 사상(寫像)하는’ 문제다. 이 글은 한국 동해 수온 단기 예측, 단기 전력수요 예측, 한국수력원자력(KHNP)의 원자로 발전량 예측 같은 실제 과제를 통해, 번역기를 예측기로 바꾸는 발상을 풀어낸다. ARIMA·단일 스텝 LSTM이 급변 구간과 다변량 맥락 앞에서 흔들리는 이유, 환경 변수를 인코더에 함께 먹여 다변량 추론을 하는 법, 그리고 모든 시계열 모델의 단골 악당인 ‘위상 지연(phase lag)’까지 다룬다.
+      Seq2Seq(인코더-디코더)는 본래 한 언어의 문장을 다른 언어의 문장으로 ‘번역’하기 위해 고안된 구조다. 그런데 시계열 예측(과거의 관측 구간을 미래의 구간으로 옮기는 일) 역시 본질적으로 ‘하나의 순서열을 다른 순서열로 사상(寫像)하는’ 문제다. 이 글은 한국 동해 수온 단기 예측, 단기 전력수요 예측, 한국수력원자력(KHNP)의 원자로 발전량 예측 같은 실제 과제를 통해, 번역기를 예측기로 바꾸는 발상을 풀어낸다. ARIMA·단일 스텝 LSTM이 급변 구간과 다변량 맥락 앞에서 흔들리는 이유, 환경 변수를 인코더에 함께 먹여 다변량 추론을 하는 법, 그리고 모든 시계열 모델의 단골 악당인 ‘위상 지연(phase lag)’까지 다룬다.
     </div>
 
     <!-- Body -->
     <div class="prose">
       <span class="chapter-label">Chapter 1. 발상</span>
       <h2>미래를 예측하는 일은 문장을 번역하는 일과 닮았다</h2>
-      <p>2014년, 기계번역의 풍경을 바꾼 한 구조가 등장했다. 인코더(encoder)가 입력 문장 전체를 하나의 ‘맥락 벡터(context vector)’로 압축하고, 디코더(decoder)가 그 맥락에서 출발해 목표 언어의 문장을 한 단어씩 풀어내는 — 이른바 Seq2Seq(sequence-to-sequence)다. “나는 사과를 먹었다”라는 한국어 문장을 통째로 읽어 의미의 응축물을 만들고, 그것을 바탕으로 “I ate an apple”을 차례로 생성한다.</p>
+      <p>2014년, 기계번역의 풍경을 바꾼 한 구조가 등장했다. 인코더(encoder)가 입력 문장 전체를 하나의 ‘맥락 벡터(context vector)’로 압축하고, 디코더(decoder)가 그 맥락에서 출발해 목표 언어의 문장을 한 단어씩 풀어내는, 이른바 Seq2Seq(sequence-to-sequence)다. “나는 사과를 먹었다”라는 한국어 문장을 통째로 읽어 의미의 응축물을 만들고, 그것을 바탕으로 “I ate an apple”을 차례로 생성한다.</p>
       <p>이 구조를 처음 접했을 때 필자가 떠올린 것은 번역이 아니라 바다였다. 동해의 수온을 예측하는 과제를 붙들고 있던 무렵이었다. 지난 보름간의 수온·기온·풍속 기록을 읽어 들여, 앞으로 며칠의 수온을 그려 내는 일. 가만히 보면 이것은 번역과 구조적으로 동일하다. <strong>입력은 순서가 있는 시퀀스(과거 관측 구간)이고, 출력도 순서가 있는 시퀀스(미래 예측 구간)다.</strong> 한쪽은 단어의 열이고 한쪽은 숫자의 열일 뿐, ‘하나의 정렬된 열을 다른 정렬된 열로 옮긴다’는 골격은 같다.</p>
 
       <div class="pullquote">문장을 옮기는 일과 미래를 그리는 일은, 둘 다 ‘정렬된 하나의 열을 다른 열로 사상하는’ 동일한 문제다.</div>
 
-      <p>이 유비(類比)가 강력한 이유는 단순한 비유에 그치지 않기 때문이다. 번역에서 인코더가 문장의 ‘의미’를 압축하듯, 시계열에서 인코더는 입력 구간의 ‘상태’ — 지금 이 계(系)가 어떤 국면에 있는가 — 를 압축한다. 그리고 디코더는 그 상태를 출발점으로 미래를 펼친다. 번역기를 예측기로 바꾸는 데 필요한 것은 어휘 사전을 실수(實數) 공간으로 바꾸는 일뿐, 학습의 문법은 그대로 빌려 올 수 있었다.</p>
+      <p>이 유비(類比)가 강력한 이유는 단순한 비유에 그치지 않기 때문이다. 번역에서 인코더가 문장의 ‘의미’를 압축하듯, 시계열에서 인코더는 입력 구간의 ‘상태’(지금 이 계(系)가 어떤 국면에 있는가)를 압축한다. 그리고 디코더는 그 상태를 출발점으로 미래를 펼친다. 번역기를 예측기로 바꾸는 데 필요한 것은 어휘 사전을 실수(實數) 공간으로 바꾸는 일뿐, 학습의 문법은 그대로 빌려 올 수 있었다.</p>
 
       <span class="chapter-label">Chapter 2. 한계</span>
       <h2>왜 ARIMA와 단일 스텝 LSTM은 흔들리는가</h2>
       <p>그렇다면 기존 방법들은 무엇이 부족했을까. 시계열 예측의 고전인 ARIMA는 데이터가 정상성(stationarity)을 갖고, 미래가 과거의 선형적 연장이라는 가정 위에 서 있다. 수온이 계절을 따라 완만히 오르내릴 때는 훌륭하다. 그러나 한류와 난류가 부딪히며 며칠 새 수온이 급변하는 국면(regime change), 혹은 폭염·한파가 전력수요 곡선을 비트는 순간 앞에서는 가정 자체가 무너진다.</p>
-      <p>딥러닝 쪽의 단순한 접근 — 한 스텝씩만 내다보는 LSTM — 도 비슷한 함정에 빠진다. 다음 한 점을 예측하고, 그 예측을 다시 입력에 넣어 그다음 점을 예측하는 식으로 미래를 이어 붙이면, 작은 오차가 단계마다 증폭되어 며칠 뒤에는 곡선이 엉뚱한 곳으로 흘러간다. 더 근본적인 문제는 <em>맥락의 범위</em>다. 단일 스텝 모델은 바로 직전 상태에 과도하게 의존하는 경향이 있어, 입력 구간 전체가 말해 주는 ‘큰 그림’을 놓치기 쉽다.</p>
+      <p>딥러닝 쪽의 단순한 접근(한 스텝씩만 내다보는 LSTM)도 비슷한 함정에 빠진다. 다음 한 점을 예측하고, 그 예측을 다시 입력에 넣어 그다음 점을 예측하는 식으로 미래를 이어 붙이면, 작은 오차가 단계마다 증폭되어 며칠 뒤에는 곡선이 엉뚱한 곳으로 흘러간다. 더 근본적인 문제는 <em>맥락의 범위</em>다. 단일 스텝 모델은 바로 직전 상태에 과도하게 의존하는 경향이 있어, 입력 구간 전체가 말해 주는 ‘큰 그림’을 놓치기 쉽다.</p>
 
       <p>Seq2Seq의 발상은 여기서 해법을 제시한다. <strong>입력 윈도우 전체를 먼저 하나의 맥락으로 인코딩한 뒤, 미래의 구간(horizon)을 한꺼번에 디코딩한다.</strong> 미래를 한 점씩 더듬어 가는 대신, “지금 이 계는 이런 국면에 있다”는 응축된 판단을 먼저 내리고 그로부터 여러 스텝을 펼치는 것이다. 실제로 동해 수온 단기 예측 과제에서, 다변량 입력을 받는 인코더-디코더 구조는 급변 구간에서 단일 변수·단일 스텝 기준선보다 뚜렷하게 안정적인 궤적을 보였다.</p>
 
@@ -131,7 +131,7 @@
       <span class="chapter-label">Chapter 3. 다변량</span>
       <h2>환경 변수를 인코더에 함께 먹인다는 것</h2>
       <p>시계열 예측이 흥미로워지는 지점은, 예측하려는 그 변수 하나만으로는 미래가 결정되지 않을 때다. 수온은 기온·풍속·일사량의 함수이고, 전력수요는 기온·요일·시간대의 함수이며, 원자로의 발전량은 외기 온도와 냉각 조건, 운전 특성의 함수다. 이 <em>외생 변수(exogenous variable)</em>들을 어떻게 모델에 흘려보내느냐가 다변량 예측의 핵심이다.</p>
-      <p>인코더-디코더 구조의 우아함은 바로 여기서 빛난다. 인코더는 어차피 시퀀스를 받아 맥락으로 압축하는 장치다. 그렇다면 그 시퀀스의 각 시점에 예측 대상 변수만 넣을 이유가 없다. <strong>각 시점마다 [대상 변수, 환경 변수 1, 환경 변수 2, …]를 묶은 다차원 벡터를 인코더에 통째로 먹이면, 모델은 변수들 사이의 상호작용까지 함께 학습한다.</strong> KHNP의 원자로 발전량 예측 과제에서 필자가 택한 접근이 정확히 이것이었다 — 원자로의 운전 특성과 환경 변수들을 인코더 입력에 결합해, 단순한 자기회귀가 아니라 ‘조건부 미래’를 학습하도록 한 것이다.</p>
+      <p>인코더-디코더 구조의 우아함은 바로 여기서 빛난다. 인코더는 어차피 시퀀스를 받아 맥락으로 압축하는 장치다. 그렇다면 그 시퀀스의 각 시점에 예측 대상 변수만 넣을 이유가 없다. <strong>각 시점마다 [대상 변수, 환경 변수 1, 환경 변수 2, …]를 묶은 다차원 벡터를 인코더에 통째로 먹이면, 모델은 변수들 사이의 상호작용까지 함께 학습한다.</strong> KHNP의 원자로 발전량 예측 과제에서 필자가 택한 접근이 정확히 이것이었다. 원자로의 운전 특성과 환경 변수들을 인코더 입력에 결합해, 단순한 자기회귀가 아니라 ‘조건부 미래’를 학습하도록 한 것이다.</p>
 
       <div class="callout"><b>실무 팁.</b> 외생 변수를 인코더에 넣을 때, 미래 구간에서 <em>이미 알려진</em> 변수(달력 정보, 예정된 정비 일정, 기상청 예보 등)가 있다면 그것을 디코더 입력으로도 함께 제공하라. “미래의 기온은 이럴 것이다”를 디코더에 알려 주면, 모델은 그 조건에 맞춰 출력을 보정한다. 알 수 있는 미래를 추측하게 두지 마라.</div>
 
@@ -154,11 +154,11 @@
 
       <span class="chapter-label">Chapter 4. 위상 지연</span>
       <h2>실제 곡선을 한 박자 늦게 따라가는 모델</h2>
-      <p>시계열 예측 모델을 충분히 오래 다루다 보면 반드시 만나는 단골 악당이 있다. 예측 곡선이 정답 곡선을 한 박자, 혹은 반 박자 늦게 ‘뒤따라가는’ 현상 — 위상 지연(phase lag)이다. 그래프만 보면 그럴듯하다. 모양도 비슷하고 오차(MSE)도 작게 나온다. 그러나 자세히 보면 모델은 미래를 예측한 것이 아니라, <strong>가장 최근값을 살짝 변형해 그대로 미래에 복사</strong>하고 있을 뿐이다. 변곡점이 오면 늘 늦게 반응한다. 정작 예측이 가장 필요한 순간 — 추세가 꺾이는 순간 — 에 가장 무력하다.</p>
+      <p>시계열 예측 모델을 충분히 오래 다루다 보면 반드시 만나는 단골 악당이 있다. 예측 곡선이 정답 곡선을 한 박자, 혹은 반 박자 늦게 ‘뒤따라가는’ 현상, 위상 지연(phase lag)이다. 그래프만 보면 그럴듯하다. 모양도 비슷하고 오차(MSE)도 작게 나온다. 그러나 자세히 보면 모델은 미래를 예측한 것이 아니라, <strong>가장 최근값을 살짝 변형해 그대로 미래에 복사</strong>하고 있을 뿐이다. 변곡점이 오면 늘 늦게 반응한다. 정작 예측이 가장 필요한 순간(추세가 꺾이는 순간)에 가장 무력하다.</p>
 
       <div class="pullquote">위상 지연에 빠진 모델은 미래를 예측하는 척하며, 사실은 가장 최근의 과거를 미래에 복사하고 있다.</div>
 
-      <p>이 함정이 위험한 이유는 표준 손실 함수가 그것을 ‘좋은 예측’으로 보상하기 때문이다. 곡선이 완만하면 “직전값을 약간 미는 것”이 평균제곱오차를 최소화하는 가장 안전한 전략이다. 모델은 영리하게도 가장 게으른 답을 찾아낸다. 무엇이 도움이 되었는가. 경험상 세 가지였다. 첫째, <em>충분히 긴 예측 구간</em>을 한꺼번에 출력하도록 강제하면 — 다스텝 디코딩 — 모델이 직전값 복사만으로는 버틸 수 없어 추세를 학습하게 된다. 둘째, 변화율(차분)이나 변곡 자체를 예측 대상에 포함시키면 변곡점 민감도가 올라간다. 셋째, 앞서 말한 <em>알려진 미래 변수의 주입</em>이다. 미래의 기온이 떨어질 것을 디코더가 미리 알면, 수온이 꺾일 지점을 늦지 않게 짚는다.</p>
+      <p>이 함정이 위험한 이유는 표준 손실 함수가 그것을 ‘좋은 예측’으로 보상하기 때문이다. 곡선이 완만하면 “직전값을 약간 미는 것”이 평균제곱오차를 최소화하는 가장 안전한 전략이다. 모델은 영리하게도 가장 게으른 답을 찾아낸다. 무엇이 도움이 되었는가. 경험상 세 가지였다. 첫째, <em>충분히 긴 예측 구간</em>을 한꺼번에 출력하도록 강제하면(다스텝 디코딩) 모델이 직전값 복사만으로는 버틸 수 없어 추세를 학습하게 된다. 둘째, 변화율(차분)이나 변곡 자체를 예측 대상에 포함시키면 변곡점 민감도가 올라간다. 셋째, 앞서 말한 <em>알려진 미래 변수의 주입</em>이다. 미래의 기온이 떨어질 것을 디코더가 미리 알면, 수온이 꺾일 지점을 늦지 않게 짚는다.</p>
 
       <figure>
         <div class="fig-box"><img src="../../assets/img/extracted/portfolio/khnp-gru-forecast-result-3months.png" alt="GRU 기반 3개월 발전량 예측 결과" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
@@ -173,7 +173,7 @@
       <span class="chapter-label">Chapter 5. 정직한 한계</span>
       <h2>Seq2Seq를 쓰지 말아야 할 때</h2>
       <p>마지막으로 균형을 위해, 이 구조가 만능이 아니라는 점을 분명히 해 두고 싶다. 데이터가 짧고 패턴이 단순하며 강한 계절성만 있는 문제라면, ARIMA나 지수평활이 더 빠르고 해석도 쉽고 종종 더 정확하다. Seq2Seq는 학습 데이터와 튜닝 비용을 적잖이 요구하며, 잘못 설계하면 위에서 본 위상 지연에 그대로 빠진다.</p>
-      <p>또한 ‘설명’이 결과보다 중요한 영역 — 규제 보고, 안전 심사 — 에서는 블랙박스 신경망보다 해석 가능한 모델이 우선이다. 그리고 예측 구간이 극단적으로 길거나(수개월·수년) 입력 윈도우가 아주 길어야 하는 경우라면, 단순 인코더-디코더보다 어텐션 기반 구조나 Transformer 계열을 검토하는 편이 낫다. 맥락 벡터 하나에 모든 과거를 욱여넣으면 정보 병목이 생기기 때문이다.</p>
+      <p>또한 ‘설명’이 결과보다 중요한 영역(규제 보고, 안전 심사)에서는 블랙박스 신경망보다 해석 가능한 모델이 우선이다. 그리고 예측 구간이 극단적으로 길거나(수개월·수년) 입력 윈도우가 아주 길어야 하는 경우라면, 단순 인코더-디코더보다 어텐션 기반 구조나 Transformer 계열을 검토하는 편이 낫다. 맥락 벡터 하나에 모든 과거를 욱여넣으면 정보 병목이 생기기 때문이다.</p>
 
       <span class="chapter-label">맺음말</span>
       <h2>번역기에서 예측기로</h2>
@@ -184,7 +184,7 @@
         <ol>
           <li>D. Park et al., “Short-term Korea East-sea Temperature Forecasting Approach based on Seq2Seq Model using Multi Parameters,” <em>Proc. ICTC 2023</em> (제1저자).</li>
           <li>A.-R. Kim, D. Park et al., “A Comparative Analysis of Time Series Forecasting Methods for Short-Term Electricity Demand Prediction,” <em>Proc. ICTC 2023</em> (제2저자).</li>
-          <li>한국수력원자력(KHNP) 원자로 발전량 예측 과제 — 환경 변수를 인코더에 결합한 다변량 Sequence-to-Sequence 학습 기반.</li>
+          <li>한국수력원자력(KHNP) 원자로 발전량 예측 과제: 환경 변수를 인코더에 결합한 다변량 Sequence-to-Sequence 학습 기반.</li>
           <li>본문의 사례와 경향은 설명을 위한 것으로, 구체적 성능은 데이터·구조·하이퍼파라미터에 따라 달라진다.</li>
         </ol>
       </div>
@@ -206,12 +206,12 @@
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
-        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
+        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다: 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — 시계열을 번역하다</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · 시계열을 번역하다</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/prompt-engineering/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 1 / 23</span><span class="rd-pg-t">프롬프트 엔지니어링의 과학: 언어모델 성능을 끌어올리는 설계 원리</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/infection-curve/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 3 / 23</span><span class="rd-pg-t">감염병의 곡선을 미리 그리다: 위상 지연을 줄인 예측 모델</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">

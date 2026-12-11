@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지 - Daeseung Park Journal</title>
-<meta name="description" content="지식그래프를 만들 때 가장 지루한 결정이 가장 먼저 온다 — 무엇을 클래스라 부르고, 무엇을 관계로 보고, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 국가주소정보 지식그래프를 표준 온톨로지 위에 세우면서 배운 것: 스키마를 먼저 정하면 문서와 구현이 어긋날 수 없고, 열어 둘 것과 닫을 것을 고를 수 있고, 식별자가 조인보다 먼저 존재하고, 그럴듯한 문장이 애초에 쓰일 수 없게 된다.">
+<meta name="description" content="지식그래프를 만들 때 가장 지루한 결정이 가장 먼저 온다: 무엇을 클래스라 부르고, 무엇을 관계로 보고, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 국가주소정보 지식그래프를 표준 온톨로지 위에 세우면서 배운 것: 스키마를 먼저 정하면 문서와 구현이 어긋날 수 없고, 열어 둘 것과 닫을 것을 고를 수 있고, 식별자가 조인보다 먼저 존재하고, 그럴듯한 문장이 애초에 쓰일 수 없게 된다.">
 <link rel="canonical" href="https://daeseungpark.com/articles/ontology-schema-first-knowledge-graph/">
 <!-- seo-i18n:start -->
 <link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ontology-schema-first-knowledge-graph/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="D. PARK Journal">
 <meta property="og:title" content="데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지">
-<meta property="og:description" content="데이터를 한 줄도 넣기 전에 클래스와 관계와 키를 정하는 일은 관료적 절차처럼 보인다. 그러나 그것은 지불이고, 그 대가로 사는 것이 네 가지 있다 — 어긋날 수 없는 문서, 고를 수 있는 개방성, 모델보다 먼저 존재하는 식별자, 그리고 구조적으로 불가능해지는 환각.">
+<meta property="og:description" content="데이터를 한 줄도 넣기 전에 클래스와 관계와 키를 정하는 일은 관료적 절차처럼 보인다. 그러나 그것은 지불이고, 그 대가로 사는 것이 네 가지 있다: 어긋날 수 없는 문서, 고를 수 있는 개방성, 모델보다 먼저 존재하는 식별자, 그리고 구조적으로 불가능해지는 환각.">
 <meta property="og:url" content="https://daeseungpark.com/articles/ontology-schema-first-knowledge-graph/">
 <meta property="og:image" content="https://daeseungpark.com/articles/ontology-schema-first-knowledge-graph/images/cover.png">
 <meta property="og:locale" content="ko_KR">
@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -82,7 +82,7 @@
     <header class="art-head">
       <span class="cat-pill red">Research · 회고</span>
       <h1>데이터보다 스키마가 먼저다</h1>
-      <p class="deck">지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 <em>지불</em>이고, 그 대가로 사는 것이 분명히 있다는 것을.</p>
+      <p class="deck">지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 <em>지불</em>이고, 그 대가로 사는 것이 분명히 있다는 것을.</p>
       <div class="art-byline">
         <div class="av">DP</div>
         <div class="who">
@@ -98,7 +98,7 @@
     <!-- Summary -->
     <div class="summary-box">
       <span class="tag">1분 요약</span>
-      온톨로지는 데이터베이스 설계에 붙인 고급스러운 이름이 아니다. <strong>개체를 넣기 전에 개념을 확정하는 일</strong>이고, 그 확정이 나중에 무엇을 할 수 있고 무엇을 할 수 없는지를 결정한다. 이 글은 국가주소정보 지식그래프를 표준 온톨로지 위에 올리면서 얻은 네 가지 대가를 정리한다. ① <strong>문서와 구현이 어긋날 수 없다</strong> — 클래스 사전 하나를 단일 출처로 두고 명세서·RDF/OWL·JSON-LD 컨텍스트·SHACL shapes·데이터 딕셔너리·제약 Cypher를 전부 그 사전에서 생성하면, 어긋남이 가능한 경로 자체가 사라진다. ② <strong>열어 둘 것과 닫을 것을 고를 수 있다</strong> — 개방세계로 남길 부분(관계의 존재 여부, 신뢰도)과 폐쇄세계로 잠글 부분(필수 속성, 식별자 유일성)을 도구를 나누어 배치한다. ③ <strong>식별자가 모델보다 먼저 존재한다</strong> — 클래스마다 업무키를 함께 선언해 두면 그 하나가 멱등 적재, 표준 URI, 결정론적 식별자 발급의 근거가 되고, 그때야 조인이라는 말이 성립한다. ④ <strong>그럴듯한 문장이 애초에 쓰일 수 없다</strong> — 생성 모델의 환각을 사후에 채점하는 대신, 근거 식별자 없는 진술이 타입 시스템을 통과하지 못하게 만든다. 그리고 이 네 가지를 사기 위해 지불한 값 — 느린 합의, 되돌리기 비싼 초기 결정 — 도 함께 적었다.
+      온톨로지는 데이터베이스 설계에 붙인 고급스러운 이름이 아니다. <strong>개체를 넣기 전에 개념을 확정하는 일</strong>이고, 그 확정이 나중에 무엇을 할 수 있고 무엇을 할 수 없는지를 결정한다. 이 글은 국가주소정보 지식그래프를 표준 온톨로지 위에 올리면서 얻은 네 가지 대가를 정리한다. ① <strong>문서와 구현이 어긋날 수 없다</strong>: 클래스 사전 하나를 단일 출처로 두고 명세서·RDF/OWL·JSON-LD 컨텍스트·SHACL shapes·데이터 딕셔너리·제약 Cypher를 전부 그 사전에서 생성하면, 어긋남이 가능한 경로 자체가 사라진다. ② <strong>열어 둘 것과 닫을 것을 고를 수 있다</strong>: 개방세계로 남길 부분(관계의 존재 여부, 신뢰도)과 폐쇄세계로 잠글 부분(필수 속성, 식별자 유일성)을 도구를 나누어 배치한다. ③ <strong>식별자가 모델보다 먼저 존재한다</strong>: 클래스마다 업무키를 함께 선언해 두면 그 하나가 멱등 적재, 표준 URI, 결정론적 식별자 발급의 근거가 되고, 그때야 조인이라는 말이 성립한다. ④ <strong>그럴듯한 문장이 애초에 쓰일 수 없다</strong>: 생성 모델의 환각을 사후에 채점하는 대신, 근거 식별자 없는 진술이 타입 시스템을 통과하지 못하게 만든다. 그리고 이 네 가지를 사기 위해 지불한 값(느린 합의, 되돌리기 비싼 초기 결정)도 함께 적었다.
     </div>
 
     <!-- Body -->
@@ -108,7 +108,7 @@
       <p>지식그래프를 만들자는 회의는 대개 데이터 이야기로 시작한다. 어떤 원천이 있고, 몇 건이고, 어떤 형식이고, 어떻게 적재할 것인가. 그런데 실제로 첫 커밋에 들어가는 파일은 데이터가 아니다. 사전이다. 무엇을 클래스라고 부를지, 어떤 것을 관계로 볼지, 그 관계의 정의역(domain)과 치역(range)은 무엇인지, 그리고 같은 개체를 같다고 판정할 키는 무엇인지. 데이터는 그다음에 온다.</p>
       <p>이 순서를 뒤집는 유혹은 강하다. 최근 십수 년의 데이터 엔지니어링은 “먼저 넣고 나중에 해석한다”는 쪽으로 기울어 왔고, 그 방향은 로그나 이벤트 스트림에서는 대체로 옳다. 스키마를 읽는 시점에 정하면 원천이 바뀌어도 적재가 멈추지 않는다. 그러나 지식그래프는 다르다. 지식그래프가 답하도록 만들어진 질문의 상당수가 <em>동일성</em>에 관한 것이기 때문이다. 이 레코드와 저 레코드가 같은 건물인가. 이 도로가 그 도로인가. 두 원천이 가리키는 기관이 하나인가 둘인가. 동일성 판정은 읽는 시점에 즉흥적으로 할 수 있는 종류의 일이 아니다.</p>
       <div class="pullquote">데이터를 넣기 전에 이름을 정하는 일은 관료적 절차가 아니다. 나중에 조인을 짤 수 있게 만드는 유일한 방법이다.</div>
-      <p>용어를 먼저 정리해 두자. 지식그래프는 개체(entity)를 노드로, 개체 사이의 사실을 간선(edge)으로 표현한 데이터 구조다. 온톨로지는 그 그래프에서 <em>어떤 종류의 노드와 간선이 있을 수 있는지</em>를 규정하는 개념 층이다. 기술 논의에서는 이 두 층을 T-box(개념 수준 — 클래스, 관계, 제약)와 A-box(개체 수준 — 실제 인스턴스)로 나누어 부른다. 표준 어휘를 쓰자면 RDF는 사실을 주어–관계–목적어의 트리플로 적는 형식이고, OWL은 그 위에 클래스와 관계의 의미를 서술하는 언어이며, SHACL은 데이터 그래프가 정해진 모양(shape)을 지키는지 검증하는 언어다. 셋 다 W3C 권고다. 스키마를 먼저 정한다는 말은 요컨대 <em>A-box를 채우기 전에 T-box를 확정한다</em>는 말이다.</p>
+      <p>용어를 먼저 정리해 두자. 지식그래프는 개체(entity)를 노드로, 개체 사이의 사실을 간선(edge)으로 표현한 데이터 구조다. 온톨로지는 그 그래프에서 <em>어떤 종류의 노드와 간선이 있을 수 있는지</em>를 규정하는 개념 층이다. 기술 논의에서는 이 두 층을 T-box(개념 수준: 클래스, 관계, 제약)와 A-box(개체 수준: 실제 인스턴스)로 나누어 부른다. 표준 어휘를 쓰자면 RDF는 사실을 주어–관계–목적어의 트리플로 적는 형식이고, OWL은 그 위에 클래스와 관계의 의미를 서술하는 언어이며, SHACL은 데이터 그래프가 정해진 모양(shape)을 지키는지 검증하는 언어다. 셋 다 W3C 권고다. 스키마를 먼저 정한다는 말은 요컨대 <em>A-box를 채우기 전에 T-box를 확정한다</em>는 말이다.</p>
       <p>주소 도메인은 이 순서를 강제하기에 유별나게 좋은 조건이었다. 첫째, 이미 국가 표준이 있다. 「주소정보 지식그래프 모델」 표준(Part 1~3)이 클래스 체계와 관계 체계, URI 규칙을 문서로 정의해 두었다. 둘째, 여러 기관이 같은 개체를 각자 다른 시스템에서 부른다. 같은 건물을 두고 서로 다른 답이 나오는 상황이 실제로 일어나고, 그것이 문제로 인식되어 있다. 셋째, 답에 근거가 필요하다. 공적 시스템이 “이 주소의 관할 법정동은 여기다”라고 말할 때, 그 말은 출처를 대야 한다.</p>
       <p>그래서 나는 이 프로젝트에서 순서를 지키기로 했다. 온톨로지가 코드보다 위에 있고, 데이터는 온톨로지가 허락한 모양으로만 들어온다. 그 결정이 무엇을 사 주었는지를 아래에 네 항목으로 나누어 적는다. 성공담으로 읽히지 않기를 바란다. 마지막 장에 지불한 값도 함께 적었다.</p>
 
@@ -117,7 +117,7 @@
       <p>스키마를 문서로 정해 두는 조직은 많다. 그 문서가 코드와 일치하는 조직은 적다. 이유는 뻔하다. 문서는 사람이 고치고 코드는 사람이 따로 고치므로, 둘은 시간이 지나면 반드시 갈라진다. 처음에는 사소한 차이로 시작해서, 어느 시점에는 아무도 문서를 믿지 않게 된다. 그러면 스키마를 먼저 정한 효용도 함께 사라진다.</p>
       <p>이 프로젝트에서 택한 해법은 문서를 더 열심히 관리하는 것이 아니라 <em>어긋남이 가능한 경로를 없애는</em> 것이었다. 단일 출처(SSOT)는 산문 문서도 코드도 아니고, 온톨로지를 데이터로 적어 놓은 클래스 사전이다. 사전의 각 항목은 영문 라벨, 한글 별칭, 그 클래스가 속한 축, 그리고 업무키를 함께 들고 있다. 그리고 표준 명세서의 웹판, RDF/OWL 온톨로지 파일, JSON-LD 컨텍스트, SHACL shapes, 데이터 딕셔너리, 데이터베이스 제약·인덱스 문장이 <em>전부</em> 그 사전에서 생성된다.</p>
       <p>효과는 곧바로 드러난다. 클래스를 하나 추가하면 명세서의 표에 행이 생기고, RDF에 클래스 선언이 늘고, SHACL에 그 클래스의 노드 모양이 하나 생기고, 데이터베이스에는 유일성 제약과 업무키 인덱스가 만들어진다. 여섯 곳을 여섯 번 고칠 필요가 없고, 여섯 곳 중 하나를 잊을 가능성도 없다. 반대로 말하면, 명세서에는 있는데 검증에는 빠진 클래스 같은 것이 존재할 수 없다.</p>
-      <div class="callout"><b>확장은 오염이 아니라 격리다.</b> 표준을 SSOT로 삼으면 곧 벽에 부딪힌다. 표준에 없는 개념이 반드시 필요해지기 때문이다. 출입구, 행정동이 법정동을 관장하는 관계, 도로가 법정동을 관통하는 관계, 서로 다른 원천이 같은 실체를 가리킨다는 개체정합 관계 — 이런 것들이 없으면 그래프가 실제 질문에 답하지 못한다. 그렇다고 표준 사전에 슬쩍 끼워 넣으면 그때부터 “표준”이라는 말이 의미를 잃는다. 그래서 세 박자를 규칙으로 만들었다. <em>필요는 인정하고, 오염은 막고, 제안으로 환류한다.</em> 표준 밖의 개념은 확장 사전에 따로 등재하고, 등재된 항목에서 표준 개정 제안서가 자동으로 생성되어 표준 쪽으로 되돌아간다. 도구로 강제하지 않으면 반드시 어느 밤에 누군가 클래스를 하나 몰래 추가한다.</div>
+      <div class="callout"><b>확장은 오염이 아니라 격리다.</b> 표준을 SSOT로 삼으면 곧 벽에 부딪힌다. 표준에 없는 개념이 반드시 필요해지기 때문이다. 출입구, 행정동이 법정동을 관장하는 관계, 도로가 법정동을 관통하는 관계, 서로 다른 원천이 같은 실체를 가리킨다는 개체정합 관계. 이런 것들이 없으면 그래프가 실제 질문에 답하지 못한다. 그렇다고 표준 사전에 슬쩍 끼워 넣으면 그때부터 “표준”이라는 말이 의미를 잃는다. 그래서 세 박자를 규칙으로 만들었다. <em>필요는 인정하고, 오염은 막고, 제안으로 환류한다.</em> 표준 밖의 개념은 확장 사전에 따로 등재하고, 등재된 항목에서 표준 개정 제안서가 자동으로 생성되어 표준 쪽으로 되돌아간다. 도구로 강제하지 않으면 반드시 어느 밤에 누군가 클래스를 하나 몰래 추가한다.</div>
       <p>이 환류 경로가 실제로 작동한 사례가 있다. 사물주소를 처음에는 열세 종류의 매핑으로 다루고 있었는데, 원천이 스물다섯 종류를 각각 다르게 취급한다는 사실이 드러났다. 버스정류장과 우체통과 지진해일긴급대피장소를 같은 서랍에 넣어 두면, “근처 대피시설”을 묻는 질의에 답할 수 없다. 그래서 스물다섯 종류 각각을 개별 클래스로 다루도록 표준을 개정했다. 그 결과 클래스는 마흔둘에서 <strong>쉰넷</strong>으로, 관계는 예순한 종에서 <strong>일흔셋</strong>으로 늘었다. 중요한 것은 늘었다는 사실이 아니라, 늘어난 곳이 <em>사전 한 곳</em>이었다는 사실이다. 매핑 교정은 그 파일 하나를 고치면 끝나고 코드는 손대지 않는다.</p>
       <p>관계에도 같은 규율을 적용했다. 표준이 정의한 계층 관계는 이름·정의역·치역의 삼중조로 등재되고, 유일키도 그 삼중조다. 같은 이름의 관계가 정의역·치역 조합마다 따로 등재되는 것은 표준 원문의 구조를 그대로 따른 결과다. 반면 표준이 정의하지 않은 공간 관계와 의미 관계는 별도 계층에서 신규 정의하고 범주를 다르게 붙였다. 어떤 간선이 표준의 권위를 등에 지고 있고 어떤 간선이 우리의 판단인지를, 그래프를 읽는 사람이 구별할 수 있어야 하기 때문이다.</p>
 
@@ -161,7 +161,7 @@
               <text x="677" y="198" text-anchor="middle" fill="#5c4a22">DB 수준</text>
             </g>
             <!-- data dictionary note -->
-            <text x="300" y="230" text-anchor="middle" font-size="11.5" fill="#4a5578">데이터 딕셔너리도 같은 사전에서 생성 — 여섯 산출물의 출처가 하나뿐이다</text>
+            <text x="300" y="230" text-anchor="middle" font-size="11.5" fill="#4a5578">데이터 딕셔너리도 같은 사전에서 생성. 여섯 산출물의 출처가 하나뿐이다</text>
 
             <!-- A-box -->
             <rect x="120" y="262" width="520" height="72" rx="14" fill="#eef0fb" stroke="#5b3fb8" stroke-width="2.4"/>
@@ -184,7 +184,7 @@
       <p>주소·재난 도메인에서 이 구별은 학문적 취향의 문제가 아니다. 원천 데이터의 결손이 일상이기 때문이다. 좌표가 없는 기관 목록, 접점 정보가 없는 건물, 사물주소가 부여되지 않은 주차장. 이 결손을 “없음”으로 읽으면 시스템은 자신 있게 틀린다. “이 근처에 대피시설이 없습니다”라는 답은, 실제로 없을 때와 아직 적재되지 않았을 때 완전히 다른 의미인데도 문장이 똑같다.</p>
       <div class="pullquote">개방세계와 폐쇄세계는 이론의 문제가 아니다. “없습니다”라는 문장이 무엇을 뜻하는지 정하는 문제다.</div>
       <p>그래서 도구를 나누어 배치했다. 클래스와 관계의 의미는 개방세계 어휘(RDF/OWL)로 서술하되, 실제 그래프가 만족해야 하는 최소 모양은 폐쇄세계 검증(SHACL)으로 잠갔다. SHACL shapes는 클래스마다 노드 모양을 하나씩 두고, 공통 필수 속성으로 결정론적 식별자와 표준 URI, 한글 별칭을 요구하며, 그 위에 그 클래스의 업무키를 필수로 얹는다. 식별자는 정규식 패턴까지 함께 걸린다. 데이터베이스 층에서는 전 클래스에 식별자 유일성 제약이, 그리고 업무키에 인덱스가 걸린다. 요컨대 <em>개체가 무엇인지</em>는 열어 두고, <em>개체를 개체라고 부를 수 있는 최소 조건</em>은 닫았다.</p>
-      <p>열어 둔 쪽의 설계도 명시적으로 했다. 외부 공공데이터를 그래프에 붙이는 경로는 세 단계로 시도된다 — 주소 코드로 조인하는 방식이 가장 강하고, 좌표로 잇는 방식이 그다음, 영역 포함으로 잇는 방식이 가장 약하다. 각 단계에 신뢰도 값을 서로 다르게 부여하고, 세 방식 어느 것으로도 붙지 않으면 <em>링크를 만들지 않고 레코드만 보존한다</em>. 이것은 스키마 결정이다. “억지로라도 붙여 놓고 나중에 고친다”를 금지하는 결정이고, 링크의 존재 자체가 정보를 담게 만드는 결정이다. 붙지 않은 레코드는 결손으로 남아 나중에 채워질 수 있지만, 잘못 붙은 링크는 그래프 전체의 신뢰를 조용히 갉아먹는다.</p>
+      <p>열어 둔 쪽의 설계도 명시적으로 했다. 외부 공공데이터를 그래프에 붙이는 경로는 세 단계로 시도된다: 주소 코드로 조인하는 방식이 가장 강하고, 좌표로 잇는 방식이 그다음, 영역 포함으로 잇는 방식이 가장 약하다. 각 단계에 신뢰도 값을 서로 다르게 부여하고, 세 방식 어느 것으로도 붙지 않으면 <em>링크를 만들지 않고 레코드만 보존한다</em>. 이것은 스키마 결정이다. “억지로라도 붙여 놓고 나중에 고친다”를 금지하는 결정이고, 링크의 존재 자체가 정보를 담게 만드는 결정이다. 붙지 않은 레코드는 결손으로 남아 나중에 채워질 수 있지만, 잘못 붙은 링크는 그래프 전체의 신뢰를 조용히 갉아먹는다.</p>
       <p>같은 사고를 관계 생성에도 적용했다. 공간·의미 관계는 하드코딩된 절차가 아니라 선언적 규칙으로 만든다. 건물이 어느 도로를 면하는지는 출입구와 도로의 실제 접점을 근거로 판정하고, 접점 데이터가 없을 때만 주소가 부여된 도로로 폴백하면서 신뢰도를 낮춘다. 구역 포함 관계는 공간 포함과 법정동 코드를 교차검증한다. 규칙이 코드가 아니라 선언이기 때문에 웹 콘솔에서 등록·수정·비활성화·재계산·삭제할 수 있고, 전 조작이 감사 로그에 남는다. 이 방식의 이점은 함께 진행한 논문에서 더 분명하게 드러났다. 규칙이 지역에 의존하지 않는 선언적 명세이므로, 같은 공개 데이터를 제공하는 다른 도시로 프레임워크를 그대로 옮길 수 있었다.</p>
 
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
@@ -230,19 +230,19 @@
       <p>남은 숙제도 적어 둔다. 첫째, 개방세계 어휘와 폐쇄세계 검증을 함께 쓰기로 한 결정은 실용적이었지만 이중성을 남겼다. 표준 산출물로는 RDF/OWL을 생성하는데, 운영 질의는 속성 그래프 위에서 이루어진다. 두 표현이 같은 사전에서 나오므로 어긋나지는 않지만, OWL 추론기가 운영 경로에 들어가 있지는 않다. 어떤 추론을 검증 시점에 하고 어떤 추론을 질의 시점에 할 것인지는 아직 정리하지 못했다.</p>
       <p>둘째, 시간 축이 스키마에 없다. 원천이 분기 단위로 갱신되는 주소 데이터와 초 단위로 흐르는 센서 신호를 같은 그래프에 담으려면, 사실이 언제 참이었는지를 어디에 적을지 정해야 한다. 증분 갱신은 매니페스트와 워터마크, 삭제 표식으로 처리하고 재계산 범위를 변경분과 그 공간 이웃으로 한정해 두었지만, 그것은 <em>갱신</em>의 설계이고 <em>시간</em>의 설계는 아니다. 이건 아직 답이 없다.</p>
       <p>셋째, 온톨로지를 정하는 일은 결국 사람의 판단이라는 점이 남는다. 어떤 것을 클래스로 볼지, 어디까지를 하나의 개체로 볼지는 데이터가 정해 주지 않는다. 사물주소 스물다섯 종을 개별 클래스로 나눈 결정도, 그렇게 나누어야 대피시설을 물을 수 있다는 목적에서 나왔다. 스키마는 세계의 사실이 아니라 <em>우리가 하려는 질문의 그림자</em>다. 그래서 스키마를 먼저 정한다는 것은, 데이터를 넣기 전에 무엇을 물을 것인지를 먼저 정한다는 뜻이기도 하다.</p>
-      <div class="callout"><b>맺으며 — 지루한 결정이 자유를 만든다.</b> 이 작업을 하는 동안 가장 자주 들은 말은 “그런 건 나중에 정하면 안 되나”였다. 답은 대개 안 된다는 것이었지만, 이유는 규율이나 완벽주의가 아니었다. 나중에 정하면 그때는 이미 두 시스템이 같은 건물을 다른 이름으로 부르고 있고, 이미 발급된 식별자가 세상에 나가 있고, 손으로 짠 검증기가 손으로 짠 오해를 공유하고 있기 때문이다. 반대로 사전 한 곳을 먼저 정해 두면, 클래스를 늘리는 일도 지역을 추가하는 일도 언어모델을 붙이는 일도 하루짜리 작업이 된다. 스키마를 먼저 정하는 지루함이 사는 것은 정확성만이 아니다. 나중에 빠르게 움직일 자유다.</div>
+      <div class="callout"><b>맺으며: 지루한 결정이 자유를 만든다.</b> 이 작업을 하는 동안 가장 자주 들은 말은 “그런 건 나중에 정하면 안 되나”였다. 답은 대개 안 된다는 것이었지만, 이유는 규율이나 완벽주의가 아니었다. 나중에 정하면 그때는 이미 두 시스템이 같은 건물을 다른 이름으로 부르고 있고, 이미 발급된 식별자가 세상에 나가 있고, 손으로 짠 검증기가 손으로 짠 오해를 공유하고 있기 때문이다. 반대로 사전 한 곳을 먼저 정해 두면, 클래스를 늘리는 일도 지역을 추가하는 일도 언어모델을 붙이는 일도 하루짜리 작업이 된다. 스키마를 먼저 정하는 지루함이 사는 것은 정확성만이 아니다. 나중에 빠르게 움직일 자유다.</div>
 
       <div class="references">
         <h4>참고</h4>
         <ol>
-          <li>박대승, 「AddressKG — 국가주소정보 지식그래프」. 본문의 클래스 사전 단일 출처 구조, 클래스 54·관계 73, 확장 사전과 개정 제안 환류, 결정론적 식별자 구성과 예시, 신뢰도 3단 외부 연계, 자체 지오코딩 857개 기관, 품질 게이트와 SHACL 검증의 출처. <a href="../../works/pf-addresskg/">works/pf-addresskg</a></li>
+          <li>박대승, 「AddressKG: 국가주소정보 지식그래프」. 본문의 클래스 사전 단일 출처 구조, 클래스 54·관계 73, 확장 사전과 개정 제안 환류, 결정론적 식별자 구성과 예시, 신뢰도 3단 외부 연계, 자체 지오코딩 857개 기관, 품질 게이트와 SHACL 검증의 출처. <a href="../../works/pf-addresskg/">works/pf-addresskg</a></li>
           <li>C.-S. Lee, D. Park 외, “A Declarative Geographic Knowledge Graph Framework for District-Scale Urban Infrastructure Analysis,” <em>IEEE Access</em>, 2026. 공동저자(제2저자). 선언적 규칙이 지역에 의존하지 않는 명세이므로 동등한 공개 데이터를 제공하는 다른 도시로 이식 가능하다는 서술의 출처. DOI: 10.1109/ACCESS.2026.3695549. <a href="../../works/ieee-access-geo-kg/">works/ieee-access-geo-kg</a></li>
           <li>C.-S. Lee, D. Park 외, “GNLM: A Graph-Native Language Model With Road Name Address-Based Spatial Reasoning for Geographic Question Answering,” <em>IEEE Access</em>, 2026. 공동저자(제2저자). 그래프 순회로 추론을 수행하고 언어모델의 역할을 문장 생성으로 제한하면 관측된 오류가 조작이 아니라 지식의 공백에서 비롯된다는 서술의 출처. DOI: 10.1109/ACCESS.2026.3705784. <a href="../../works/ieee-access-gnlm/">works/ieee-access-gnlm</a></li>
           <li>「주소정보 지식그래프 모델」 표준(Part 1~3). 클래스·관계 체계와 웹 URI 규칙의 출처이며 이 설계의 단일 진실원본. 표준 저작권은 표준화 기관에 있다. <a href="https://www.tta.or.kr/" target="_blank" rel="noopener">tta.or.kr</a></li>
-          <li>W3C 권고 — RDF(트리플 데이터 모델), OWL(클래스·관계 의미 서술), SHACL(데이터 그래프 모양 검증), JSON-LD(연결 데이터 교환 형식), SKOS(용어 체계). 본문의 T-box·A-box, 개방세계·폐쇄세계 서술은 이 표준들의 확립된 개념 범위에서만 사용했다. <a href="https://www.w3.org/TR/" target="_blank" rel="noopener">w3.org/TR</a></li>
-          <li>박대승, 「지도를 읽는 언어모델」 — 언어모델의 지리적 빈틈을 검색·공간함수·지식그래프로 메운 선행 작업. 이 글이 다루는 스키마 규율의 적용 대상. <a href="../../articles/geollm-knowledge-graph/">articles/geollm-knowledge-graph</a></li>
-          <li>박대승, 「어디서 무슨 일이 일어났는가」 — 서로 다른 목적으로 만들어진 두 계층을 잇는 조인 키와 어휘 대응표의 문제. 이 글은 그중 한 계층 안의 스키마 규율만 다룬다. <a href="../../articles/address-graph-disaster-perception-stack/">articles/address-graph-disaster-perception-stack</a></li>
-          <li>박대승, 「도시안전 AI API」 — 모델을 완성하기 전에 경계 메시지 규격을 먼저 고정한다는 같은 원칙이 기관 간 연계에 적용된 사례. 진행 중인 국가 연구개발 과제이므로 공개 가능한 구조·설계 원칙만 다룬다. <a href="../../works/pf-citysafety-ai-api/">works/pf-citysafety-ai-api</a></li>
+          <li>W3C 권고: RDF(트리플 데이터 모델), OWL(클래스·관계 의미 서술), SHACL(데이터 그래프 모양 검증), JSON-LD(연결 데이터 교환 형식), SKOS(용어 체계). 본문의 T-box·A-box, 개방세계·폐쇄세계 서술은 이 표준들의 확립된 개념 범위에서만 사용했다. <a href="https://www.w3.org/TR/" target="_blank" rel="noopener">w3.org/TR</a></li>
+          <li>박대승, 「지도를 읽는 언어모델」. 언어모델의 지리적 빈틈을 검색·공간함수·지식그래프로 메운 선행 작업. 이 글이 다루는 스키마 규율의 적용 대상. <a href="../../articles/geollm-knowledge-graph/">articles/geollm-knowledge-graph</a></li>
+          <li>박대승, 「어디서 무슨 일이 일어났는가」. 서로 다른 목적으로 만들어진 두 계층을 잇는 조인 키와 어휘 대응표의 문제. 이 글은 그중 한 계층 안의 스키마 규율만 다룬다. <a href="../../articles/address-graph-disaster-perception-stack/">articles/address-graph-disaster-perception-stack</a></li>
+          <li>박대승, 「도시안전 AI API」. 모델을 완성하기 전에 경계 메시지 규격을 먼저 고정한다는 같은 원칙이 기관 간 연계에 적용된 사례. 진행 중인 국가 연구개발 과제이므로 공개 가능한 구조·설계 원칙만 다룬다. <a href="../../works/pf-citysafety-ai-api/">works/pf-citysafety-ai-api</a></li>
         </ol>
       </div>
     </div>
@@ -263,17 +263,17 @@
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
-        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/genai-copyright-data-licensing/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/genai-copyright-data-licensing/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill">Tech · 이슈</span><span class="num">21</span></div><span class="cat">AI 정책</span><h3>학습이라는 이름의 채굴: 생성형 AI 저작권·데이터 라이선싱 전쟁</h3><p>생성형 AI는 인류가 수백 년 쌓아 온 글과 그림과 코드를 삼켜 만들어졌다. 그 삼킴은 공정이용이라는 오래된 방패 뒤에 서 있다. 그러나 2025년, 법정과 시장은 방패의 크기를 다시 재기 시작했다. 소송과 15억 달러의 합의, 조용히 확산되는 라이선싱 딜, 웹의 문을 닫는 ‘콘텐츠 시그널’, 그리고 출처를 되묻는 기술 — 학습 데이터를 둘러싼 이 전쟁의 지형을 차분히 그려 본다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">15분 읽기</span></div></a></div>
+        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다: 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/genai-copyright-data-licensing/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/genai-copyright-data-licensing/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill">Tech · 이슈</span><span class="num">21</span></div><span class="cat">AI 정책</span><h3>학습이라는 이름의 채굴: 생성형 AI 저작권·데이터 라이선싱 전쟁</h3><p>생성형 AI는 인류가 수백 년 쌓아 온 글과 그림과 코드를 삼켜 만들어졌다. 그 삼킴은 공정이용이라는 오래된 방패 뒤에 서 있다. 그러나 2025년, 법정과 시장은 방패의 크기를 다시 재기 시작했다. 소송과 15억 달러의 합의, 조용히 확산되는 라이선싱 딜, 웹의 문을 닫는 ‘콘텐츠 시그널’, 그리고 출처를 되묻는 기술. 학습 데이터를 둘러싼 이 전쟁의 지형을 차분히 그려 본다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">15분 읽기</span></div></a></div>
       </div>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — 데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · 데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/address-graph-disaster-perception-stack/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 22 / 23</span><span class="rd-pg-t">어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><span class="rd-pg next is-end"><span class="rd-pg-k">목록의 끝</span><span class="rd-pg-t">마지막 글</span></span></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">
       <section><h2>이 글</h2><dl class="rd-info"><div><dt>위치</dt><dd>기고문 · 23 / 23</dd></div><div><dt>분류</dt><dd>Research · 회고</dd></div><div><dt>게재</dt><dd>2026.09.01</dd></div><div><dt>분량</dt><dd>17분 읽기</dd></div></dl></section>
-      <section><div class="rd-aside-h"><h2>관계망에서</h2><a href="../../graph.html#node=article%3Aontology-schema-first-knowledge-graph">연구 지도 →</a></div><ul class="rel-list"><li><a href="../../graph.html#node=field%3Akg"><span class="k t-field">연구 분야</span><span class="t">지식그래프·GeoLLM</span></a></li><li><a href="../../works/pf-addresskg/index.html"><span class="k t-portfolio">포트폴리오 · 기고 해설</span><span class="t">AddressKG — 국가주소정보 지식그래프</span></a></li><li><a href="../../works/ieee-access-geo-kg/index.html"><span class="k t-paper">논문 · 기고 해설</span><span class="t">지역 단위 도시 인프라 분석을 위한 선언적 지리 지식그래프 프레임워크</span></a></li><li><a href="../../works/ieee-access-gnlm/index.html"><span class="k t-paper">논문 · 기고 해설</span><span class="t">GNLM: 지리 질의응답을 위한 도로명주소 기반 공간추론 그래프-네이티브 언어모델</span></a></li><li><a href="../../works/pf-citysafety-ai-api/index.html"><span class="k t-portfolio">포트폴리오 · 기고 해설</span><span class="t">도시안전 AI API — 재난 상황 인지 멀티모달 모델 서빙 소프트웨어</span></a></li></ul></section>
+      <section><div class="rd-aside-h"><h2>관계망에서</h2><a href="../../graph.html#node=article%3Aontology-schema-first-knowledge-graph">연구 지도 →</a></div><ul class="rel-list"><li><a href="../../graph.html#node=field%3Akg"><span class="k t-field">연구 분야</span><span class="t">지식그래프·GeoLLM</span></a></li><li><a href="../../works/pf-addresskg/index.html"><span class="k t-portfolio">포트폴리오 · 기고 해설</span><span class="t">AddressKG: 국가주소정보 지식그래프</span></a></li><li><a href="../../works/ieee-access-geo-kg/index.html"><span class="k t-paper">논문 · 기고 해설</span><span class="t">지역 단위 도시 인프라 분석을 위한 선언적 지리 지식그래프 프레임워크</span></a></li><li><a href="../../works/ieee-access-gnlm/index.html"><span class="k t-paper">논문 · 기고 해설</span><span class="t">GNLM: 지리 질의응답을 위한 도로명주소 기반 공간추론 그래프-네이티브 언어모델</span></a></li><li><a href="../../works/pf-citysafety-ai-api/index.html"><span class="k t-portfolio">포트폴리오 · 기고 해설</span><span class="t">도시안전 AI API: 재난 상황 인지 멀티모달 모델 서빙 소프트웨어</span></a></li></ul></section>
     </aside>
   </div>
   <div class="rd-resume" id="rdResume" hidden></div>

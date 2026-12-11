@@ -202,7 +202,7 @@
    "title": "Task-Oriented Spatial Representations for LLM-Based Spatial Reasoning: An Empirical Framework With Multi-Layer Controls",
    "sub": "SCIE",
    "meta": "SCIE · IEEE Access · 2026.05.06 · Co-author (2nd author) · IF 4.2",
-   "summary": "Designs a five-level spatial-abstraction hierarchy — coordinates, names, administrative districts, relations, and distance — and dissects the spatial-reasoning ability of six large language models across 7,650 questions.",
+   "summary": "Designs a five-level spatial-abstraction hierarchy (coordinates, names, administrative districts, relations, and distance) and dissects the spatial-reasoning ability of six large language models across 7,650 questions.",
    "date": "2026.05.06",
    "url": "works/ieee-access-spatial-repr/",
    "path": "/en/works/ieee-access-spatial-repr/",
@@ -237,7 +237,7 @@
    "label": "A Study of BERT-Based Classification Performance of Text-Based Health Counseling Data",
    "title": "A Study of BERT-Based Classification Performance of Text-Based Health Counseling Data",
    "sub": "SCIE",
-   "meta": "SCIE · CMES — Computer Modeling in Engineering & Sciences · 2022.09.29 · Co-author (2nd author) · IF 2.9",
+   "meta": "SCIE · CMES (Computer Modeling in Engineering & Sciences) · 2022.09.29 · Co-author (2nd author) · IF 2.9",
    "summary": "Automatically classifies users' natural-language health-counseling posts into nine medical departments in a non-face-to-face care context, comparing BERT against CNN, LSTM, GRU, and RNN.",
    "date": "2022.09.29",
    "url": "works/cmes-bert-health/",
@@ -631,7 +631,7 @@
    "id": "pf:pf-geollm",
    "type": "portfolio",
    "label": "GeoLLM",
-   "title": "GeoLLM — Geographic-Information Question Answering",
+   "title": "GeoLLM: Geographic-Information Question Answering",
    "sub": "AI · R&D",
    "meta": "AI · R&D · 2023–2026",
    "summary": "A geography-specialized language model that answers map queries through a five-stage pipeline: Llama-3 8B fine-tuning + RAG (FAISS/PostGIS) + function calling. Reached 88.4% QA accuracy with a knowledge graph (GNLM).",
@@ -646,7 +646,7 @@
    "title": "Water-Pipe Break & Leak Prediction System",
    "sub": "AI · R&D",
    "meta": "AI · R&D · 2024–2025",
-   "summary": "Predicts pipe breaks and leaks from irregular time-series data, and uses a language model to reason about maintenance measures — deployed on an integrated safety-management platform.",
+   "summary": "Predicts pipe breaks and leaks from irregular time-series data, and uses a language model to reason about maintenance measures, deployed on an integrated safety-management platform.",
    "date": "2024–2025",
    "url": "works/pf-waterpipe/",
    "path": "/en/works/pf-waterpipe/"
@@ -730,7 +730,7 @@
    "title": "Aerial-Imagery Survey of Winter-Vegetable Cultivation & Shipment Area",
    "sub": "AI · R&D",
    "meta": "AI · R&D · 2025",
-   "summary": "An AI remote-sensing project that surveyed winter-vegetable cultivation and shipment area using aerial imagery and deep learning (transfer learning, object detection) — Region 1 final report.",
+   "summary": "An AI remote-sensing project that surveyed winter-vegetable cultivation and shipment area using aerial imagery and deep learning (transfer learning, object detection). Region 1 final report.",
    "date": "2025",
    "url": "works/pf-winter-veg-remote-sensing/",
    "path": "/en/works/pf-winter-veg-remote-sensing/"
@@ -823,10 +823,10 @@
    "id": "pf:pf-addresskg",
    "type": "portfolio",
    "label": "AddressKG",
-   "title": "AddressKG — National Address Information Knowledge Graph",
+   "title": "AddressKG: National Address Information Knowledge Graph",
    "sub": "AI · R&D",
    "meta": "AI · R&D · 2026",
-   "summary": "A knowledge graph of Korean road-name addresses, built on Neo4j by decomposing the source data into nodes and links. It pairs a Core Network (HSM — hierarchical, spatial, and semantic relations) that follows the national standard ontology…",
+   "summary": "A knowledge graph of Korean road-name addresses, built on Neo4j by decomposing the source data into nodes and links. It pairs a Core Network (HSM: hierarchical, spatial, and semantic relations) that follows the national standard ontology…",
    "date": "2026",
    "url": "works/pf-addresskg/",
    "path": "/en/works/pf-addresskg/"
@@ -835,7 +835,7 @@
    "id": "pf:pf-citysafety-ai-api",
    "type": "portfolio",
    "label": "Urban Safety AI API",
-   "title": "Urban Safety AI API — Multimodal Disaster Situational-Awareness Serving Software",
+   "title": "Urban Safety AI API: Multimodal Disaster Situational-Awareness Serving Software",
    "sub": "AI · R&D",
    "meta": "AI · R&D · 2026",
    "summary": "Research software that reads video, sensor, geospatial, and text modalities on a single LLM backbone to recognise fire, flood, and collapse situations, and hands the result to partner systems through standard schemas.",
@@ -847,7 +847,7 @@
    "id": "pf:pf-chatbot-platform",
    "type": "portfolio",
    "label": "LLM Lab",
-   "title": "LLM Lab — Universal LLM Test & Research Platform",
+   "title": "LLM Lab: Universal LLM Test & Research Platform",
    "sub": "AI · R&D",
    "meta": "AI · R&D · 2026",
    "summary": "A pure-frontend research platform that connects to any LLM server exposing an OpenAI-compatible API through a single connection-profile JSON, with no vendor lock-in.…",
@@ -1060,7 +1060,7 @@
    "title": "OpenAI ChatGPT Fine-tuning Data Format: How to Write Training Data",
    "sub": "Blog · LLM",
    "meta": "AI · Notes · LLM · 2024-04-18",
-   "summary": "Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats — chat, prompt–completion pairs and multi-turn with weights — and a short Python snippet that writes them out.",
+   "summary": "Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats (chat, prompt–completion pairs and multi-turn with weights) and a short Python snippet that writes them out.",
    "date": "2024-04-18",
    "url": "articles/openai-fine-tuning-data-format/",
    "path": "/en/articles/openai-fine-tuning-data-format/"
@@ -1072,7 +1072,7 @@
    "title": "Schema Before Data: Four Things an Ontology Buys a Knowledge Graph",
    "sub": "Research Retrospective",
    "meta": "Research · Retrospective · Research Retrospective · 2026-09-01",
-   "summary": "A meeting about building a knowledge graph opens with talk of data, but the first thing that lands in the repository is not data — it is a dictionary.…",
+   "summary": "A meeting about building a knowledge graph opens with talk of data, but the first thing that lands in the repository is not data: it is a dictionary.…",
    "date": "2026-09-01",
    "url": "articles/ontology-schema-first-knowledge-graph/",
    "path": "/en/articles/ontology-schema-first-knowledge-graph/"
@@ -1108,7 +1108,7 @@
    "title": "It Works in the Demo, Breaks in Production",
    "sub": "Featured · AI Agents",
    "meta": "AI · Explainer · AI Agents · 2026-08-25",
-   "summary": "An AI agent that was faultless in the conference-room demo falls apart the moment you put it on real traffic. The problem is usually not the model's intelligence but its reliability — because succeeding once and succeeding every time are…",
+   "summary": "An AI agent that was faultless in the conference-room demo falls apart the moment you put it on real traffic. The problem is usually not the model's intelligence but its reliability, because succeeding once and succeeding every time are…",
    "date": "2026-08-25",
    "url": "articles/ai-agent-reliability-evals/",
    "path": "/en/articles/ai-agent-reliability-evals/"
@@ -1120,7 +1120,7 @@
    "title": "Bigger Model or Longer Thought? The Economics of Reasoning LLMs and Test-Time Compute",
    "sub": "Featured · AI Models",
    "meta": "AI · Explainer · AI Models · 2026-08-24",
-   "summary": "For years AI's growth formula was simple: bigger models, more data, more training compute. Then, from late 2024, the center of gravity quietly shifted — away from scaling the model and toward making it think longer at the moment of…",
+   "summary": "For years AI's growth formula was simple: bigger models, more data, more training compute. Then, from late 2024, the center of gravity quietly shifted, away from scaling the model and toward making it think longer at the moment of…",
    "date": "2026-08-24",
    "url": "articles/reasoning-models-test-time-compute/",
    "path": "/en/articles/reasoning-models-test-time-compute/"
@@ -1129,7 +1129,7 @@
    "id": "article:rag-architectures-hallucination",
    "type": "article",
    "label": "Four Ways Retrieval Rescues Intelligence",
-   "title": "Four Ways Retrieval Rescues Intelligence — Lexical, Semantic, Hybrid, and Graph RAG, and the Anatomy of Hallucination",
+   "title": "Four Ways Retrieval Rescues Intelligence: Lexical, Semantic, Hybrid, and Graph RAG, and the Anatomy of Hallucination",
    "sub": "RAG · Retrieval-Augmented",
    "meta": "AI · Explainer · RAG · Retrieval-Augmented · 2026-07-27",
    "summary": "A large language model's knowledge freezes the moment training ends. Retrieval-augmented generation (RAG) fills that gap by pulling in documents from outside the model.…",
@@ -1144,7 +1144,7 @@
    "title": "The Protocol That Became AI's HTTP: MCP and the Interoperability-Standard War",
    "sub": "Featured · AI Agents",
    "meta": "AI · Explainer · AI Agents · 2026-07-18",
-   "summary": "The moment chatbots turn into 'acting agents,' the bottleneck is no longer intelligence but the standard for connection. We anatomize how Anthropic's MCP became the de facto standard — its architecture, its politics, and the security…",
+   "summary": "The moment chatbots turn into 'acting agents,' the bottleneck is no longer intelligence but the standard for connection. We anatomize how Anthropic's MCP became the de facto standard: its architecture, its politics, and the security…",
    "date": "2026-07-18",
    "url": "articles/mcp-agent-interop-standard/",
    "path": "/en/articles/mcp-agent-interop-standard/"
@@ -1156,7 +1156,7 @@
    "title": "The Model With Refusal Erased: The Risks and Reasons for Being of the Abliterated LLM",
    "sub": "AI Safety",
    "meta": "AI · Explainer · AI Safety · 2026-07-10",
-   "summary": "A language model's 'refusal' is expressed as a single direction in its weights. A record of testing a model with only that direction erased, side by side with the standard version — and the balance between risk and necessity.",
+   "summary": "A language model's 'refusal' is expressed as a single direction in its weights. A record of testing a model with only that direction erased, side by side with the standard version, and the balance between risk and necessity.",
    "date": "2026-07-10",
    "url": "articles/abliterated-ai-safety/",
    "path": "/en/articles/abliterated-ai-safety/"
@@ -1252,7 +1252,7 @@
    "title": "Data and Activation Functions: Two Small Levers",
    "sub": "Deep Learning",
    "meta": "AI · Explainer · Deep Learning · 2026-06-28",
-   "summary": "How to raise neural-network performance without enlarging the model — expanding data with synonym clusters and combining activation functions asymmetrically.",
+   "summary": "How to raise neural-network performance without enlarging the model: expanding data with synonym clusters and combining activation functions asymmetrically.",
    "date": "2026-06-28",
    "url": "articles/data-augmentation-activation/",
    "path": "/en/articles/data-augmentation-activation/"
@@ -2755,7 +2755,7 @@
    "s": "pf:pf-incheon-parking-nav",
    "t": "project:prj-parking",
    "r": "related",
-   "why": "Portfolio: address-based indoor/outdoor parking guidance ↔ project: address-based parking navigation — same topic",
+   "why": "Portfolio: address-based indoor/outdoor parking guidance ↔ project: address-based parking navigation, same topic",
    "basis": [
     "quote"
    ]
@@ -2782,7 +2782,7 @@
    "s": "pf:pf-mmwave-monitoring",
    "t": "paper:ieee-access-distributed-mmwave",
    "r": "related",
-   "why": "Both report the Daejeon World Cup Stadium field trial — same deployment",
+   "why": "Both report the Daejeon World Cup Stadium field trial, same deployment",
    "basis": [
     "quote"
    ]
@@ -2836,7 +2836,7 @@
    "s": "patent:pat-multimodel-healthcare",
    "t": "paper:iaser-multimodel-chatbot",
    "r": "related",
-   "why": "Patent on a multi-model healthcare chatbot ↔ paper on a multi-model chatbot architecture — same topic",
+   "why": "Patent on a multi-model healthcare chatbot ↔ paper on a multi-model chatbot architecture, same topic",
    "basis": [
     "quote"
    ]
@@ -2881,7 +2881,7 @@
    "s": "article:parallel-simulation-ape",
    "t": "paper:iceccme2026-predictive-load-balancing",
    "r": "related",
-   "why": "Article: AI predicts load to spread computation across cores ↔ paper: predictive load balancing — same topic",
+   "why": "Article: AI predicts load to spread computation across cores ↔ paper: predictive load balancing, same topic",
    "basis": [
     "quote"
    ]

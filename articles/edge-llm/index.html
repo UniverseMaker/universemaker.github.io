@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -98,7 +98,7 @@
     <!-- Summary -->
     <div class="summary-box">
       <span class="tag">1분 요약</span>
-      거대 언어모델은 점점 커지지만, 모델이 일해야 하는 ‘현장’은 점점 작아진다. 지하시설물 점검 차량, 소방 상황실의 노후 PC, 인터넷이 끊기는 지하 공간 — 여기에는 GPU도 안정적 네트워크도 없다. 이 글은 대전광역시·LX·KAIST 컨소시엄의 ‘실감형 소방안전도시’ 과제에서 마주한 제약, 즉 <strong>학습은 GPU로 하되 추론은 CPU만으로 돌려야 하는</strong> 환경에서 출발한다. 경량화(증류·양자화·가지치기·캐싱), 과제를 좁히는 전략, 땅의 데이터에 모델을 정착시키는 GeoLLM, 그리고 학습 효율을 끌어올리는 가변 레이어 학습까지 — ‘작고 날카로운 모델’이 왜 AI의 또 다른 미래인지 살펴본다.
+      거대 언어모델은 점점 커지지만, 모델이 일해야 하는 ‘현장’은 점점 작아진다. 지하시설물 점검 차량, 소방 상황실의 노후 PC, 인터넷이 끊기는 지하 공간, 여기에는 GPU도 안정적 네트워크도 없다. 이 글은 대전광역시·LX·KAIST 컨소시엄의 ‘실감형 소방안전도시’ 과제에서 마주한 제약, 즉 <strong>학습은 GPU로 하되 추론은 CPU만으로 돌려야 하는</strong> 환경에서 출발한다. 경량화(증류·양자화·가지치기·캐싱), 과제를 좁히는 전략, 땅의 데이터에 모델을 정착시키는 GeoLLM, 그리고 학습 효율을 끌어올리는 가변 레이어 학습까지, ‘작고 날카로운 모델’이 왜 AI의 또 다른 미래인지 살펴본다.
     </div>
 
     <!-- Body -->
@@ -106,7 +106,7 @@
       <span class="chapter-label">Chapter 1. 제약이 모든 것을 뒤집는다</span>
       <h2>GPU를 현장에 보낼 수 없을 때</h2>
       <p>연구실에서 모델을 키우는 일은 즐겁다. 더 큰 모델, 더 긴 컨텍스트, 더 많은 파라미터. 벤치마크 점수가 오를 때마다 우리는 더 나은 답에 가까워졌다고 믿는다. 그런데 그 모델이 떠나야 할 곳이 데이터센터가 아니라 ‘현장’이라면, 이야기는 완전히 뒤집힌다.</p>
-      <p>필자가 참여한 대전광역시·LX·KAIST 컨소시엄의 ‘융복합 데이터 활용 실감형 소방안전도시’ 과제가 그런 경우였다. 목표는 명확했다. 상수도관·가스관·전력구 같은 <strong>지하시설물의 손상을 예측</strong>하고, 그에 맞는 유지보수 방안을 언어 생성 모델로 제안하는 것. 문제는 이 모델이 일해야 하는 장소였다. 점검 차량, 현장 단말, 노후한 상황실 PC — 학습이 끝난 뒤 추론은 <strong>GPU 없이 CPU만으로</strong> 돌아가야 했다.</p>
+      <p>필자가 참여한 대전광역시·LX·KAIST 컨소시엄의 ‘융복합 데이터 활용 실감형 소방안전도시’ 과제가 그런 경우였다. 목표는 명확했다. 상수도관·가스관·전력구 같은 <strong>지하시설물의 손상을 예측</strong>하고, 그에 맞는 유지보수 방안을 언어 생성 모델로 제안하는 것. 문제는 이 모델이 일해야 하는 장소였다. 점검 차량, 현장 단말, 노후한 상황실 PC. 학습이 끝난 뒤 추론은 <strong>GPU 없이 CPU만으로</strong> 돌아가야 했다.</p>
       <p>이 한 줄의 제약이 설계 전체를 바꾼다. 클라우드 환경이라면 “모델을 더 키우자”가 합리적 첫 수다. 그러나 GPU가 없고, 전력이 빠듯하고, 네트워크가 끊기는 지하 환경에서는 그 선택지 자체가 닫혀 있다. 여기서 “더 작고 빠르게”는 성능을 양보하는 최적화가 아니라, 그렇지 않으면 아무것도 돌아가지 않는 <strong>요구사항</strong>이다.</p>
 
       <div class="pullquote">현장에서 “더 작고 빠르게”는 성능을 깎는 최적화가 아니라, 그렇지 않으면 아무것도 돌아가지 않는 요구사항이다.</div>
@@ -135,21 +135,21 @@
           <tr><td>양자화 (8/4비트)</td><td>메모리·연산량 대폭 감소, CPU 친화</td><td>정밀도 손실, 민감 계층 주의</td></tr>
           <tr><td>가지치기</td><td>희소화로 모델 크기·연산 감소</td><td>과도하면 정확도 급락</td></tr>
           <tr><td>캐싱</td><td>반복 입력의 응답 지연 단축</td><td>메모리 사용 증가, 적용 범위 제한</td></tr>
-          <tr><td>과제 좁히기</td><td>필요 용량 자체를 줄임</td><td>범용성 포기 — 의도된 트레이드오프</td></tr>
+          <tr><td>과제 좁히기</td><td>필요 용량 자체를 줄임</td><td>범용성 포기: 의도된 트레이드오프</td></tr>
         </tbody>
       </table></div>
       <p>이 표의 모든 행은 ‘공짜’가 아니다. 무게를 줄이면 무언가를 양보한다. 엔지니어링이란 그 양보를 무작정 받아들이는 것이 아니라, <strong>어디까지 양보해도 현장이 요구하는 품질이 유지되는지를 측정으로 확인</strong>하는 일이다.</p>
 
       <div class="pullquote">작게 만든다는 것은 빼는 일이다. 핵심은 무엇을 빼도 답이 흔들리지 않는지를 측정하며 줄이는 것이다.</div>
 
-      <span class="chapter-label">Chapter 3. GeoLLM — 땅에 정착한 언어모델</span>
+      <span class="chapter-label">Chapter 3. GeoLLM: 땅에 정착한 언어모델</span>
       <h2>텍스트가 아니라 장소를 추론하게 하기</h2>
       <p>경량화가 ‘작게’의 문제라면, GeoLLM은 ‘날카롭게’의 문제다. 일반 언어모델은 세상의 텍스트를 학습한다. 그래서 “이 지역 지하시설물의 위험도가 높은가”라는 질문에는 그럴듯하지만 근거 없는 문장을 만들어 낼 위험이 있다. 모델이 본 적 있는 것은 ‘말’이지 ‘땅’이 아니기 때문이다.</p>
       <p><strong>GeoLLM</strong>은 언어모델을 공간·토지 데이터에 정착(grounding)시키는 연구다. 지번, 용도지역, 지하시설물의 매설 깊이와 노후도, 인접 시설과의 관계, 지반 특성 같은 정형·공간 데이터를 모델의 추론에 직접 연결한다. 그러면 모델은 텍스트의 통계적 평균이 아니라 <strong>그 장소의 실제 데이터</strong>를 근거로 답한다. “이 구간은 매설 30년이 넘은 주철관이고 인접 굴착 이력이 있으니 우선 점검 대상”이라는 식의, 근거가 추적 가능한 추론이 가능해진다.</p>
 
       <figure>
         <div class="fig-box"><img src="../../assets/img/extracted/research/geollm-gis-homevalue-choropleth.png" alt="지표 기반 GIS 코로플레스 시각화" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
-        <figcaption>지표 기반 GIS 코로플레스(choropleth) 시각화 — 경량 GeoLLM의 지리 추론 활용 예. 공간·토지 데이터가 언어모델의 추론에 연결되면, 모델은 ‘말의 평균’이 아니라 ‘장소의 사실’을 근거로 답한다.</figcaption>
+        <figcaption>지표 기반 GIS 코로플레스(choropleth) 시각화: 경량 GeoLLM의 지리 추론 활용 예. 공간·토지 데이터가 언어모델의 추론에 연결되면, 모델은 ‘말의 평균’이 아니라 ‘장소의 사실’을 근거로 답한다.</figcaption>
       </figure>
 
       <p>여기서 중요한 통찰이 나온다. <strong>좁은 과제에서는 모델의 크기보다 도메인 정착이 더 큰 이득을 준다.</strong> 지하시설물 유지보수처럼 한정된 영역에서는, 파라미터를 열 배 키우는 것보다 양질의 공간 데이터에 모델을 정확히 연결하는 편이 정답률을 더 끌어올린다. 그리고 도메인에 정착한 모델은 작아도 된다. 정착이 곧 경량화의 명분이 되는 셈이다. ‘작게’와 ‘날카롭게’는 충돌하지 않고 서로를 돕는다.</p>
@@ -162,13 +162,13 @@
 
       <span class="chapter-label">맺음말</span>
       <h2>거대한 구름과 작고 날카로운 모서리</h2>
-      <p>AI의 미래를 그릴 때 우리는 종종 ‘더 큰 클라우드 모델’ 한 방향만 본다. 그러나 모델이 실제로 일해야 하는 곳은 데이터센터만이 아니다. GPU 없는 점검 차량, 통신이 끊기는 지하, 몇 초도 기다릴 수 없는 상황실 — 이런 모서리(edge)에서는 거대 모델이 아니라 <strong>작고 날카로운 모델</strong>이 답이다.</p>
+      <p>AI의 미래를 그릴 때 우리는 종종 ‘더 큰 클라우드 모델’ 한 방향만 본다. 그러나 모델이 실제로 일해야 하는 곳은 데이터센터만이 아니다. GPU 없는 점검 차량, 통신이 끊기는 지하, 몇 초도 기다릴 수 없는 상황실, 이런 모서리(edge)에서는 거대 모델이 아니라 <strong>작고 날카로운 모델</strong>이 답이다.</p>
       <p>지하시설물 손상을 예측하고 유지보수 문구를 짓는 일에는, 세상의 모든 텍스트를 아는 모델이 필요하지 않다. 그 장소의 데이터에 정착하고, CPU 위에서 빠르게 돌고, 충분히 정확하면 된다. 거대한 구름과 작은 모서리는 경쟁하지 않는다. 둘은 AI가 세상에 닿는 두 개의 다른 길이며, 좋은 엔지니어는 과제가 어느 길을 요구하는지를 먼저 읽는다. 미래는 더 큰 모델만의 것이 아니라, <strong>제약을 정확히 읽어 낸 작은 모델</strong>의 것이기도 하다.</p>
 
       <div class="references">
         <h4>참고</h4>
         <ol>
-          <li>대전광역시·LX한국국토정보공사·KAIST 컨소시엄, ‘융복합 데이터 활용 실감형 소방안전도시’ 과제 — 지하시설물 손상 예측 및 유지보수 방안 생성(언어모델), CPU 기반 현장 추론 환경.</li>
+          <li>대전광역시·LX한국국토정보공사·KAIST 컨소시엄, ‘융복합 데이터 활용 실감형 소방안전도시’ 과제: 지하시설물 손상 예측 및 유지보수 방안 생성(언어모델), CPU 기반 현장 추론 환경.</li>
           <li>GeoLLM 관련: 토지·공간 데이터에 기반한 언어모델 추론·생성 연구.</li>
           <li>본문의 수치·사례는 일반적 경향을 설명하기 위한 것으로, 구체적 값은 과제·모델·데이터에 따라 달라진다.</li>
         </ol>
@@ -191,17 +191,17 @@
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
-        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
+        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다: 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — GPU 없이 추론하는 언어모델</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · GPU 없이 추론하는 언어모델</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/infection-curve/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 3 / 23</span><span class="rd-pg-t">감염병의 곡선을 미리 그리다: 위상 지연을 줄인 예측 모델</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/empathetic-chatbot/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 5 / 23</span><span class="rd-pg-t">공감하는 기계: 감정 인식 헬스케어 챗봇을 설계하다</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">
       <section><h2>이 글</h2><dl class="rd-info"><div><dt>위치</dt><dd>기고문 · 4 / 23</dd></div><div><dt>분류</dt><dd>AI · 기술해설</dd></div><div><dt>게재</dt><dd>2026.06.17</dd></div><div><dt>분량</dt><dd>14분 읽기</dd></div></dl></section>
-      <section><div class="rd-aside-h"><h2>관계망에서</h2><a href="../../graph.html#node=article%3Aedge-llm">연구 지도 →</a></div><ul class="rel-list"><li><a href="../../graph.html#node=field%3Allm"><span class="k t-field">연구 분야</span><span class="t">생성형 AI·LLM</span></a></li><li><a href="../../graph.html#node=field%3Akg"><span class="k t-field">연구 분야</span><span class="t">지식그래프·GeoLLM</span></a></li><li><a href="../../works/pf-geollm/index.html"><span class="k t-portfolio">포트폴리오 · 기고 해설</span><span class="t">GeoLLM — 지리정보 질의응답 시스템</span></a></li></ul></section>
+      <section><div class="rd-aside-h"><h2>관계망에서</h2><a href="../../graph.html#node=article%3Aedge-llm">연구 지도 →</a></div><ul class="rel-list"><li><a href="../../graph.html#node=field%3Allm"><span class="k t-field">연구 분야</span><span class="t">생성형 AI·LLM</span></a></li><li><a href="../../graph.html#node=field%3Akg"><span class="k t-field">연구 분야</span><span class="t">지식그래프·GeoLLM</span></a></li><li><a href="../../works/pf-geollm/index.html"><span class="k t-portfolio">포트폴리오 · 기고 해설</span><span class="t">GeoLLM: 지리정보 질의응답 시스템</span></a></li></ul></section>
     </aside>
   </div>
   <div class="rd-resume" id="rdResume" hidden></div>

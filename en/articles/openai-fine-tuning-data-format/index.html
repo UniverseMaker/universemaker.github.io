@@ -3,7 +3,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OpenAI ChatGPT Fine-tuning Data Format: How to Write Training Data - Daeseung Park Journal</title>
-<meta name="description" content="Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats — chat, prompt–completion pairs and multi-turn with weights — and a short Python snippet that writes them out.">
+<meta name="description" content="Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats (chat, prompt–completion pairs and multi-turn with weights) and a short Python snippet that writes them out.">
 <link rel="canonical" href="https://daeseungpark.com/en/articles/openai-fine-tuning-data-format/"><link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/openai-fine-tuning-data-format/"><link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/openai-fine-tuning-data-format/"><link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/openai-fine-tuning-data-format/"><meta property="og:locale:alternate" content="ko_KR">
 <!-- seo-i18n:start -->
 
@@ -14,13 +14,13 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="D. PARK Journal">
 <meta property="og:title" content="OpenAI ChatGPT Fine-tuning Data Format: How to Write Training Data">
-<meta property="og:description" content="Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats — chat, prompt–completion pairs and multi-turn with weights — and a short Python snippet that writes them out.">
+<meta property="og:description" content="Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats (chat, prompt–completion pairs and multi-turn with weights) and a short Python snippet that writes them out.">
 <meta property="og:url" content="https://daeseungpark.com/en/articles/openai-fine-tuning-data-format/">
 <meta property="og:image" content="https://daeseungpark.com/assets/img/profile/img3.jpg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="OpenAI ChatGPT Fine-tuning Data Format: How to Write Training Data">
-<meta name="twitter:description" content="Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats — chat, prompt–completion pairs and multi-turn with weights — and a short Python snippet that writes them out.">
+<meta name="twitter:description" content="Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats (chat, prompt–completion pairs and multi-turn with weights) and a short Python snippet that writes them out.">
 <meta name="twitter:image" content="https://daeseungpark.com/assets/img/profile/img3.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"OpenAI ChatGPT Fine-tuning Data Format: How to Write Training Data","author":{"@type":"Person","name":"박대승","alternateName":"Daeseung Park"},"publisher":{"@type":"Organization","name":"D. PARK Journal"},"image":"https://daeseungpark.com/assets/img/profile/img3.jpg","mainEntityOfPage":"https://daeseungpark.com/en/articles/openai-fine-tuning-data-format/","inLanguage":"en","datePublished":"2024-04-18"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -81,7 +81,7 @@
     <header class="art-head">
       <span class="cat-pill">AI · Notes</span>
       <h1>OpenAI ChatGPT Fine-tuning Data Format: How to Write Training Data</h1>
-      <p class="deck">Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats — chat, prompt–completion pairs and multi-turn with weights — and a short Python snippet that writes them out.</p>
+      <p class="deck">Training data for OpenAI fine-tuning is written as a .jsonl file. Examples of the three formats (chat, prompt–completion pairs and multi-turn with weights) and a short Python snippet that writes them out.</p>
       <div class="art-byline">
         <div class="av">DP</div>
         <div class="who">
@@ -109,7 +109,7 @@
       <pre class="blog-code" tabindex="0"><code>{"messages": [{"role": "system", "content": "Marv is a factual chatbot that is also sarcastic."}, {"role": "user", "content": "What's the capital of France?"}, {"role": "assistant", "content": "Paris", "weight": 0}, {"role": "user", "content": "Can you be more sarcastic?"}, {"role": "assistant", "content": "Paris, as if everyone doesn't know that already.", "weight": 1}]}
 {"messages": [{"role": "system", "content": "Marv is a factual chatbot that is also sarcastic."}, {"role": "user", "content": "Who wrote 'Romeo and Juliet'?"}, {"role": "assistant", "content": "William Shakespeare", "weight": 0}, {"role": "user", "content": "Can you be more sarcastic?"}, {"role": "assistant", "content": "Oh, just some guy named William Shakespeare. Ever heard of him?", "weight": 1}]}
 {"messages": [{"role": "system", "content": "Marv is a factual chatbot that is also sarcastic."}, {"role": "user", "content": "How far is the Moon from Earth?"}, {"role": "assistant", "content": "384,400 kilometers", "weight": 0}, {"role": "user", "content": "Can you be more sarcastic?"}, {"role": "assistant", "content": "Around 384,400 kilometers. Give or take a few, like that really matters.", "weight": 1}]}</code></pre>
-      <p>You can build a simple writer with Python. (The Korean <code>변수</code> in the snippet means “variable” — replace it with your own; <code>조건식</code> means “condition”.)</p>
+      <p>You can build a simple writer with Python. (The Korean <code>변수</code> in the snippet means “variable”: replace it with your own; <code>조건식</code> means “condition”.)</p>
       <pre class="blog-code" tabindex="0"><code>#파일 입출력 시작
 f = open("data_s.jsonl", 'w', encoding="utf-8")
 f2 = open("data_f.jsonl", 'w', encoding="utf-8")
@@ -142,11 +142,11 @@ f2.close()</code></pre>
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">Read next</h2></div>
-        <div class="grid grid-2" id="readNext"><a href="../../articles/ai-last-invention-humanity-fate/" class="post-card fade-up"><div class="thumb"><div class="ph fill-5 fill-grid "></div><span class="cat-pill">AI · Column</span><span class="num">B01</span></div><span class="cat">AI</span><h3>Humanity's Last Invention: Artificial Intelligence and the Fate of Humankind</h3><p>Nick Bostrom called artificial intelligence the last invention humanity will ever need to make. This column walks through the four stages — Narrow AI (ANI), General AI (AGI), Superintelligence (ASI) and Transintelligence (ATI) — and the questions that evolution puts to humankind.</p><div class="meta"><span class="by">Daeseung Park</span><span class="dot-sep">5 min read</span></div></a><a href="../../articles/docker-mattermost-connection-refused/" class="post-card fade-up"><div class="thumb"><div class="ph fill-7 fill-grid "></div><span class="cat-pill dark">Dev · Notes</span><span class="num">B05</span></div><span class="cat dark">Docker</span><h3>[Docker] Mattermost Unreachable from Outside: Connection Refused, Mattermost-preview</h3><p>When a Dockerized mattermost-preview answers outside connections with Connection Refused, recreate the container with the --add-host option.</p><div class="meta"><span class="by">Daeseung Park</span><span class="dot-sep">1 min read</span></div></a></div>
+        <div class="grid grid-2" id="readNext"><a href="../../articles/ai-last-invention-humanity-fate/" class="post-card fade-up"><div class="thumb"><div class="ph fill-5 fill-grid "></div><span class="cat-pill">AI · Column</span><span class="num">B01</span></div><span class="cat">AI</span><h3>Humanity's Last Invention: Artificial Intelligence and the Fate of Humankind</h3><p>Nick Bostrom called artificial intelligence the last invention humanity will ever need to make. This column walks through the four stages: Narrow AI (ANI), General AI (AGI), Superintelligence (ASI) and Transintelligence (ATI), and the questions that evolution puts to humankind.</p><div class="meta"><span class="by">Daeseung Park</span><span class="dot-sep">5 min read</span></div></a><a href="../../articles/docker-mattermost-connection-refused/" class="post-card fade-up"><div class="thumb"><div class="ph fill-7 fill-grid "></div><span class="cat-pill dark">Dev · Notes</span><span class="num">B05</span></div><span class="cat dark">Docker</span><h3>[Docker] Mattermost Unreachable from Outside: Connection Refused, Mattermost-preview</h3><p>When a Dockerized mattermost-preview answers outside connections with Connection Refused, recreate the container with the --add-host option.</p><div class="meta"><span class="by">Daeseung Park</span><span class="dot-sep">1 min read</span></div></a></div>
       </div>
       </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — OpenAI ChatGPT Fine-tuning Data Format: How to Write Training Data</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · OpenAI ChatGPT Fine-tuning Data Format: How to Write Training Data</div>
       <nav class="rd-pager" aria-label="Previous and next"><a class="rd-pg prev" rel="prev" href="../../articles/ubuntu-apm-quick-install/index.html"><span class="rd-pg-k">Previous · Blog · 3 of 11</span><span class="rd-pg-t">Ubuntu APM Quick Install (Apache, PHP, MySQL)</span></a><a class="rd-pg-book" href="../../articles.html?cat=blog">Blog list</a><a class="rd-pg next" rel="next" href="../../articles/docker-mattermost-connection-refused/index.html"><span class="rd-pg-k">Next · Blog · 5 of 11</span><span class="rd-pg-t">[Docker] Mattermost Unreachable from Outside: Connection Refused, Mattermost-preview</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="Details">

@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -82,7 +82,7 @@
     <header class="art-head">
       <span class="cat-pill red">Research · 회고</span>
       <h1>감염병의 곡선을 미리 그리다</h1>
-      <p class="deck">실제 감염 곡선을 며칠씩 뒤늦게 따라가는 예측은, 정확해 보여도 쓸모가 없다. 곡선이 꺾이는 그 순간에 함께 반응하는 모델을 만드는 일 — 그 과정에서 부딪힌 함정과 판단의 기록이다.</p>
+      <p class="deck">실제 감염 곡선을 며칠씩 뒤늦게 따라가는 예측은, 정확해 보여도 쓸모가 없다. 곡선이 꺾이는 그 순간에 함께 반응하는 모델을 만드는 일, 그 과정에서 부딪힌 함정과 판단의 기록이다.</p>
       <div class="art-byline">
         <div class="av">DP</div>
         <div class="who">
@@ -115,7 +115,7 @@
       <span class="chapter-label">Chapter 2. 손실 함수가 게으름을 보상한다</span>
       <h2>MSE는 왜 모델을 한 박자 늦게 만드는가</h2>
       <p>왜 모델은 이런 게으른 전략을 학습할까. 범인은 우리가 무심코 골라 쓴 손실 함수, 평균제곱오차(MSE)였다. MSE는 예측값과 실제값의 차이를 제곱해 평균한다. 곡선이 완만하게 움직이는 대부분의 구간에서는, 어제 값을 그대로 내놓는 ‘지연 복사’ 전략이 MSE를 가장 작게 만든다. 변곡점에서 큰 오차를 한두 번 내는 것보다, 모든 구간에서 한 칸씩 밀린 채 작은 오차를 꾸준히 내는 편이 평균적으로 유리하기 때문이다.</p>
-      <p>다시 말해, 우리가 모델에게 “전체 평균 오차를 줄여라”라고 요구하는 순간, 모델은 가장 안전한 평균 전략 — 즉 과거의 모방 — 으로 수렴한다. 손실 함수는 우리가 진짜 원하는 것(‘변곡점을 제때 잡아라’)을 말해 주지 않았고, 모델은 우리가 말한 대로(‘평균 오차를 줄여라’)만 충실히 따랐을 뿐이다. 모델은 정직했다. 게을렀던 것은 우리의 목적 함수였다.</p>
+      <p>다시 말해, 우리가 모델에게 “전체 평균 오차를 줄여라”라고 요구하는 순간, 모델은 가장 안전한 평균 전략(즉 과거의 모방)으로 수렴한다. 손실 함수는 우리가 진짜 원하는 것(‘변곡점을 제때 잡아라’)을 말해 주지 않았고, 모델은 우리가 말한 대로(‘평균 오차를 줄여라’)만 충실히 따랐을 뿐이다. 모델은 정직했다. 게을렀던 것은 우리의 목적 함수였다.</p>
 
       <div class="callout"><b>실무 통찰.</b> 시계열 예측의 성능을 평가할 때, 오차 지표 하나만 보지 말고 <strong>예측 곡선과 실제 곡선의 교차상관(cross-correlation)이 최대가 되는 시차(lag)</strong>를 함께 측정하라. 이 시차가 0이 아니라면, 당신의 ‘정확한’ 모델은 사실 며칠 늦은 모델이다. 이 한 줄의 진단이, 작은 오차에 속아 넘어가는 일을 막아 준다.</div>
 
@@ -134,17 +134,17 @@
 
       <span class="chapter-label">Chapter 3. 역학조사관을 돕는 에이전트</span>
       <h2>사람을 대체하지 않고, 사람의 일을 줄인다</h2>
-      <p>과제의 다른 한 축은 역학조사관을 돕는 AI 에이전트였다. 처음 이 일을 맡았을 때 나는 ‘조사를 자동화하는 시스템’을 떠올렸다. 그러나 실제 역학조사관들의 업무를 들여다보면서 그 발상이 얼마나 순진했는지 깨달았다. 역학조사는 사람과 사람 사이의 일이다. 확진자의 동선을 묻고, 흩어진 기록을 대조하고, 모순되는 진술 사이에서 가장 그럴듯한 경로를 추론하는 — 고도로 맥락적이고 판단이 개입하는 작업이다.</p>
+      <p>과제의 다른 한 축은 역학조사관을 돕는 AI 에이전트였다. 처음 이 일을 맡았을 때 나는 ‘조사를 자동화하는 시스템’을 떠올렸다. 그러나 실제 역학조사관들의 업무를 들여다보면서 그 발상이 얼마나 순진했는지 깨달았다. 역학조사는 사람과 사람 사이의 일이다. 확진자의 동선을 묻고, 흩어진 기록을 대조하고, 모순되는 진술 사이에서 가장 그럴듯한 경로를 추론하는, 고도로 맥락적이고 판단이 개입하는 작업이다.</p>
 
       <div class="pullquote">현장에서 필요한 것은 사람을 대신할 AI가 아니라, 사람이 더 잘 판단하도록 잡일을 걷어 가는 AI였다.</div>
 
-      <p>그래서 에이전트의 설계 원칙을 바꿨다. 조사관을 대체하는 것이 아니라, 그들이 이미 하고 있는 작업 흐름 안으로 자연스럽게 끼워 넣는 것이었다. 조사관이 수집한 단편적 정보를 정리해 타임라인으로 구조화하고, 방대한 기록 속에서 연결 고리가 될 만한 단서를 먼저 짚어 주고, 비슷한 과거 사례를 검색해 참고 자료로 제시하는 — 판단은 사람이 하되, 그 판단에 필요한 재료를 빠르게 모아 주는 보조자였다.</p>
+      <p>그래서 에이전트의 설계 원칙을 바꿨다. 조사관을 대체하는 것이 아니라, 그들이 이미 하고 있는 작업 흐름 안으로 자연스럽게 끼워 넣는 것이었다. 조사관이 수집한 단편적 정보를 정리해 타임라인으로 구조화하고, 방대한 기록 속에서 연결 고리가 될 만한 단서를 먼저 짚어 주고, 비슷한 과거 사례를 검색해 참고 자료로 제시하는, 판단은 사람이 하되, 그 판단에 필요한 재료를 빠르게 모아 주는 보조자였다.</p>
       <p>이 관점의 전환은 단순한 겸손의 문제가 아니라 실용의 문제였다. 책임이 따르는 공공안전 영역에서, 최종 판단의 권한과 책임은 사람에게 남아 있어야 했다. AI가 “이 동선이 감염원입니다”라고 단정하는 것과, “이 동선이 다른 두 사례와 겹칩니다, 확인해 보시겠습니까”라고 제안하는 것은 전혀 다른 신뢰의 구조를 만든다. 후자만이 현장에서 받아들여졌다.</p>
 
       <span class="chapter-label">Chapter 4. 정확도와 유용성의 긴장</span>
       <h2>공공안전에서는 ‘언제 알리는가’가 ‘얼마나 맞히는가’보다 중요하다</h2>
       <p>과제 전체를 관통한 긴장이 있다. 모델의 정확도 지표와 현장의 운영적 유용성은 같은 것이 아니다. 오히려 둘은 자주 충돌했다. 변곡점에 민감하게 반응하도록 모델을 조정하면, 평탄한 구간에서 작은 오경보(false alarm)가 늘어난다. 반대로 오경보를 줄이려 보수적으로 만들면, 정작 진짜 급증이 시작될 때 반응이 둔해진다.</p>
-      <p>이 트레이드오프는 순수하게 기술적인 문제가 아니라 가치 판단의 문제였다. 감염병 방역에서 ‘놓친 변곡점’의 비용과 ‘잘못된 경보’의 비용은 대칭이 아니다. 한 번 놓친 급증은 통제 불능의 확산으로 이어질 수 있는 반면, 한 번의 헛경보는 자원의 낭비와 신뢰의 마모로 끝난다. 그러나 헛경보가 반복되면, 현장은 결국 경보 자체를 무시하기 시작한다 — ‘양치기 소년’의 문제다. 그래서 민감도를 어디에 둘지는 통계가 아니라 정책적 합의가 결정해야 할 문제였다.</p>
+      <p>이 트레이드오프는 순수하게 기술적인 문제가 아니라 가치 판단의 문제였다. 감염병 방역에서 ‘놓친 변곡점’의 비용과 ‘잘못된 경보’의 비용은 대칭이 아니다. 한 번 놓친 급증은 통제 불능의 확산으로 이어질 수 있는 반면, 한 번의 헛경보는 자원의 낭비와 신뢰의 마모로 끝난다. 그러나 헛경보가 반복되면, 현장은 결국 경보 자체를 무시하기 시작한다. ‘양치기 소년’의 문제다. 그래서 민감도를 어디에 둘지는 통계가 아니라 정책적 합의가 결정해야 할 문제였다.</p>
 
       <figure>
         <div class="fig-box"><div class="fill-2 fill-grid" style="position:absolute;inset:0;"></div></div>
@@ -155,7 +155,7 @@
 
       <span class="chapter-label">Chapter 5. 예측을 현장에 잇다</span>
       <h2>곡선을 그리는 일에서, 사람을 걸러 내는 관문까지</h2>
-      <p>예측 모델과 에이전트가 ‘언제·어떻게 대응할지’를 판단하는 두뇌였다면, 과제에는 그 판단이 실제로 작동하는 물리적 관문 — 지능형 방역 플랫폼 — 이 함께 있었다. 감염 곡선이 급증 국면을 가리킬 때, 그 신호가 닿아야 할 마지막 지점은 결국 사람들이 드나드는 출입구다. 예측이 아무리 정교해도 현장의 장비와 연결되지 않으면 사후 보고서에 그친다. 그래서 우리는 예측·판단의 계층을 방역터널과 그 관제 시스템에 잇는 데까지 시야를 넓혔다.</p>
+      <p>예측 모델과 에이전트가 ‘언제·어떻게 대응할지’를 판단하는 두뇌였다면, 과제에는 그 판단이 실제로 작동하는 물리적 관문(지능형 방역 플랫폼)이 함께 있었다. 감염 곡선이 급증 국면을 가리킬 때, 그 신호가 닿아야 할 마지막 지점은 결국 사람들이 드나드는 출입구다. 예측이 아무리 정교해도 현장의 장비와 연결되지 않으면 사후 보고서에 그친다. 그래서 우리는 예측·판단의 계층을 방역터널과 그 관제 시스템에 잇는 데까지 시야를 넓혔다.</p>
 
       <figure>
         <div class="fig-box"><img src="../../assets/img/extracted/research/quarantine-tunnel-cad-model.png" alt="지능형 방역터널 3D CAD 모델" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
@@ -167,12 +167,12 @@
         <figcaption>방역터널의 기류 제어 구조도(FFU·에어커튼). 오염된 공기가 밖으로 새지 않도록 기류의 방향과 압력을 설계 단계에서 제어했다.</figcaption>
       </figure>
 
-      <p>이 장비들이 개별적으로 작동하는 것만으로는 부족했다. 여러 방역터널과 계측 장비를 하나의 관제 화면에서 실시간으로 지켜보고 원격으로 제어해야, 예측이 가리키는 국면 변화에 현장이 통일된 속도로 반응할 수 있다. 이 글의 표지에 실린 KAIST DATA Broker 기반 IoT 관제 대시보드가 바로 그 역할을 맡았다 — 흩어진 장비의 상태를 한데 모으고, 예측·판단 계층에서 내려온 신호를 물리적 대응으로 옮기는 다리였다.</p>
+      <p>이 장비들이 개별적으로 작동하는 것만으로는 부족했다. 여러 방역터널과 계측 장비를 하나의 관제 화면에서 실시간으로 지켜보고 원격으로 제어해야, 예측이 가리키는 국면 변화에 현장이 통일된 속도로 반응할 수 있다. 이 글의 표지에 실린 KAIST DATA Broker 기반 IoT 관제 대시보드가 바로 그 역할을 맡았다. 흩어진 장비의 상태를 한데 모으고, 예측·판단 계층에서 내려온 신호를 물리적 대응으로 옮기는 다리였다.</p>
 
       <span class="chapter-label">맺음말</span>
       <h2>비정상성과 높은 책임 아래에서 예측한다는 것</h2>
       <p>이 과제가 내게 남긴 가장 큰 교훈은, 좋은 예측이란 작은 오차를 내는 것이 아니라 <strong>제때 옳은 신호를 주는 것</strong>이라는 점이다. 감염 곡선처럼 통계적 성질이 시시각각 변하는 비정상(non-stationary) 데이터에서, 과거의 평균을 잘 맞히는 능력은 미래를 잘 맞히는 능력과 무관할 수 있다. 오히려 과거에 충실할수록 미래에 둔감해진다. 모델은 우리가 설정한 목표를 지독하게 정직하게 따른다. 그러니 게으른 모델을 탓하기 전에, 우리가 무엇을 보상하도록 설계했는지를 먼저 의심해야 한다.</p>
-      <p>그리고 책임이 따르는 공공의 영역에서, 예측 모델의 가치는 그 정확도만으로 측정되지 않는다. 언제 알리는가, 누가 최종 판단을 내리는가, 헛경보의 신뢰 비용을 어떻게 관리하는가 — 이 모든 운영적 질문에 답하지 못하는 모델은, 아무리 정밀해도 현장에 들어가지 못한다. 곡선을 미리 그리는 일은 결국 기술의 문제이자, 동시에 판단과 신뢰의 문제였다.</p>
+      <p>그리고 책임이 따르는 공공의 영역에서, 예측 모델의 가치는 그 정확도만으로 측정되지 않는다. 언제 알리는가, 누가 최종 판단을 내리는가, 헛경보의 신뢰 비용을 어떻게 관리하는가. 이 모든 운영적 질문에 답하지 못하는 모델은, 아무리 정밀해도 현장에 들어가지 못한다. 곡선을 미리 그리는 일은 결국 기술의 문제이자, 동시에 판단과 신뢰의 문제였다.</p>
 
       <div class="references">
         <h4>참고</h4>
@@ -199,12 +199,12 @@
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
-        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
+        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다: 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — 감염병의 곡선을 미리 그리다</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · 감염병의 곡선을 미리 그리다</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/seq2seq-forecasting/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 2 / 23</span><span class="rd-pg-t">시계열을 번역하다: Seq2Seq로 미래를 예측하는 법</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/edge-llm/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 4 / 23</span><span class="rd-pg-t">GPU 없이 추론하는 언어모델: 현장을 위한 경량 LLM과 GeoLLM</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">

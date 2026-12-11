@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>시간이 곧 성능이다 — 적응형 병렬처리로 도시 교통을 시뮬레이션하다 - Daeseung Park Journal</title>
+<title>시간이 곧 성능이다: 적응형 병렬처리로 도시 교통을 시뮬레이션하다 - Daeseung Park Journal</title>
 <meta name="description" content="대도시 규모 교통 시뮬레이션은 왜 느린가. AI가 부하를 예측해 24코어에 적응적으로 분산하는 APE(Adaptive Parallel Execution)로 실행 시간을 절반으로 줄이려는 시스템 엔지니어링 이야기.">
 <link rel="canonical" href="https://daeseungpark.com/articles/parallel-simulation-ape/">
 <!-- seo-i18n:start -->
@@ -14,13 +14,13 @@
 <!-- seo-i18n:end -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="D. PARK Journal">
-<meta property="og:title" content="시간이 곧 성능이다 — 적응형 병렬처리로 도시 교통을 시뮬레이션하다">
+<meta property="og:title" content="시간이 곧 성능이다: 적응형 병렬처리로 도시 교통을 시뮬레이션하다">
 <meta property="og:description" content="대도시 규모 교통 시뮬레이션은 왜 느린가. AI가 부하를 예측해 24코어에 적응적으로 분산하는 APE(Adaptive Parallel Execution)로 실행 시간을 절반으로 줄이려는 시스템 엔지니어링 이야기.">
 <meta property="og:url" content="https://daeseungpark.com/articles/parallel-simulation-ape/">
 <meta property="og:image" content="https://daeseungpark.com/assets/img/extracted/research/ape-cpu-utilization-24core.png">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="시간이 곧 성능이다 — 적응형 병렬처리로 도시 교통을 시뮬레이션하다">
+<meta name="twitter:title" content="시간이 곧 성능이다: 적응형 병렬처리로 도시 교통을 시뮬레이션하다">
 <meta name="twitter:description" content="대도시 규모 교통 시뮬레이션은 왜 느린가. AI가 부하를 예측해 24코어에 적응적으로 분산하는 APE(Adaptive Parallel Execution)로 실행 시간을 절반으로 줄이려는 시스템 엔지니어링 이야기.">
 <meta name="twitter:image" content="https://daeseungpark.com/assets/img/extracted/research/ape-cpu-utilization-24core.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"시간이 곧 성능이다","author":{"@type":"Person","name":"박대승","alternateName":"Daeseung Park"},"publisher":{"@type":"Organization","name":"D. PARK Journal"},"image":"https://daeseungpark.com/assets/img/extracted/research/ape-cpu-utilization-24core.png","mainEntityOfPage":"https://daeseungpark.com/articles/parallel-simulation-ape/","inLanguage":"ko","datePublished":"2026-07"}</script>
@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -82,7 +82,7 @@
     <header class="art-head">
       <span class="cat-pill">AI · 기술해설</span>
       <h1>시간이 곧 성능이다</h1>
-      <p class="deck">대도시 규모의 교통 시뮬레이션은 모델이 정확해질수록 느려진다. AI가 부하를 예측해 24개의 코어에 계산을 적응적으로 나눠 담는 APE(Adaptive Parallel Execution) — 시뮬레이션을 ‘실시간 의사결정 도구’로 끌어올리려는 시스템 엔지니어링의 기록이다.</p>
+      <p class="deck">대도시 규모의 교통 시뮬레이션은 모델이 정확해질수록 느려진다. AI가 부하를 예측해 24개의 코어에 계산을 적응적으로 나눠 담는 APE(Adaptive Parallel Execution): 시뮬레이션을 ‘실시간 의사결정 도구’로 끌어올리려는 시스템 엔지니어링의 기록이다.</p>
       <div class="art-byline">
         <div class="av">DP</div>
         <div class="who">
@@ -98,7 +98,7 @@
     <!-- Summary -->
     <div class="summary-box">
       <span class="tag">1분 요약</span>
-      광역권 도시를 위한 차세대 AI 융합 모빌리티 시뮬레이션에서, 가장 큰 병목은 모델의 정확도가 아니라 <b>실행 시간</b>이다. 미시 교통 시뮬레이터 NextSim은 에이전트 수와 도로망 규모가 커질수록 실행 시간이 폭증해, 단일 스레드로는 실시간 활용이 불가능하다. 우리는 시뮬레이션 사이클마다 발생하는 부하를 AI가 예측해 여러 코어에 적응적으로 분산하는 방식(APE, Adaptive Parallel Execution)을 설계했다. i9-13900K, 24코어(32 논리 프로세서) 환경에서 사이클별 소요시간이 약 4,360ms에서 13,585ms까지 크게 출렁이던 부하 불균형을, 적응형 분산으로 고르게 눌러 코어 이용률을 균일하게 만드는 것이 목표다. 총 실행 약 119,131ms를 기준으로 <b>시뮬레이션 시간 50% 단축</b>을 겨냥한다. 핵심은 하나다 — 시뮬레이션에서는 ‘시간’이 곧 성능이다.
+      광역권 도시를 위한 차세대 AI 융합 모빌리티 시뮬레이션에서, 가장 큰 병목은 모델의 정확도가 아니라 <b>실행 시간</b>이다. 미시 교통 시뮬레이터 NextSim은 에이전트 수와 도로망 규모가 커질수록 실행 시간이 폭증해, 단일 스레드로는 실시간 활용이 불가능하다. 우리는 시뮬레이션 사이클마다 발생하는 부하를 AI가 예측해 여러 코어에 적응적으로 분산하는 방식(APE, Adaptive Parallel Execution)을 설계했다. i9-13900K, 24코어(32 논리 프로세서) 환경에서 사이클별 소요시간이 약 4,360ms에서 13,585ms까지 크게 출렁이던 부하 불균형을, 적응형 분산으로 고르게 눌러 코어 이용률을 균일하게 만드는 것이 목표다. 총 실행 약 119,131ms를 기준으로 <b>시뮬레이션 시간 50% 단축</b>을 겨냥한다. 핵심은 하나다: 시뮬레이션에서는 ‘시간’이 곧 성능이다.
     </div>
 
     <!-- Body -->
@@ -114,7 +114,7 @@
 
       <figure>
         <div class="fig-box"><img src="../../assets/img/extracted/research/ape-nextsim-simulation-console.png" alt="NextSim 시뮬레이션 실행 콘솔" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
-        <figcaption>NextSim 교통 시뮬레이션 실행 콘솔. 사이클마다 소요시간이 로그로 남는다. 어떤 사이클은 수천 밀리초 만에 끝나고, 어떤 사이클은 그 세 배가 걸린다 — 이 편차가 곧 우리가 공략한 병목의 얼굴이다.</figcaption>
+        <figcaption>NextSim 교통 시뮬레이션 실행 콘솔. 사이클마다 소요시간이 로그로 남는다. 어떤 사이클은 수천 밀리초 만에 끝나고, 어떤 사이클은 그 세 배가 걸린다. 이 편차가 곧 우리가 공략한 병목의 얼굴이다.</figcaption>
       </figure>
 
       <span class="chapter-label">Chapter 2. 병목의 해부</span>
@@ -127,17 +127,17 @@
       <p>정리하면, 우리가 싸워야 할 상대는 “느린 시뮬레이터”가 아니라 “불균형한 부하”였다. 단일 스레드에서 병렬로 옮기는 것만으로는 부족하다. 부하가 시간과 공간에 따라 요동치는 한, 그 요동을 실시간으로 읽고 자원을 다시 배분하지 않으면 병렬화의 이득 대부분이 대기 시간으로 새어 나간다.</p>
 
       <span class="chapter-label">Chapter 3. 설계</span>
-      <h2>적응형 병렬처리 — 부하를 예측해 나눈다</h2>
+      <h2>적응형 병렬처리: 부하를 예측해 나눈다</h2>
       <p>해법의 이름은 APE, Adaptive Parallel Execution이다. 핵심 발상은 이렇다. 매 사이클을 기계적으로 균등 분할하지 말고, <strong>다가올 사이클의 계산 부하를 미리 예측해</strong> 무거운 몫과 가벼운 몫이 코어마다 비슷해지도록 적응적으로 나눈다. 여기서 AI의 역할이 등장한다. 부하는 무작위로 튀지 않는다. 시간대, 직전 사이클들의 소요 패턴, 구역별 밀집도 같은 관측 가능한 신호에 규칙이 숨어 있다. AI는 이 신호로부터 “다음 사이클에서 어느 구획이 얼마나 무거울지”를 추정하고, 그 추정에 맞춰 작업을 코어에 배정한다.</p>
       <p>이 접근이 정적(static) 분할과 갈리는 지점이 여기다. 정적 분할은 도로망을 한 번 잘라 코어마다 고정 배정하고 끝낸다. 부하가 시간에 따라 이동하면 이 고정 배정은 곧 낡은 지도가 된다. 반면 적응형 분할은 사이클마다 “지금 무거운 곳이 어디인가”를 다시 묻고, 그에 맞춰 몫을 다시 그린다. 부하가 도심에서 외곽으로 옮겨 가면, 자원도 따라 옮겨 간다.</p>
 
       <div class="pullquote">코어를 늘리는 것은 쉽다. 어려운 것은, 늘어난 코어가 모두 동시에 일을 끝내게 만드는 것이다.</div>
 
-      <p>설계에서 놓치지 말아야 할 균형점이 하나 있다. 부하를 더 정교하게 예측하고 더 잘게 나눌수록 균형은 좋아지지만, 예측과 재배분 자체도 계산을 소모한다. 오케스트레이션 비용이 병렬화로 아낀 시간을 넘어서면 배보다 배꼽이 커진다. 그래서 APE는 “완벽한 균형”이 아니라 “값싸게 얻는 충분한 균형”을 노린다. 예측은 가볍게, 재배분은 부하 이동이 유의미할 때만 — 이 절제가 실전 성능을 가른다.</p>
+      <p>설계에서 놓치지 말아야 할 균형점이 하나 있다. 부하를 더 정교하게 예측하고 더 잘게 나눌수록 균형은 좋아지지만, 예측과 재배분 자체도 계산을 소모한다. 오케스트레이션 비용이 병렬화로 아낀 시간을 넘어서면 배보다 배꼽이 커진다. 그래서 APE는 “완벽한 균형”이 아니라 “값싸게 얻는 충분한 균형”을 노린다. 예측은 가볍게, 재배분은 부하 이동이 유의미할 때만. 이 절제가 실전 성능을 가른다.</p>
 
       <span class="chapter-label">Chapter 4. 실측</span>
       <h2>24코어 위에서, 그리고 50%라는 목표</h2>
-      <p>실험 환경은 Intel Core i9-13900K, 24코어(성능 코어와 효율 코어를 합해 32 논리 프로세서)다. 이 위에서 APE의 목표는 명확하다. 특정 코어만 붉게 달아오르고 나머지가 파랗게 노는 그림이 아니라, <strong>모든 코어가 고르게, 동시에</strong> 일하는 그림을 만드는 것이다. 커버 이미지의 병렬 이용률 모니터가 지향하는 상태가 바로 그것 — 32개의 프로세서 그래프가 서로 비슷한 높이로 함께 오르내리는 모습이다.</p>
+      <p>실험 환경은 Intel Core i9-13900K, 24코어(성능 코어와 효율 코어를 합해 32 논리 프로세서)다. 이 위에서 APE의 목표는 명확하다. 특정 코어만 붉게 달아오르고 나머지가 파랗게 노는 그림이 아니라, <strong>모든 코어가 고르게, 동시에</strong> 일하는 그림을 만드는 것이다. 커버 이미지의 병렬 이용률 모니터가 지향하는 상태가 바로 그것, 32개의 프로세서 그래프가 서로 비슷한 높이로 함께 오르내리는 모습이다.</p>
       <p>아래 표는 문제의 본질을 숫자로 요약한다. 병목은 평균이 아니라 편차에 있다.</p>
       <div class="tbl"><table>
         <thead><tr><th>항목</th><th>관측값</th><th>의미</th></tr></thead>
@@ -150,19 +150,19 @@
           <tr><td>목표</td><td>시뮬레이션 시간 −50%</td><td>실시간 활용의 문턱</td></tr>
         </tbody>
       </table></div>
-      <p>표의 세 번째 행이 이 연구의 심장이다. 사이클 사이의 3배가 넘는 편차는, 병렬화로 회수할 수 있는 낭비가 그만큼 크다는 뜻이기도 하다. 만약 무거운 사이클의 일을 여러 코어로 고르게 흩뿌리고 가벼운 사이클의 여유를 활용할 수 있다면, 전체 실행 시간을 지배하던 ‘가장 느린 조각들’의 합이 줄어든다. 우리가 겨냥하는 50% 단축은 여기서 나온다 — 새로운 계산을 발명해서가 아니라, 이미 하고 있던 계산을 <em>기다림 없이</em> 배치해서.</p>
+      <p>표의 세 번째 행이 이 연구의 심장이다. 사이클 사이의 3배가 넘는 편차는, 병렬화로 회수할 수 있는 낭비가 그만큼 크다는 뜻이기도 하다. 만약 무거운 사이클의 일을 여러 코어로 고르게 흩뿌리고 가벼운 사이클의 여유를 활용할 수 있다면, 전체 실행 시간을 지배하던 ‘가장 느린 조각들’의 합이 줄어든다. 우리가 겨냥하는 50% 단축은 여기서 나온다: 새로운 계산을 발명해서가 아니라, 이미 하고 있던 계산을 <em>기다림 없이</em> 배치해서.</p>
       <p>물론 50%는 손쉬운 숫자가 아니다. 예측의 오차, 코어 간 데이터 동기화, 캐시와 메모리 대역폭의 한계가 이론적 상한을 갉아먹는다. 그러나 baseline인 약 119,131ms를 절반으로 끌어내리는 순간, 시뮬레이션은 질적으로 다른 물건이 된다. 하룻밤 걸리던 시나리오가 반나절에 끝나고, 반나절이 몇 시간으로 줄면, 그때 비로소 “돌려 보고 판단한다”는 실시간 루프가 성립한다.</p>
 
       <span class="chapter-label">Chapter 5. 함의</span>
-      <h2>시간이 성능이다 — 모델을 넘어 시스템으로</h2>
+      <h2>시간이 성능이다: 모델을 넘어 시스템으로</h2>
       <p>이 연구가 던지는 메시지는 개별 최적화 기법을 넘어선다. AI 시스템의 가치를 이야기할 때 우리는 흔히 모델의 정확도에 시선을 고정한다. 그러나 시뮬레이션처럼 결과가 곧 의사결정으로 이어지는 영역에서는, 정확도만으로 성능이 완성되지 않는다. 아무리 옳은 답이라도 늦게 도착하면 그 값어치가 깎인다. 여기서 <strong>시간은 부차적 지표가 아니라 성능 그 자체</strong>다.</p>
-      <p>그래서 APE는 순수한 모델 문제가 아니라 시스템 엔지니어링 문제다. 부하를 어떻게 예측하고, 코어에 어떻게 배분하며, 오케스트레이션 비용을 어떻게 억제하는가 — 이 세 가지의 균형이 최종 속도를 결정한다. 모델의 정확도를 지키면서 실행 시간을 절반으로 줄이는 일은, 더 똑똑한 예측기 하나로 해결되지 않는다. 예측·분배·동기화가 맞물린 시스템 전체를 조율해야 한다.</p>
+      <p>그래서 APE는 순수한 모델 문제가 아니라 시스템 엔지니어링 문제다. 부하를 어떻게 예측하고, 코어에 어떻게 배분하며, 오케스트레이션 비용을 어떻게 억제하는가. 이 세 가지의 균형이 최종 속도를 결정한다. 모델의 정확도를 지키면서 실행 시간을 절반으로 줄이는 일은, 더 똑똑한 예측기 하나로 해결되지 않는다. 예측·분배·동기화가 맞물린 시스템 전체를 조율해야 한다.</p>
 
-      <p>이 관점은 교통에만 갇히지 않는다. 대규모 물리 시뮬레이션, 에이전트 기반 사회 시뮬레이션, 실시간 디지털 트윈 — 계산량이 시간과 공간에 따라 요동치는 모든 시스템은 같은 병목을 공유한다. 부하는 결코 균일하지 않고, 균일하지 않은 부하를 균일하게 나누는 능력이 곧 확장성을 결정한다. APE가 겨냥하는 것은 하나의 시뮬레이터를 빠르게 하는 데 그치지 않고, ‘요동치는 부하를 실시간으로 길들이는 방법’이라는 더 넓은 문제다.</p>
+      <p>이 관점은 교통에만 갇히지 않는다. 대규모 물리 시뮬레이션, 에이전트 기반 사회 시뮬레이션, 실시간 디지털 트윈. 계산량이 시간과 공간에 따라 요동치는 모든 시스템은 같은 병목을 공유한다. 부하는 결코 균일하지 않고, 균일하지 않은 부하를 균일하게 나누는 능력이 곧 확장성을 결정한다. APE가 겨냥하는 것은 하나의 시뮬레이터를 빠르게 하는 데 그치지 않고, ‘요동치는 부하를 실시간으로 길들이는 방법’이라는 더 넓은 문제다.</p>
 
       <span class="chapter-label">맺음말</span>
       <h2>기다림을 설계에서 지운다</h2>
-      <p>좋은 시뮬레이션은 현실을 닮는 데서 시작하지만, 쓸모 있는 시뮬레이션은 제시간에 답하는 데서 완성된다. 우리는 NextSim을 더 똑똑하게 만들지 않았다. 대신 그것이 이미 하던 계산을, AI가 부하를 예측해 24개의 코어에 고르게 흩뿌리도록 다시 배치했다. 목표는 화려하지 않다 — 놀고 있는 코어를 없애고, 가장 느린 코어의 발목잡기를 줄이고, 그렇게 절반의 시간을 되찾는 것. 그러나 그 절반이 시뮬레이션을 사후 보고서에서 실시간 의사결정 도구로 바꾼다. 모델이 아무리 발전해도, ‘언제 답이 오는가’를 설계하는 일은 여전히 엔지니어의 몫으로 남는다. 시간이 곧 성능이기 때문이다.</p>
+      <p>좋은 시뮬레이션은 현실을 닮는 데서 시작하지만, 쓸모 있는 시뮬레이션은 제시간에 답하는 데서 완성된다. 우리는 NextSim을 더 똑똑하게 만들지 않았다. 대신 그것이 이미 하던 계산을, AI가 부하를 예측해 24개의 코어에 고르게 흩뿌리도록 다시 배치했다. 목표는 화려하지 않다: 놀고 있는 코어를 없애고, 가장 느린 코어의 발목잡기를 줄이고, 그렇게 절반의 시간을 되찾는 것. 그러나 그 절반이 시뮬레이션을 사후 보고서에서 실시간 의사결정 도구로 바꾼다. 모델이 아무리 발전해도, ‘언제 답이 오는가’를 설계하는 일은 여전히 엔지니어의 몫으로 남는다. 시간이 곧 성능이기 때문이다.</p>
 
       <div class="references">
         <h4>참고</h4>
@@ -190,12 +190,12 @@
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
-        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
+        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다: 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — 시간이 곧 성능이다: 적응형 병렬처리로 도시 교통을 시뮬레이션하다</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · 시간이 곧 성능이다: 적응형 병렬처리로 도시 교통을 시뮬레이션하다</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/waterpipe-prediction/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 9 / 23</span><span class="rd-pg-t">보이지 않는 관로를 예측하다: 불규칙 시계열과 앙상블·언어모델</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/mmwave-georeferencing/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 11 / 23</span><span class="rd-pg-t">카메라 없이 지도 위에 사람을 그리다: mmWave 지리참조</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">

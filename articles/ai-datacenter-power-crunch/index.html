@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -98,7 +98,7 @@
     <!-- Summary -->
     <div class="summary-box">
       <span class="tag">1분 요약</span>
-      AI 경쟁의 승부처는 흔히 더 큰 모델과 더 빠른 GPU로 이야기된다. 그러나 국제에너지기구(IEA)의 <strong>「Energy and AI」(2025)</strong>는 다른 그림을 그린다. 전 세계 데이터센터 전력 수요는 2024년 약 <strong>415 TWh</strong>에서 2030년 약 <strong>945 TWh</strong>로 <strong>거의 두 배</strong>가 되며, 이는 2024~2030년 연평균 약 15%씩 — 다른 모든 전력 소비 부문의 4배가 넘는 속도로 — 늘어난다. 성장의 약 80%는 미국과 중국에 집중된다. 문제는 칩을 아무리 빨리 만들어도, 전기를 만들어 <em>실어 나르는</em> 전력망은 그 속도를 따라가지 못한다는 데 있다. 발전 설비 증설, 송전선 건설, 변전 용량 확충은 모두 수년에서 십수 년이 걸린다. 이 글은 945 TWh라는 숫자의 규모를 짚고, 발전에서 GPU 랙까지 이어지는 ‘그리드-투-칩(grid-to-chip)’ 물리 병목이 왜 생기는지, 그로 인한 지역 전기요금·환경 논쟁을 양쪽 입장에서 살핀 뒤, 원자력·SMR·지열, 재생에너지+저장, 그리고 소프트웨어 차원의 효율화라는 완화책을 정리한다.
+      AI 경쟁의 승부처는 흔히 더 큰 모델과 더 빠른 GPU로 이야기된다. 그러나 국제에너지기구(IEA)의 <strong>「Energy and AI」(2025)</strong>는 다른 그림을 그린다. 전 세계 데이터센터 전력 수요는 2024년 약 <strong>415 TWh</strong>에서 2030년 약 <strong>945 TWh</strong>로 <strong>거의 두 배</strong>가 되며, 이는 2024~2030년 연평균 약 15%씩(다른 모든 전력 소비 부문의 4배가 넘는 속도로) 늘어난다. 성장의 약 80%는 미국과 중국에 집중된다. 문제는 칩을 아무리 빨리 만들어도, 전기를 만들어 <em>실어 나르는</em> 전력망은 그 속도를 따라가지 못한다는 데 있다. 발전 설비 증설, 송전선 건설, 변전 용량 확충은 모두 수년에서 십수 년이 걸린다. 이 글은 945 TWh라는 숫자의 규모를 짚고, 발전에서 GPU 랙까지 이어지는 ‘그리드-투-칩(grid-to-chip)’ 물리 병목이 왜 생기는지, 그로 인한 지역 전기요금·환경 논쟁을 양쪽 입장에서 살핀 뒤, 원자력·SMR·지열, 재생에너지+저장, 그리고 소프트웨어 차원의 효율화라는 완화책을 정리한다.
     </div>
 
     <!-- Body -->
@@ -114,7 +114,7 @@
       <p>그래서 이 글은 AI를 ‘모델의 문제’가 아니라 ‘인프라의 문제’로 다시 읽는다. 알고리즘이 아무리 영리해져도, 그것을 돌릴 전자(電子)가 정해진 시간에 정해진 장소로 흐르지 않으면 아무 일도 일어나지 않는다. 945 TWh라는 숫자는 그 물리적 현실을 압축한 좌표다.</p>
 
       <span class="chapter-label">Chapter 2. 숫자의 규모</span>
-      <h2>945 TWh — 6년 만에 두 배</h2>
+      <h2>945 TWh: 6년 만에 두 배</h2>
       <p>먼저 규모를 정확히 보자. IEA의 「Energy and AI」(2025년 4월)에 따르면, 전 세계 데이터센터의 전력 소비는 2024년 약 <strong>415 TWh</strong>에서 2030년 약 <strong>945 TWh</strong>로 늘어난다. 6년 만에 거의 두 배다. 연평균으로 환산하면 약 15%씩 증가하는 셈인데, 이는 같은 기간 다른 전력 소비 부문 평균 성장률의 <strong>4배가 넘는다</strong>. 절대량만 보면 945 TWh는 2030년 전 세계 전력 소비의 3% 미만에 그친다. 전체 그림에서 데이터센터는 여전히 ‘작은 조각’이다.</p>
       <p>그러나 이슈의 본질은 <em>총량</em>이 아니라 <em>증가 속도와 집중도</em>에 있다. 전력망은 전국 평균이 아니라 특정 노드(node)에서 무너진다. IEA는 이 성장의 약 <strong>80%가 미국과 중국</strong>에서 발생한다고 본다. 미국은 2030년까지 약 +240 TWh(약 +130%), 중국은 약 +175 TWh(약 +170%) 늘어난다. 여기에 더해, 데이터센터는 몇몇 지역에 밀집한다. 값싼 토지, 통신 백본, 세제 혜택이 겹치는 곳으로 몰리기 때문이다. 전국 통계로는 3% 미만이어도, 그 부하가 한 카운티, 한 변전소 인근에 응축되면 그곳의 전력망은 설계 여력을 초과한다.</p>
 
@@ -157,14 +157,14 @@
         <figcaption>데이터센터 전력 수요는 2024년 약 415 TWh에서 2030년 약 945 TWh로 6년 만에 거의 두 배가 된다(IEA, 2025). 연평균 약 15% 성장으로, 다른 전력 부문(약 4%)의 네 배가 넘는 속도다. 막대 높이는 좌측 축(TWh)에 비례한다.</figcaption>
       </figure>
 
-      <p>집중도가 왜 문제인지는 ‘평균의 함정’으로 설명된다. 전국 단위로 보면 데이터센터 부하는 완만하게 흡수될 여지가 있다. 그러나 실제 전력 계획과 설비는 전국이 아니라 지역 계통 단위로 짜인다. 특정 지역에 수 기가와트급 부하가 짧은 기간에 몰리면, 그 지역의 발전 예비력과 송전 용량은 순식간에 한계에 다다른다. 미국의 성장분 +240 TWh, 중국의 +175 TWh라는 국가 총량조차, 실제로는 몇몇 클러스터에 응축되어 지역 계통에 국지적 충격으로 나타난다. 성장이 빠를수록, 그리고 좁은 곳에 몰릴수록 병목은 심해진다 — 이것이 ‘작은 조각’인 데이터센터가 그리드 담당자에게는 결코 작지 않은 이유다.</p>
-      <p>공급 구조도 함께 봐야 한다. IEA는 이 증가분의 절반가량을 재생에너지가 채우되, 천연가스가 약 +175 TWh를 담당하고 원자력과 지열이 신규 견인원으로 부상한다고 전망한다. 즉 945 TWh는 ‘재생이냐 화석이냐’의 이분법으로 채워지지 않는다. 24시간 끊김 없이 돌아가야 하는 데이터센터의 특성상, 간헐적인 재생에너지만으로는 부족하고, 안정적 기저부하를 대는 가스·원자력이 함께 동원된다. 성장의 속도, 지역 집중, 그리고 혼합된 공급원 — 이 세 가지가 겹치는 지점에서 병목이 태어난다.</p>
+      <p>집중도가 왜 문제인지는 ‘평균의 함정’으로 설명된다. 전국 단위로 보면 데이터센터 부하는 완만하게 흡수될 여지가 있다. 그러나 실제 전력 계획과 설비는 전국이 아니라 지역 계통 단위로 짜인다. 특정 지역에 수 기가와트급 부하가 짧은 기간에 몰리면, 그 지역의 발전 예비력과 송전 용량은 순식간에 한계에 다다른다. 미국의 성장분 +240 TWh, 중국의 +175 TWh라는 국가 총량조차, 실제로는 몇몇 클러스터에 응축되어 지역 계통에 국지적 충격으로 나타난다. 성장이 빠를수록, 그리고 좁은 곳에 몰릴수록 병목은 심해진다. 이것이 ‘작은 조각’인 데이터센터가 그리드 담당자에게는 결코 작지 않은 이유다.</p>
+      <p>공급 구조도 함께 봐야 한다. IEA는 이 증가분의 절반가량을 재생에너지가 채우되, 천연가스가 약 +175 TWh를 담당하고 원자력과 지열이 신규 견인원으로 부상한다고 전망한다. 즉 945 TWh는 ‘재생이냐 화석이냐’의 이분법으로 채워지지 않는다. 24시간 끊김 없이 돌아가야 하는 데이터센터의 특성상, 간헐적인 재생에너지만으로는 부족하고, 안정적 기저부하를 대는 가스·원자력이 함께 동원된다. 성장의 속도, 지역 집중, 그리고 혼합된 공급원, 이 세 가지가 겹치는 지점에서 병목이 태어난다.</p>
 
-      <div class="callout"><b>예측은 하나가 아니다.</b> IEA가 945 TWh(약 2배)를 제시한 1차 전망이라면, 시장조사기관 <strong>가트너(Gartner)</strong>는 2026년 한 해에만 데이터센터 전력 수요가 <strong>26% 증가</strong>하고, AI에 최적화된 서버가 2026년 데이터센터 전력의 31%를 차지하며 2027년에는 기존 범용 서버의 전력을 추월할 것으로 <em>예측</em>한다(2026년 6월 발표). 기관마다 방법론과 시점이 다르므로 수치는 ‘단일 진실’이 아니라 ‘수렴하는 방향’으로 읽는 편이 안전하다. 방향은 분명하다 — 가파른 우상향.</div>
+      <div class="callout"><b>예측은 하나가 아니다.</b> IEA가 945 TWh(약 2배)를 제시한 1차 전망이라면, 시장조사기관 <strong>가트너(Gartner)</strong>는 2026년 한 해에만 데이터센터 전력 수요가 <strong>26% 증가</strong>하고, AI에 최적화된 서버가 2026년 데이터센터 전력의 31%를 차지하며 2027년에는 기존 범용 서버의 전력을 추월할 것으로 <em>예측</em>한다(2026년 6월 발표). 기관마다 방법론과 시점이 다르므로 수치는 ‘단일 진실’이 아니라 ‘수렴하는 방향’으로 읽는 편이 안전하다. 방향은 분명하다: 가파른 우상향.</div>
 
       <span class="chapter-label">Chapter 3. 그리드-투-칩</span>
       <h2>발전소에서 랙까지, 전기가 지나는 길</h2>
-      <p>‘그리드-투-칩(grid-to-chip)’은 전기가 발전소에서 출발해 최종적으로 GPU 실리콘에 도달하기까지 거치는 전 계층을 하나로 묶어 보는 관점이다. 이 사슬의 어느 한 고리라도 좁으면, 앞뒤가 아무리 넓어도 전체 처리량은 그 좁은 고리에 갇힌다. 사슬은 대략 다섯 계층으로 나뉜다 — 발전(원자력·가스·재생), 송전(고압 장거리), 변전(전압 강하·배전), 데이터센터 수전 설비, 그리고 랙 내부의 전력 분배와 냉각이다.</p>
+      <p>‘그리드-투-칩(grid-to-chip)’은 전기가 발전소에서 출발해 최종적으로 GPU 실리콘에 도달하기까지 거치는 전 계층을 하나로 묶어 보는 관점이다. 이 사슬의 어느 한 고리라도 좁으면, 앞뒤가 아무리 넓어도 전체 처리량은 그 좁은 고리에 갇힌다. 사슬은 대략 다섯 계층으로 나뉜다: 발전(원자력·가스·재생), 송전(고압 장거리), 변전(전압 강하·배전), 데이터센터 수전 설비, 그리고 랙 내부의 전력 분배와 냉각이다.</p>
 
       <figure>
         <svg viewBox="0 0 760 430" width="100%" role="img" aria-label="그리드-투-칩 계층 다이어그램: 발전에서 송전, 변전, 데이터센터, GPU 랙까지와 병목 지점">
@@ -221,7 +221,7 @@
           </g>
           <text x="385" y="35" font-family="'Segoe UI',sans-serif" font-size="16" font-weight="700" fill="#1b2350" text-anchor="middle">Grid-to-Chip : 전기가 지나는 다섯 계층</text>
         </svg>
-        <figcaption>발전→송전→변전→데이터센터→GPU 랙으로 이어지는 그리드-투-칩 사슬. 병목은 주로 두 곳에서 발생한다 — ① 송·변전 설비 증설이 인허가·건설로 지연되고 노후 그리드가 급증하는 부하를 감당하지 못하는 지점, ② 데이터센터 안에서 랙당 전력 밀도가 치솟아 배전과 냉각이 한계에 부딪히는 지점.</figcaption>
+        <figcaption>발전→송전→변전→데이터센터→GPU 랙으로 이어지는 그리드-투-칩 사슬. 병목은 주로 두 곳에서 발생한다: ① 송·변전 설비 증설이 인허가·건설로 지연되고 노후 그리드가 급증하는 부하를 감당하지 못하는 지점, ② 데이터센터 안에서 랙당 전력 밀도가 치솟아 배전과 냉각이 한계에 부딪히는 지점.</figcaption>
       </figure>
 
       <p>병목이 집중되는 곳은 사슬의 앞쪽 물리 인프라다. 미국 전력망을 분석한 하버드 벨퍼센터의 연구는, 상당수 송·배전 설비가 수십 년 전 설계 여력을 기준으로 건설되어 <strong>노후화</strong>했으며, AI 데이터센터가 몰고 오는 급격한 부하 증가를 감당할 설계 마진이 부족하다고 지적한다. 문제는 단순한 발전량이 아니다. 발전소에서 남는 전기가 있어도, 그것을 데이터센터가 있는 곳까지 실어 나를 송전선과 전압을 낮춰 공급할 변전 용량이 없으면 소용이 없다. 그리고 그 설비의 신설·증설은 앞서 말한 대로 수년이 걸린다.</p>
@@ -245,7 +245,7 @@
       <div class="pullquote">쟁점은 데이터센터가 있느냐 없느냐가 아니라, 그 전기의 비용과 편익을 누가 어떻게 나누느냐다.</div>
 
       <span class="chapter-label">Chapter 5. 완화책</span>
-      <h2>세 갈래의 출구 — 발전·저장·소프트웨어</h2>
+      <h2>세 갈래의 출구: 발전·저장·소프트웨어</h2>
       <p>병목이 물리적이라면 출구도 물리와 소프트웨어에 걸쳐 있다. 완화책은 크게 세 갈래다. 첫째는 <strong>공급을 늘리는</strong> 길이다. 24시간 안정적으로 대규모 기저부하를 대려면 원자력이 유력한 후보이며, 특히 표준화된 소형모듈원자로(SMR)는 데이터센터 인근에 분산 배치할 수 있다는 점에서 주목받는다. 다만 SMR은 아직 상용 실적이 제한적이고 인허가·건설 리드타임이 길다. 지열은 24시간 무탄소 기저부하를 제공하지만 입지 제약이 있다. 둘째는 <strong>변동성을 흡수하는</strong> 길이다. 태양광·풍력 같은 재생에너지에 대규모 배터리 저장(BESS)을 결합하면 간헐성을 완충할 수 있으나, 계절 단위의 장기 저장은 여전히 비싸고 미성숙하다.</p>
       <p>셋째, 그리고 시스템 엔지니어의 눈에 가장 흥미로운 길은 <strong>수요 자체를 영리하게 만드는</strong> 소프트웨어 완화책이다. 냉각·전력 손실을 줄여 PUE(전력사용효율)를 개선하고, 학습 같은 지연에 둔감한 워크로드를 전력이 남거나 값싼 시간대·지역으로 옮겨 실행하는 <em>워크로드 스케줄링</em>이 대표적이다. 데이터센터를 고정된 부하가 아니라, 그리드의 사정에 맞춰 소비를 조절하는 <strong>유연한 부하(flexible load)</strong>로 재설계하는 것이다. 발전을 늘리는 데는 10년이 걸리지만, 스케줄러를 고치는 데는 몇 달이면 된다. 공급 측 해법이 근본적이되 느리다면, 수요 측 해법은 즉효적이되 부분적이다. 현실의 945 TWh는 이 셋을 동시에 밀어붙여야 감당된다.</p>
 
@@ -263,7 +263,7 @@
 
       <p>이 세 갈래 사이의 우선순위는 시간에 따라 달라진다. 당장 이번 해와 내년의 부하는 이미 지어진 설비와 확보된 계약 전력의 한계 안에서 감당해야 하므로, 단기에는 PUE 개선과 스케줄링 같은 수요 측 완화가 사실상 유일하게 즉효적인 지렛대다. 반대로 2030년 945 TWh를 실제로 뒷받침하는 것은 지금 착공해야 그때 준공되는 발전·송전 설비, 즉 공급 측 결정이다. 문제는 이 두 시간축이 서로를 배신하기 쉽다는 점이다. 단기 수요 관리에만 기대면 장기 공급 투자가 미뤄지고, 공급 확충만 믿고 수요를 방치하면 설비가 준공되기 전에 병목이 먼저 온다. 결국 완화책은 ‘무엇을 고를까’가 아니라 ‘어떤 순서로 겹쳐 쌓을까’의 문제다.</p>
       <p>세 갈래 사이에서 최근 부상하는 절충안이 <strong>전원과 데이터센터를 붙여 짓는(co-location)</strong> 방식이다. 혼잡한 공용 송전망을 거치지 않고 발전 설비 옆에 데이터센터를 세워, 계통 연계의 대기 행렬 자체를 우회하려는 시도다. 원자력 발전소 인접지나 전용 가스·지열 발전과 묶는 형태가 대표적이다. 송·변전 병목을 건너뛴다는 점에서 매력적이지만, 이 방식은 다른 논쟁을 부른다. 특정 발전량을 데이터센터가 사실상 독점하면 그만큼 공용 계통에 돌아갈 몫이 줄어, 지역 전체의 요금과 안정성에 영향을 준다는 지적이다. 병목을 우회하는 해법이 곧 형평성 문제를 재점화하는 셈이어서, 여기서도 앞서 본 ‘비용과 편익의 분배’라는 질문이 되돌아온다.</p>
-      <p>표에서 드러나는 구조는 명확하다. 근본적인 해법일수록 시간이 오래 걸리고, 즉시 적용 가능한 해법일수록 절감의 상한이 낮다. 그래서 어느 하나의 ‘은탄환’은 없다. 원자력·지열이 장기 기저부하를 깔고, 재생+저장이 중기 변동성을 흡수하며, PUE·스케줄링이 단기의 급한 불을 끄는 — 시간축이 다른 해법들을 겹쳐 쌓는 <strong>포트폴리오 전략</strong>만이 현실적이다.</p>
+      <p>표에서 드러나는 구조는 명확하다. 근본적인 해법일수록 시간이 오래 걸리고, 즉시 적용 가능한 해법일수록 절감의 상한이 낮다. 그래서 어느 하나의 ‘은탄환’은 없다. 원자력·지열이 장기 기저부하를 깔고, 재생+저장이 중기 변동성을 흡수하며, PUE·스케줄링이 단기의 급한 불을 끄는, 시간축이 다른 해법들을 겹쳐 쌓는 <strong>포트폴리오 전략</strong>만이 현실적이다.</p>
 
       <span class="chapter-label">맺음말</span>
       <h2>전자(電子)의 속도로 다시 그리는 미래</h2>
@@ -299,12 +299,12 @@
 
     <div class="read-next no-print">
         <div class="section-head" style="margin-bottom:20px;"><h2 style="font-size:1.3rem;">다음 글</h2></div>
-        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지 — 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다 — 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
+        <div class="grid grid-2" id="readNext" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/ontology-schema-first-knowledge-graph/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">23</span></div><span class="cat red">연구 회고</span><h3>데이터보다 스키마가 먼저다: 온톨로지가 지식그래프에 사 주는 네 가지</h3><p>지식그래프를 만들자는 회의는 데이터 이야기로 시작하지만, 첫 커밋에 들어가는 것은 데이터가 아니라 사전이다. 무엇을 클래스라 부를지, 어떤 것을 관계로 볼지, 같은 개체를 같다고 판정할 키를 무엇으로 삼을지. 데이터를 한 줄도 넣기 전에 정해야 하는 이 결정들은 회의만 길어지게 만드는 관료적 절차처럼 보인다. 그러나 국가주소정보 지식그래프를 국가 표준 온톨로지 위에 세우면서 나는 반대의 것을 배웠다. 스키마를 먼저 정하는 일은 지불이고, 그 대가로 사는 것이 분명히 있다는 것을.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a><a href="../../articles/address-graph-disaster-perception-stack/" class="post-card fade-up"><div class="thumb"><img class="ph " src="../../articles/address-graph-disaster-perception-stack/images/cover.svg" alt="" style="object-fit:cover;width:100%;height:100%;position:absolute;inset:0;"><span class="cat-pill red">Research · 회고</span><span class="num">22</span></div><span class="cat red">연구 회고</span><h3>어디서 무슨 일이 일어났는가: 주소 지식그래프와 멀티모달 재난 인지를 하나의 스택으로</h3><p>재난 현장의 언어는 주소로 들어온다. 그러나 판단은 영상과 센서로 이루어진다. 이 두 언어 사이에는 아무도 대신 메워 주지 않는 틈이 있다. 올해 나는 그 틈의 양쪽에 서는 소프트웨어 두 벌을 만들었다: 주소를 좌표와 관계로 푸는 지식그래프, 그리고 네 갈래 모달리티를 한 백본에서 읽는 인지 API. 이 글은 그 둘을 하나의 스택으로 세우려 한 시도와, 아직 못 한 것들에 대한 기록이다.</p><div class="meta"><span class="by">박대승</span><span class="dot-sep">17분 읽기</span></div></a></div>
       </div>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — AI의 진짜 한계는 전기다: 945 TWh 시대의 그리드-투-칩 병목</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · AI의 진짜 한계는 전기다: 945 TWh 시대의 그리드-투-칩 병목</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/ai-circular-financing-bubble/index.html"><span class="rd-pg-k">이전 글 · 기고문 · 15 / 23</span><span class="rd-pg-t">엔비디아에서 엔비디아로</span></a><a class="rd-pg-book" href="../../articles.html">기고문 목록</a><a class="rd-pg next" rel="next" href="../../articles/mcp-agent-interop-standard/index.html"><span class="rd-pg-k">다음 글 · 기고문 · 17 / 23</span><span class="rd-pg-t">AI의 HTTP가 된 프로토콜: MCP와 상호운용성 표준 전쟁</span></a></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">

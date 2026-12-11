@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>클로드 코드세션 스위처: 계정을 바꿔도 대화는 그대로다 - Daeseung Park Journal</title>
-<meta name="description" content="Claude Desktop·Claude Code에서 계정을 바꾸면 대화가 사라지는 이유와 해법. 대화 원문은 컴퓨터에 하나뿐이고 계정 폴더는 포인터일 뿐이라는 발견에서 출발한 Windows 도구 클로드 코드세션 스위처 — 통합연결, 컴퓨터 단위 백업·복원, 대화·Cowork 독립 정기 백업, 세션 탐색기, 설치·사용법과 한계까지 정리했다.">
+<meta name="description" content="Claude Desktop·Claude Code에서 계정을 바꾸면 대화가 사라지는 이유와 해법. 대화 원문은 컴퓨터에 하나뿐이고 계정 폴더는 포인터일 뿐이라는 발견에서 출발한 Windows 도구 클로드 코드세션 스위처. 통합연결, 컴퓨터 단위 백업·복원, 대화·Cowork 독립 정기 백업, 세션 탐색기, 설치·사용법과 한계까지 정리했다.">
 <link rel="canonical" href="https://daeseungpark.com/articles/claude-session-switcher/">
 <!-- seo-i18n:start -->
 <link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/claude-session-switcher/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="D. PARK Journal">
 <meta property="og:title" content="클로드 코드세션 스위처: 계정을 바꿔도 대화는 그대로다">
-<meta property="og:description" content="계정을 바꾸면 대화가 사라지는 것은 서버가 막아서가 아니었다. 대화 원문은 하나, 계정 폴더는 포인터일 뿐 — 이 발견으로 만든 Windows 도구의 특장점·활용 시나리오·사용법·설계 원칙을 스크린샷과 도해로 풀었다.">
+<meta property="og:description" content="계정을 바꾸면 대화가 사라지는 것은 서버가 막아서가 아니었다. 대화 원문은 하나, 계정 폴더는 포인터일 뿐. 이 발견으로 만든 Windows 도구의 특장점·활용 시나리오·사용법·설계 원칙을 스크린샷과 도해로 풀었다.">
 <meta property="og:url" content="https://daeseungpark.com/articles/claude-session-switcher/">
 <meta property="og:image" content="https://daeseungpark.com/articles/claude-session-switcher/images/cover.png">
 <meta property="og:locale" content="ko_KR">
@@ -57,7 +57,7 @@
 <div class="ticker no-print">
   <div class="container-x">
     <span class="label">Trending</span>
-    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게 — 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법 — Lexical…</a></div>
+    <div class="items" id="tickerItems" data-prerendered="1"><a href="../../articles/ontology-schema-first-knowledge-graph/">데이터보다 스키마가 먼저다</a><a href="../../articles/address-graph-disaster-perception-stack/">어디서 무슨 일이 일어났는가</a><a href="../../articles/genai-copyright-data-licensing/">학습이라는 이름의 채굴</a><a href="../../articles/ai-agent-reliability-evals/">데모는 되는데, 프로덕션에서 무너지는 이유</a><a href="../../articles/reasoning-models-test-time-compute/">더 키우기보다 더 생각하게: 테스트타임 컴퓨트…</a><a href="../../articles/rag-architectures-hallucination/">검색이 지능을 구원하는 네 가지 방법: Lexical…</a></div>
   </div>
 </div>
 
@@ -118,7 +118,7 @@
         </tbody>
       </table></div></div>
 
-      <p>이 네 가지를 풀려고 만든 것이 <strong>클로드 코드세션 스위처(Claude Session Switcher)</strong>다. Windows용 데스크톱 앱이고, Python과 customtkinter로 만들었으며, MIT 라이선스로 GitHub에 공개했다. 2026년 9월 29일에 공개판 v3.0.0을 올렸다. 이 글은 그 도구가 무엇이고, 무엇이 다른지, 어떤 상황에 쓰면 좋은지, 그리고 만들면서 어떤 사고를 냈고 거기서 무엇을 배웠는지를 한 번에 정리한 기록이다. 먼저 분명히 해 둔다 — 이것은 <strong>Anthropic의 공식 도구가 아니다.</strong> Claude, Claude Desktop, Claude Code는 Anthropic의 제품이고, 이 앱은 그 로컬 저장 구조를 관찰해서 만든 개인 프로젝트다.</p>
+      <p>이 네 가지를 풀려고 만든 것이 <strong>클로드 코드세션 스위처(Claude Session Switcher)</strong>다. Windows용 데스크톱 앱이고, Python과 customtkinter로 만들었으며, MIT 라이선스로 GitHub에 공개했다. 2026년 9월 29일에 공개판 v3.0.0을 올렸다. 이 글은 그 도구가 무엇이고, 무엇이 다른지, 어떤 상황에 쓰면 좋은지, 그리고 만들면서 어떤 사고를 냈고 거기서 무엇을 배웠는지를 한 번에 정리한 기록이다. 먼저 분명히 해 둔다: 이것은 <strong>Anthropic의 공식 도구가 아니다.</strong> Claude, Claude Desktop, Claude Code는 Anthropic의 제품이고, 이 앱은 그 로컬 저장 구조를 관찰해서 만든 개인 프로젝트다.</p>
 
       <span class="chapter-label">Chapter 2. 핵심 발견</span>
       <h2>대화는 하나, 계정은 포인터일 뿐이었다</h2>
@@ -157,7 +157,7 @@
             <path d="M300 293 C 380 293, 400 184, 456 176" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#csskod1r)"/>
             <text x="378" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#16306e">파일명으로 가리킴</text>
             <text x="384" y="314" text-anchor="middle" font-size="11" font-weight="700" fill="#8a1f15">✕ 가리키는 게 없다</text>
-            <text x="380" y="374" text-anchor="middle" font-size="12" fill="#4a5578">등록 파일 143개 전수 확인 — 안에 계정 ID도 조직 ID도 없다. 소유권은 파일이 놓인 폴더 위치가 전부다.</text>
+            <text x="380" y="374" text-anchor="middle" font-size="12" fill="#4a5578">등록 파일 143개 전수 확인: 안에 계정 ID도 조직 ID도 없다. 소유권은 파일이 놓인 폴더 위치가 전부다.</text>
           </g>
         </svg>
         <figcaption>그림 1. 대화 원문(<code>.jsonl</code>)은 컴퓨터에 딱 하나만 있고, 계정 폴더의 <code style="overflow-wrap:anywhere;">local_&lt;sessionId&gt;.json</code>은 그 파일을 파일명으로 가리키는 포인터다. 개인 계정 폴더에 포인터가 없으면 그 계정의 사이드바에만 대화가 “없어” 보인다. README의 포인터 관계도를 사이트용으로 다시 그렸다.</figcaption>
@@ -170,7 +170,7 @@
 
       <p>여기서 두 가지가 곧바로 따라 나온다. 첫째, “대화를 계정 사이에 옮긴다”는 말 자체가 틀렸다. 옮길 것이 없다. 빠진 계정 폴더에 포인터만 심으면 된다. 그래서 이 기능의 이름을 <strong>통합연결</strong>로 지었다. 둘째, 한 번 연결하면 끝이다. 어느 계정에서 그 대화를 이어 가든 원문 파일 하나가 자랄 뿐이라, 다른 계정에서도 최신 내용이 자동으로 보인다. 다시 옮길 일이 생기지 않는다.</p>
 
-      <h3>“다른 조직” 문구의 반전 — 그리고 정직한 유보</h3>
+      <h3>“다른 조직” 문구의 반전, 그리고 정직한 유보</h3>
       <p>그렇다면 그 문구는 무엇이었나. 세션 열기 경로를 따라가 보면 <code>listCliSessions</code>, <code>readCliTranscript</code>, <code>resumeCliSession</code>까지 전부 로컬 파일 입출력이고 네트워크 호출이 없다. 네이티브 쪽이 실패를 보고할 때 쓰는 사유는 <code>running</code> · <code>liveness_unknown</code> · <code style="overflow-wrap:anywhere;">workspace_untrusted</code> · <code>folder_missing</code> · <code>failed</code> 다섯 개뿐이고, “조직 불일치”에 해당하는 코드는 없다. 존재하지 않는 코드는 반환될 수 없다. 그래서 나는 그 문구를, 다른 이유로 실패했을 때 웹 프런트가 “아마 이거겠지” 하고 띄우는 <strong>추측성 폴백 안내</strong>라고 본다.</p>
       <div class="callout"><b>근거 등급을 밝혀 둔다.</b> 등록 파일에 계정 필드가 없다는 것(143개 전수)과 전사에 조직 정보가 없다는 것(984파일 1.10GB 전수)은 전수 스캔으로 확인한 사실이다. 실패 사유가 다섯 개뿐이라는 것은 번들 코드를 직접 읽어 확인했다. 그러나 “다른 조직” 문구가 웹 프런트의 폴백이라는 결론은 <strong>소거법에 의한 강한 추론</strong>이다. 네이티브 쪽에 그런 판정 로직이 없다는 것은 확정이지만, 웹 번들을 직접 열어 그 문자열의 출처 코드를 짚지는 못했다. 이 글에서도 그 수준 이상으로 단정하지 않는다.</div>
       <p>실제로 세션이 안 열리는 원인은 거의 항상 저 다섯 개 중 하나였다. 흔한 것은 그 PC에 작업 폴더가 없는 경우(<code>folder_missing</code>)나 작업 폴더가 신뢰 목록에 없는 경우(<code style="overflow-wrap:anywhere;">workspace_untrusted</code>)라고 짐작하지만, 어느 것이 가장 잦은지는 통계로 확인하지 않았다. 문구를 증거로 착각한 것이 오진의 핵심이었다는 점만은 분명하다.</p>
@@ -191,7 +191,7 @@
 
       <figure>
         <a href="images/01_link.png" target="_blank" rel="noopener" style="display:block;"><img src="images/01_link.png" alt="클로드 코드세션 스위처의 세션 통합연결 화면. 지금 로그인된 계정, 연결 안 된 대화 4개와 Cowork 2개 요약, 지금 통합연결 버튼, 아직 연결 안 된 대화 목록, 이 컴퓨터의 계정 세 개가 보인다" width="2122" height="1406" loading="lazy" style="width:100%;height:auto;display:block;border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);"></a>
-        <figcaption>그림 2. 메인 화면인 세션 통합연결. “연결 안 된 대화 4개, Cowork 2개 — 총 12곳에 연결이 빠져 있습니다”라는 요약 아래 <em>지금 통합연결</em> 버튼이 있고, 오른쪽에는 이 컴퓨터에 한 번이라도 로그인한 계정이 모두 나열된다. 스크린샷은 모두 가짜 데모 데이터로 찍은 것이다(이미지를 누르면 원본 크기).</figcaption>
+        <figcaption>그림 2. 메인 화면인 세션 통합연결. “연결 안 된 대화 4개, Cowork 2개, 총 12곳에 연결이 빠져 있습니다”라는 요약 아래 <em>지금 통합연결</em> 버튼이 있고, 오른쪽에는 이 컴퓨터에 한 번이라도 로그인한 계정이 모두 나열된다. 스크린샷은 모두 가짜 데모 데이터로 찍은 것이다(이미지를 누르면 원본 크기).</figcaption>
       </figure>
 
       <p>통합연결 화면은 숫자 세 개를 일부러 구분해서 보여 준다. 이 컴퓨터의 대화 전체, 그중 Claude Desktop에 등록되어 연결 대상이 되는 것, 그리고 등록 정보가 없어 연결 대상이 아닌 것. 이 셋이 섞이면 “미연결 N개”라는 숫자를 믿을 수 없게 된다. 실제로 한 번 섞였고, 그때 실사용 환경에서 <strong>미연결 86건 중 78건이 허수</strong>로 잡혔다. 그 이야기는 7장에서 다시 한다.</p>
@@ -224,7 +224,7 @@
             <text x="575" y="249" text-anchor="middle" font-size="12.5" fill="#3d4560">사이드바에 올릴 근거가 없어</text>
             <text x="575" y="266.5" text-anchor="middle" font-size="11" fill="#3d4560">연결 대상은 아니다</text>
             <text x="575" y="284" text-anchor="middle" font-size="11" fill="#3d4560">단, 백업에는 포함되고 탐색기에도 보인다</text>
-            <text x="380" y="336" text-anchor="middle" font-size="12" fill="#4a5578">세 숫자가 섞이면 '미연결 N개'를 믿을 수 없게 된다 — 실제로 한 번 섞여서 허수가 났다.</text>
+            <text x="380" y="336" text-anchor="middle" font-size="12" fill="#4a5578">세 숫자가 섞이면 '미연결 N개'를 믿을 수 없게 된다. 실제로 한 번 섞여서 허수가 났다.</text>
           </g>
         </svg>
         <figcaption>그림 3. 대화 18개 = 등록된 16개(연결 대상) + 미등록 2개. 등록된 16개는 다시 “이미 모든 계정에 연결됨 12개”와 “빠진 곳이 있음 4개”로 나뉜다. 그림 2의 데모 화면과 같은 숫자다.</figcaption>
@@ -233,14 +233,14 @@
       <span class="chapter-label">Chapter 4. 특장점</span>
       <h2>무엇이 다른가</h2>
 
-      <h3>① 통합연결 — 방향이 없는 합집합, 그리고 멱등</h3>
+      <h3>① 통합연결: 방향이 없는 합집합, 그리고 멱등</h3>
       <p>처음 설계는 “마스터 계정을 하나 골라 나머지 계정 전부에 세션을 뿌리는” 배포 모델이었다. 그러다 사용자로서의 내가 한 말이 설계를 뒤집었다. 배포가 필요 없다, 그냥 연결만 해 주면 되는 것이다. 지금의 통합연결은 방향이 없다. 모든 계정의 합집합을 만들고, 각 계정에서 빠진 곳만 채운다. A 계정에만 있던 대화도, B 계정에만 있던 대화도 한 번에 전부 연결된다. 그리고 멱등이다. 이미 연결된 것은 건너뛰므로, 새 대화가 생기면 그냥 다시 누르면 된다.</p>
 
       <figure>
         <svg viewBox="0 0 760 318" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="통합연결 전 각 계정의 대화가 16·12·12개로 달랐다가, 통합연결 후 세 계정 모두 16개의 합집합이 되는 비교 도식" style="width:100%;height:auto;display:block;">
           <rect x="0" y="0" width="760" height="318" rx="14" fill="#fbfcff" stroke="#e2e7f5" stroke-width="1"/>
           <defs><marker id="csskod2g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f8a4c"/></marker></defs>
-          <text x="380" y="26" text-anchor="middle" font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#1a2350">통합연결 전과 후 — 방향 없이 합집합으로</text>
+          <text x="380" y="26" text-anchor="middle" font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#1a2350">통합연결 전과 후: 방향 없이 합집합으로</text>
           <g font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif">
             <rect x="20" y="46" width="330" height="222" rx="12" fill="#f4f5f9" stroke="#9aa3bb" stroke-width="1.6"/>
             <text x="185" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2350">통합연결 전</text>
@@ -257,7 +257,7 @@
             <rect x="156" y="204" width="112.5" height="18" rx="4" fill="#8a93a8"/>
             <text x="314" y="217" text-anchor="start" font-size="12" font-weight="700" fill="#22305e">12개</text>
             <rect x="410" y="46" width="330" height="222" rx="12" fill="#e6f5ec" stroke="#1f8a4c" stroke-width="1.6"/>
-            <text x="575" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2350">통합연결 후 — 합집합</text>
+            <text x="575" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2350">통합연결 후: 합집합</text>
             <text x="426" y="109" text-anchor="start" font-size="12.5" font-weight="700" fill="#22305e">회사 계정</text>
             <rect x="546" y="96" width="150" height="18" rx="4" fill="#e3e7f1"/>
             <rect x="546" y="96" width="150" height="18" rx="4" fill="#1f8a4c"/>
@@ -314,7 +314,7 @@
             <text x="366" y="80" text-anchor="middle" font-size="11" fill="#125c32">파일명(sessionId) 유지</text>
             <text x="366" y="226" text-anchor="middle" font-size="11.5" font-weight="700" fill="#8a1f15">✕ 필요한 필드만 합성</text>
             <text x="366" y="242" text-anchor="middle" font-size="11" fill="#8a1f15">8필드 + 새 sessionId</text>
-            <text x="380" y="280" text-anchor="middle" font-size="12" fill="#4a5578">예외는 Cowork 하나 — 등록 파일에 accountName·emailAddress가 실제로 있어 그 두 필드만 대상 계정 값으로 바꿔 쓴다.</text>
+            <text x="380" y="280" text-anchor="middle" font-size="12" fill="#4a5578">예외는 Cowork 하나. 등록 파일에 accountName·emailAddress가 실제로 있어 그 두 필드만 대상 계정 값으로 바꿔 쓴다.</text>
           </g>
         </svg>
         <figcaption>그림 5. 바이트 그대로 복사하면 포크 체인과 모르는 필드까지 유지된다. 필요한 필드만 합성하면 사용자 눈에는 “세션이 떴다”로 보이지만 조용히 망가진다. Cowork만은 등록 파일에 계정 이름과 이메일이 실제로 들어 있어(190개 전수 확인) 그 두 필드만 대상 계정 값으로 바꿔 쓴다.</figcaption>
@@ -332,7 +332,7 @@
         <svg viewBox="0 0 760 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="복원할 대화가 이미 있는지, 내용이 다른지에 따라 새로 쓰기·건너뛰기·합치기·덮어쓰기로 갈리는 충돌 처리 흐름도" style="width:100%;height:auto;display:block;">
           <rect x="0" y="0" width="760" height="470" rx="14" fill="#fbfcff" stroke="#e2e7f5" stroke-width="1"/>
           <defs><marker id="csskod5k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5a6488"/></marker></defs>
-          <text x="380" y="26" text-anchor="middle" font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#1a2350">겹치는 대화 처리 — 기본은 합치기</text>
+          <text x="380" y="26" text-anchor="middle" font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#1a2350">겹치는 대화 처리: 기본은 합치기</text>
           <g font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif">
             <rect x="290" y="44" width="180" height="40" rx="10" fill="#2b2f52" stroke="#6366f1" stroke-width="1.8"/>
             <text x="380" y="68.68" text-anchor="middle" font-size="13" font-weight="700" fill="#eef0ff">복원할 대화</text>
@@ -377,7 +377,7 @@
 
       <figure>
         <a href="images/03_schedule.png" target="_blank" rel="noopener" style="display:block;"><img src="images/03_schedule.png" alt="정기 백업 화면. 보관 개수 설정, 대화(Code)와 Cowork 카드가 좌우로 나뉘어 각각 수시 감시·매일 정해진 시각·지정 시간대에만 방식 선택, 확인 주기, 요일 체크, 변경이 있을 때만 옵션, 빠른 설정이 보인다" width="2122" height="1406" loading="lazy" style="width:100%;height:auto;display:block;border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);"></a>
-        <figcaption>그림 8. 정기 백업 화면. 대화(Code)는 360분마다, Cowork은 1440분마다처럼 서로 다른 주기를 줄 수 있고, “일과 후 한 번”, “밤에 한 번”, “업무시간 밖에서만” 같은 빠른 설정이 있다. 앱을 켜자마자 백업하지는 않는다 — 켠 시점을 기준으로 삼고 그 뒤의 변경부터 신호로 본다.</figcaption>
+        <figcaption>그림 8. 정기 백업 화면. 대화(Code)는 360분마다, Cowork은 1440분마다처럼 서로 다른 주기를 줄 수 있고, “일과 후 한 번”, “밤에 한 번”, “업무시간 밖에서만” 같은 빠른 설정이 있다. 앱을 켜자마자 백업하지는 않는다. 켠 시점을 기준으로 삼고 그 뒤의 변경부터 신호로 본다.</figcaption>
       </figure>
 
       <p>이 판정 로직은 시계도 파일도 만지지 않는 <strong>순수 함수</strong>로 분리했다. 현재 시각과 마지막 실행 시각, 마지막 변경 시각을 인자로 받아 “지금 돌릴지”만 돌려준다. 덕분에 “밤 11시에 제대로 도는가”를 밤 11시까지 기다리지 않고 검증할 수 있고, 실제로 34개 항목으로 요일·시간대·자정 넘김·조용해질 때까지 기다리기·종류별 독립을 확인한다. 백업이 실패하면 기준점을 올리지 않는다. 올려 버리면 “변경 없음”으로 판정되어 영영 재시도하지 않기 때문이다.</p>
@@ -386,7 +386,7 @@
         <svg viewBox="0 0 760 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="정기 백업이 30초마다 켜짐·요일·시각 조건·변경 여부·조용한 시간 조건을 차례로 확인하고 모두 통과할 때만 백업을 실행하는 판정 흐름도" style="width:100%;height:auto;display:block;">
           <rect x="0" y="0" width="760" height="600" rx="14" fill="#fbfcff" stroke="#e2e7f5" stroke-width="1"/>
           <defs><marker id="csskod7s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5a6488"/></marker><marker id="csskod7n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8a93a8"/></marker></defs>
-          <text x="380" y="26" text-anchor="middle" font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#1a2350">정기 백업 판정 — 대화와 Cowork이 각자 따로 돈다</text>
+          <text x="380" y="26" text-anchor="middle" font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="15" font-weight="700" fill="#1a2350">정기 백업 판정: 대화와 Cowork이 각자 따로 돈다</text>
           <g font-family="'Segoe UI','Noto Sans KR','Apple SD Gothic Neo',sans-serif">
             <rect x="110" y="46" width="380" height="38" rx="10" fill="#2b2f52" stroke="#6366f1" stroke-width="1.8"/>
             <text x="300" y="69.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#eef0ff">30초마다 확인</text>
@@ -430,7 +430,7 @@
             <text x="310" y="502" text-anchor="start" font-size="11" font-weight="700" fill="#4a5578">예</text>
             <rect x="110" y="518" width="380" height="44" rx="10" fill="#e6f5ec" stroke="#1f8a4c" stroke-width="1.8"/>
             <text x="300" y="544.68" text-anchor="middle" font-size="13" font-weight="700" fill="#125c32">백업 실행 → 보관 개수 정리</text>
-            <text x="380" y="586" text-anchor="middle" font-size="11.5" fill="#4a5578">판정은 시계도 파일도 만지지 않는 순수 함수 — '밤 11시에 도는가'를 밤 11시까지 기다리지 않고 34항목으로 검증</text>
+            <text x="380" y="586" text-anchor="middle" font-size="11.5" fill="#4a5578">판정은 시계도 파일도 만지지 않는 순수 함수: '밤 11시에 도는가'를 밤 11시까지 기다리지 않고 34항목으로 검증</text>
           </g>
         </svg>
         <figcaption>그림 9. 정기 백업 판정 흐름. 30초마다 깨어나 다섯 조건을 차례로 확인하고, 하나라도 “아니오”면 아무것도 하지 않는다. README의 판정 흐름도를 한 열로 정리해 다시 그렸다.</figcaption>
@@ -444,7 +444,7 @@
         <figcaption>그림 10. 세션 탐색기. 등록되지 않은 대화까지 포함해 이 컴퓨터의 대화 18개가 계정 구분 없이 한 목록에 나온다.</figcaption>
       </figure>
 
-      <h3>⑦ 무엇을 절대 하지 않는가 — fail-closed 안전 설계</h3>
+      <h3>⑦ 무엇을 절대 하지 않는가: fail-closed 안전 설계</h3>
       <p>이 도구는 남의 대화 기록을 만지는 물건이라, 기능보다 “하지 않는 것”의 목록이 더 중요하다고 생각했다. 지금 지키는 원칙은 다음과 같다. 대부분이 실제 사고를 겪고 나서 생긴 규칙이다.</p>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
         <thead><tr><th>원칙</th><th>이유</th></tr></thead>
@@ -535,18 +535,18 @@
 
       <span class="chapter-label">Chapter 6. 설치와 사용법</span>
       <h2>다운로드부터 첫 연결까지</h2>
-      <p><strong>1단계 — 받기.</strong> GitHub 릴리스 페이지에서 <code style="overflow-wrap:anywhere;">ClaudeSessionSwitcher-v3.0.0.exe</code>(약 32MB)를 내려받아 실행하면 끝이다. 설치 과정이 없다. 설정과 로그는 <code style="overflow-wrap:anywhere;">%APPDATA%\ClaudeSessionSwitcherV2\</code>에 저장된다. 요구 사항은 Windows 10/11과 설치된 Claude Desktop이다. 소스로 돌리고 싶다면 Python 3.10 이상에서 다음과 같이 한다.</p>
+      <p><strong>1단계: 받기.</strong> GitHub 릴리스 페이지에서 <code style="overflow-wrap:anywhere;">ClaudeSessionSwitcher-v3.0.0.exe</code>(약 32MB)를 내려받아 실행하면 끝이다. 설치 과정이 없다. 설정과 로그는 <code style="overflow-wrap:anywhere;">%APPDATA%\ClaudeSessionSwitcherV2\</code>에 저장된다. 요구 사항은 Windows 10/11과 설치된 Claude Desktop이다. 소스로 돌리고 싶다면 Python 3.10 이상에서 다음과 같이 한다.</p>
       <pre style="overflow-x:auto;font-size:.8rem;line-height:1.55;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 16px;margin:0 0 1.45em;">git clone https://github.com/UniverseMaker/Claude-Desktop-Application-Cowork-and-Code-Session-Transfer.git
 cd Claude-Desktop-Application-Cowork-and-Code-Session-Transfer
 pip install -r requirements.txt
 python main.py</pre>
-      <p><strong>2단계 — 현재 계정 확인.</strong> 앱을 켜면 통합연결 화면 맨 위에 “지금 로그인된 계정”이 Desktop 기준으로 표시된다(그림 2). 자동 감지가 틀렸다면 <em>수정</em>으로 바로잡고, <em>별명</em>으로 계정에 사람이 읽는 이름을 붙인다. 오른쪽의 “이 컴퓨터의 계정” 목록에서 계정마다 Code·Cowork 개수를 볼 수 있다.</p>
-      <p><strong>3단계 — 통합연결.</strong> <em>지금 통합연결</em>을 누른다. 일부만 연결하고 싶으면 <em>골라서 연결...</em>, 현황만 다시 계산하려면 <em>다시 확인</em>이다. 그다음 <strong>Claude Desktop을 재시작</strong>한다. 화면 오른쪽 위의 <em>Claude 강제 재시작</em>을 써도 된다. 이제 다른 계정으로 로그인해도 같은 대화 목록이 보인다.</p>
-      <p><strong>4단계 — 백업.</strong> 백업/복원 화면 왼쪽이 내보내기, 오른쪽이 가져오기다. 담을 것(대화·Cowork)을 고르고 <em>대화 골라서 백업...</em> 또는 <em>전부 백업</em>을 누른다. 압축(zip) 여부와 보관 위치도 여기서 정한다.</p>
+      <p><strong>2단계: 현재 계정 확인.</strong> 앱을 켜면 통합연결 화면 맨 위에 “지금 로그인된 계정”이 Desktop 기준으로 표시된다(그림 2). 자동 감지가 틀렸다면 <em>수정</em>으로 바로잡고, <em>별명</em>으로 계정에 사람이 읽는 이름을 붙인다. 오른쪽의 “이 컴퓨터의 계정” 목록에서 계정마다 Code·Cowork 개수를 볼 수 있다.</p>
+      <p><strong>3단계: 통합연결.</strong> <em>지금 통합연결</em>을 누른다. 일부만 연결하고 싶으면 <em>골라서 연결...</em>, 현황만 다시 계산하려면 <em>다시 확인</em>이다. 그다음 <strong>Claude Desktop을 재시작</strong>한다. 화면 오른쪽 위의 <em>Claude 강제 재시작</em>을 써도 된다. 이제 다른 계정으로 로그인해도 같은 대화 목록이 보인다.</p>
+      <p><strong>4단계: 백업.</strong> 백업/복원 화면 왼쪽이 내보내기, 오른쪽이 가져오기다. 담을 것(대화·Cowork)을 고르고 <em>대화 골라서 백업...</em> 또는 <em>전부 백업</em>을 누른다. 압축(zip) 여부와 보관 위치도 여기서 정한다.</p>
 
       <figure>
         <a href="images/02_transfer.png" target="_blank" rel="noopener" style="display:block;"><img src="images/02_transfer.png" alt="백업/복원 화면. 위에 백업 보관 위치와 압축(zip) 옵션, 왼쪽에 이 컴퓨터에서 내보내기(담을 것 체크, 대화 골라서 백업 버튼, 이 컴퓨터의 대화 목록), 오른쪽에 다른 컴퓨터에서 가져오기(백업 목록, 이 백업에서 복원, 파일에서 버튼)가 있다" width="2122" height="1406" loading="lazy" style="width:100%;height:auto;display:block;border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);"></a>
-        <figcaption>그림 12. 백업/복원 화면. 계정을 고르는 칸이 없다 — “대화는 컴퓨터에 하나뿐”이라는 문장이 화면 안내문에 그대로 들어 있다. 목록 맨 위의 “(등록되지 않은 대화)”도 백업 대상이다. 게시용 이미지에서는 보관 위치 경로의 사용자 폴더 부분을 <code>%USERPROFILE%</code>로 가렸다.</figcaption>
+        <figcaption>그림 12. 백업/복원 화면. 계정을 고르는 칸이 없다: “대화는 컴퓨터에 하나뿐”이라는 문장이 화면 안내문에 그대로 들어 있다. 목록 맨 위의 “(등록되지 않은 대화)”도 백업 대상이다. 게시용 이미지에서는 보관 위치 경로의 사용자 폴더 부분을 <code>%USERPROFILE%</code>로 가렸다.</figcaption>
       </figure>
 
       <p>골라서 백업할 때는 선택 창이 뜬다. 기본은 <strong>전부 선택</strong>이고 빼고 싶은 것만 체크를 풀면 된다. 종류(대화/Cowork) 필터, 제목 검색, 여러 줄을 끌어서 고른 뒤 스페이스바로 한꺼번에 토글하는 기능이 있다. 전체 선택은 검색으로 걸러 “보이는 항목”에만 적용된다. 화면에 없는 항목까지 건드리면 사용자가 모르는 변경이 생기기 때문이다.</p>
@@ -556,11 +556,11 @@ python main.py</pre>
         <figcaption>그림 13. 백업할 대화 선택 창. 23개 중 23개가 기본 선택되어 있다. 이 목록은 항목마다 위젯을 여러 개 만들던 구현을 Treeview로 바꾼 뒤 1,000개가 넘어도 0.4초 안에 열린다.</figcaption>
       </figure>
 
-      <p><strong>5단계 — 복원.</strong> 다른 컴퓨터에서는 가져오기 쪽에서 백업을 고르면 안에 무엇이 들어 있는지 먼저 보여 준다. <em>이 백업에서 복원...</em> 또는 <em>파일에서...</em>를 누르면, 겹치는 대화가 있을 때 그림 6의 창이 뜬다. 그대로 두면 합치기다. 복원이 끝나면 통합연결이 자동으로 돈다. 마지막으로 Claude Desktop을 재시작한다.</p>
-      <p><strong>6단계 — 정기 백업.</strong> 정기 백업 화면에서 대화와 Cowork 카드를 각각 켜고 방식을 고른다(그림 8). 그리고 사이드바의 <strong>트레이에 상주</strong>를 켜 둔다. 이 프로그램이 꺼져 있으면 정기 백업도 돌지 않는다.</p>
+      <p><strong>5단계: 복원.</strong> 다른 컴퓨터에서는 가져오기 쪽에서 백업을 고르면 안에 무엇이 들어 있는지 먼저 보여 준다. <em>이 백업에서 복원...</em> 또는 <em>파일에서...</em>를 누르면, 겹치는 대화가 있을 때 그림 6의 창이 뜬다. 그대로 두면 합치기다. 복원이 끝나면 통합연결이 자동으로 돈다. 마지막으로 Claude Desktop을 재시작한다.</p>
+      <p><strong>6단계: 정기 백업.</strong> 정기 백업 화면에서 대화와 Cowork 카드를 각각 켜고 방식을 고른다(그림 8). 그리고 사이드바의 <strong>트레이에 상주</strong>를 켜 둔다. 이 프로그램이 꺼져 있으면 정기 백업도 돌지 않는다.</p>
 
       <span class="chapter-label">Chapter 7. 동작 원리 심화</span>
-      <h2>왜 이게 되는가 — Cowork와 Code의 비대칭</h2>
+      <h2>왜 이게 되는가: Cowork와 Code의 비대칭</h2>
       <p>개발 초기에 가장 헷갈렸던 것은 Cowork(에이전트 모드) 작업은 폴더째 복사하면 다른 계정에서도 잘 열리는데, 왜 Code 세션만 안 되느냐였다. 답은 두 트리의 구조가 비대칭이라는 데 있었다.</p>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
         <thead><tr><th>항목</th><th>Cowork</th><th>Code</th></tr></thead>
@@ -623,7 +623,7 @@ python main.py</pre>
       <p><strong>플러그인 폴더를 계정으로 착각했다.</strong> Cowork 트리 바로 밑에 UUID가 아닌 <code>skills-plugin</code> 폴더가 있었고, 두 단계 폴더 구조만 보던 코드는 이걸 정상 계정 넷으로 보고 플러그인 저장소에 사용자 세션을 뿌렸다. 이제 계정·조직 자리 <strong>둘 다</strong> 표준 하이픈 UUID 형식일 때만 계정으로 인정한다. 이미 들어간 데이터는 지우지 않았다. 삭제는 사용자가 결정할 일이다.</p>
       <p><strong>미연결 숫자가 부풀었다.</strong> Cowork 폴더만 있고 Code 폴더는 없는 계정/조직 쌍까지 연결 대상으로 세는 바람에, 멀쩡히 연결된 대화가 “빠졌다”로 표시됐다. 미연결 86건 중 78건이 허수였다. Cowork 폴더는 이 앱의 예전 버전이 복제해 놓은 것일 수 있어 그 쌍이 진짜라는 증거가 못 된다. 연결 대상을 Code 폴더가 실제로 있는 쌍으로 한정해 바로잡았다.</p>
       <p><strong>테스트가 내 실데이터를 건드렸다.</strong> 두 번이나 그랬다. 경로 상수를 모듈마다 사본으로 들고 있는데 일부만 바꿔 놓은 탓이다. 그 뒤로 모든 격리 테스트는 경로를 참조하는 모듈을 전부 세어 덮어쓰고 <code>assert</code>로 확인한 뒤에야 돈다. 그리고 <strong>백업이 디스크 40GB를 먹은</strong> 적도 있다. 기본 백업 위치가 실행 파일 옆이어서 버전 폴더마다 백업이 쌓였고, C 드라이브 여유가 230MB까지 떨어져 실행 파일이 아예 뜨지 않았다. 지금 백업은 문서 폴더 아래로 간다. 같은 초에 백업을 두 번 만들면 앞의 zip을 조용히 덮어쓰던 버그는 공개 배포 직전, 데모용 백업 두 개를 만들다 하나가 사라져서 발견했다.</p>
-      <div class="callout"><b>사고에서 남은 설계 원칙.</b> ① 원본은 바이트 그대로 — 재구성하지 않는다, 우리가 모르는 필드가 24개 넘게 있다. ② 삭제보다 남기기. ③ 되돌릴 수 없는 쓰기 전에는 스냅샷, 스냅샷이 실패하면 쓰지 않는다(fail-closed). ④ 대상이 자기 원본을 갖고 있으면 손대지 않는다. ⑤ 추측을 확정처럼 보여 주지 않는다. ⑥ 양쪽을 비교할 때는 같은 헬퍼를 쓴다. ⑦ <code>None</code>(전부)과 <code>[]</code>(아무것도 안 함)를 섞지 않는다 — 섞으면 “체크를 다 풀었는데 전부 실행됐다”가 된다.</div>
+      <div class="callout"><b>사고에서 남은 설계 원칙.</b> ① 원본은 바이트 그대로: 재구성하지 않는다, 우리가 모르는 필드가 24개 넘게 있다. ② 삭제보다 남기기. ③ 되돌릴 수 없는 쓰기 전에는 스냅샷, 스냅샷이 실패하면 쓰지 않는다(fail-closed). ④ 대상이 자기 원본을 갖고 있으면 손대지 않는다. ⑤ 추측을 확정처럼 보여 주지 않는다. ⑥ 양쪽을 비교할 때는 같은 헬퍼를 쓴다. ⑦ <code>None</code>(전부)과 <code>[]</code>(아무것도 안 함)를 섞지 않는다. 섞으면 “체크를 다 풀었는데 전부 실행됐다”가 된다.</div>
 
       <span class="chapter-label">Chapter 9. 한계와 주의</span>
       <h2>아직 확인하지 못한 것들</h2>
@@ -654,9 +654,9 @@ python main.py</pre>
         <h4>참고</h4>
         <ol>
           <li>박대승(UniverseMaker), 「클로드 코드세션 스위처 · Claude Session Switcher」 README (한국어·English). 저장 구조, 화면별 기능, 동작 원리, 안전 설계, 검증 172항목과 실데이터 백업 실측, 한계. 스크린샷 6장은 모두 가짜 데모 데이터로 촬영. <a href="https://github.com/UniverseMaker/Claude-Desktop-Application-Cowork-and-Code-Session-Transfer" target="_blank" rel="noopener" style="overflow-wrap:anywhere;">github.com/UniverseMaker/…Session-Transfer</a></li>
-          <li>같은 저장소, 릴리스 노트 「v3.0.0 — 세션 통합연결 · 컴퓨터 단위 백업 · 종류별 정기 백업」(2026-09-29). 미연결 허수 86→78, 선택 창 28초 이상→0.41초, <code>.jsonl</code> 992개 중 946개 보조 기록, 제거된 기능 목록. <a href="https://github.com/UniverseMaker/Claude-Desktop-Application-Cowork-and-Code-Session-Transfer/releases/tag/v3.0.0" target="_blank" rel="noopener">releases/tag/v3.0.0</a></li>
+          <li>같은 저장소, 릴리스 노트 「v3.0.0: 세션 통합연결 · 컴퓨터 단위 백업 · 종류별 정기 백업」(2026-09-29). 미연결 허수 86→78, 선택 창 28초 이상→0.41초, <code>.jsonl</code> 992개 중 946개 보조 기록, 제거된 기능 목록. <a href="https://github.com/UniverseMaker/Claude-Desktop-Application-Cowork-and-Code-Session-Transfer/releases/tag/v3.0.0" target="_blank" rel="noopener">releases/tag/v3.0.0</a></li>
           <li>같은 프로젝트의 개발 문서 「핵심 기술: Claude Code 세션을 계정 간에 옮기는 법」·「개발 진행 상황과 문제 해결 과정」(비공개 작업 문서). 등록 파일 143개·Cowork 등록 파일 190개·전사 984파일 1.10GB 전수 스캔, 실패 사유 다섯 가지, 근거 등급과 “확인되지 않은 것” 목록, 사고 기록. 이 글의 근거 등급 서술은 이 문서의 구분을 그대로 따랐다.</li>
-          <li>같은 저장소 <code>tests/README.md</code> — 검증 스크립트 여섯 개의 항목 수와 격리 원칙, 데모 데이터 환경(계정 3개·대화 18개·Cowork 5개) 생성 스크립트.</li>
+          <li>같은 저장소 <code>tests/README.md</code>: 검증 스크립트 여섯 개의 항목 수와 격리 원칙, 데모 데이터 환경(계정 3개·대화 18개·Cowork 5개) 생성 스크립트.</li>
           <li>Claude, Claude Desktop, Claude Code는 Anthropic의 제품이다. 이 글의 내부 구조 서술은 공식 문서가 아니라 로컬 파일과 앱 번들을 관찰한 결과이며, 조사 시점의 특정 빌드 기준이다.</li>
         </ol>
       </div>
@@ -683,7 +683,7 @@ python main.py</pre>
       
     </div>
 </article>
-<div class="print-footer">Daeseung Park · D. PARK Journal — 클로드 코드세션 스위처: 계정을 바꿔도 대화는 그대로다</div>
+<div class="print-footer">Daeseung Park · D. PARK Journal · 클로드 코드세션 스위처: 계정을 바꿔도 대화는 그대로다</div>
       <nav class="rd-pager" aria-label="이전 글·다음 글"><a class="rd-pg prev" rel="prev" href="../../articles/windows11-classic-context-menu/index.html"><span class="rd-pg-k">이전 글 · 블로그 · 10 / 11</span><span class="rd-pg-t">윈도우11 우클릭 시 “추가옵션보기”를 기본으로 설정하기</span></a><a class="rd-pg-book" href="../../articles.html?cat=blog">블로그 목록</a><span class="rd-pg next is-end"><span class="rd-pg-k">목록의 끝</span><span class="rd-pg-t">마지막 글</span></span></nav>
     </div>
     <aside class="rd-aside" aria-label="글 정보">
