@@ -18,7 +18,7 @@
     detail: "Open detail page →", research: "See it in the project list →", profile: "Open profile →",
     ext: { doi: "DOI ↗", ieee: "IEEE Xplore ↗", patent: "Google Patents ↗", github: "GitHub ↗" },
     fieldNodes: function (n) { return n + " items in this field"; }, fields: "Fields", interests: "Fields & topics",
-    pathsH: "Projects reached through evidence links", noPath: "No project is reached through evidence links — none is invented.",
+    pathsH: "Projects reached through evidence links", noPath: "No project is reached through evidence links, and none is invented.",
     close: "Close card", why: "Basis: ", more: function (n) { return "Show " + n + " more"; }, toList: "Show in list view →",
     noMatch: "No matching node", stat: function (n, l, e) { return n + " nodes · " + l + " links · " + e + " evidence"; },
     loading: "Loading the graph…", d3fail: "The graph library could not be loaded. The list view is shown instead.",

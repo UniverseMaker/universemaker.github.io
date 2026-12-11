@@ -243,7 +243,7 @@
    "title": "텍스트 기반 건강상담 데이터의 BERT 분류 성능 연구",
    "titleEn": "A Study of BERT-Based Classification Performance of Text-Based Health Counseling Data",
    "sub": "SCIE",
-   "meta": "SCIE · CMES (Computer Modeling in Engineering & Sciences) · 2022.09.29 · 공동저자(제2저자) · IF 2.9",
+   "meta": "SCIE · CMES: Computer Modeling in Engineering & Sciences · 2022.09.29 · 공동저자(제2저자) · IF 2.9",
    "summary": "비대면 의료 맥락에서 사용자가 자연어로 쓴 건강상담 글을 9개 진료과로 자동 분류한다. BERT를 CNN·LSTM·GRU·RNN과 비교했다.",
    "date": "2022.09.29",
    "url": "works/cmes-bert-health/",

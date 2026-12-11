@@ -237,7 +237,7 @@
    "label": "A Study of BERT-Based Classification Performance of Text-Based Health Counseling Data",
    "title": "A Study of BERT-Based Classification Performance of Text-Based Health Counseling Data",
    "sub": "SCIE",
-   "meta": "SCIE · CMES (Computer Modeling in Engineering & Sciences) · 2022.09.29 · Co-author (2nd author) · IF 2.9",
+   "meta": "SCIE · CMES: Computer Modeling in Engineering & Sciences · 2022.09.29 · Co-author (2nd author) · IF 2.9",
    "summary": "Automatically classifies users' natural-language health-counseling posts into nine medical departments in a non-face-to-face care context, comparing BERT against CNN, LSTM, GRU, and RNN.",
    "date": "2022.09.29",
    "url": "works/cmes-bert-health/",
