@@ -763,3 +763,5 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
   .proj-span { margin-top: 4px; }
 }
 @media (max-width: 640px) { .proj-row2 { grid-template-columns: minmax(0, 1fr); } .proj-side { grid-column: 1; } .proj-span, .proj-yrs { max-width: none; } }
+/* 12-11: 연도 표기 네 자리 통일 — 짧은 칸도 "2025"가 들어가게 막대 칸·연도 칸에 같은 최소 폭 */
+.proj-span b, .proj-yrs em { min-width: 34px; }
