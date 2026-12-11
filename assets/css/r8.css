@@ -787,3 +787,6 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
 [data-theme="dark"] .pfx-glow { box-shadow: 0 0 30px 5px rgba(140,160,255,.32), 0 0 0 1px rgba(140,160,255,.35); }
 [data-theme="dark"] .pfx-glow.beat { box-shadow: 0 0 20px 3px rgba(150,160,255,.28); }
 .pfx-confetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 60; }
+/* 12-11: 비검열 AI 줄에도 시범 기간(발리 줄과 같은 작은 회색 글씨) */
+#homePromo2 .pp-soon { white-space: nowrap; }
+@media (max-width: 640px) { #homePromo2 .pp-soon { display: block; margin: 4px 0 0 !important; } }
