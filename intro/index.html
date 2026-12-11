@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko" class="intro-lock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박대승 소개 | D. PARK Journal</title>
+<meta name="description" content="KAIST 연구원 박대승의 연구와 작업을 모션그래픽으로 소개하는 페이지. 대형언어모델, 시계열 예측, 대화형 AI, mmWave 실내측위.">
+<link rel="canonical" href="https://daeseungpark.com/intro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="D. PARK Journal">
+<meta property="og:title" content="박대승 소개 | D. PARK Journal">
+<meta property="og:description" content="KAIST 연구원 박대승의 연구와 작업을 모션그래픽으로 소개하는 페이지.">
+<meta property="og:url" content="https://daeseungpark.com/intro/">
+<meta property="og:image" content="https://daeseungpark.com/intro/assets/img/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.css">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.min.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.core.min.js">
+<link rel="stylesheet" href="assets/css/style.css?v=1986b4f9">
+<script type="importmap">
+{"imports":{
+ "three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.min.js",
+ "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"
+}}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1MMKKGR3MF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-1MMKKGR3MF");</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="poster" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="logo" href="https://daeseungpark.com/" aria-label="D. PARK Journal 홈">D<span class="dot">.</span> PARK <small>Journal</small></a>
+  <div class="badge"><a href="https://daeseungpark.com/">저널 홈으로</a></div>
+</header>
+<nav id="rail" aria-label="장 이동"></nav>
+<div id="hud" aria-hidden="true"><b id="hud-ch"></b><div id="hud-live">실시간 렌더 대기</div><canvas id="hud-spark" width="120" height="22"></canvas></div>
+<div class="ctl">
+  <button type="button" id="skip">건너뛰기 (Esc)</button>
+  <button type="button" id="sound" aria-pressed="false"><span>소리 꺼짐</span></button>
+</div>
+<div id="cursor" aria-hidden="true"></div>
+<div id="intro" aria-hidden="true">
+  <div class="i-logo">D<span class="dot">.</span> PARK<small>Journal</small></div>
+  <div class="i-sub"><img src="assets/img/profile.jpg" width="900" height="1259" alt=""><b>Daeseung Park · 박대승</b>AI &amp; Software Systems Engineer · KAIST</div>
+  <div class="i-bar" id="intro-bar"></div>
+</div>
+
+<main>
+  <section class="ch ch-hero" data-name="박대승">
+    <div class="stage">
+      <p class="live">프로필 사진 기반 입자 <b class="pcount">262,144</b>개<br>GPU 실시간 연산, 커서 반응</p>
+      <div class="hero-in">
+        <p class="eyebrow">AI &amp; Software Systems Engineer · KAIST</p>
+        <h1><span class="ln"><span>Daeseung</span></span><span class="ln"><span>Park<span class="ko">박대승</span></span></span></h1>
+        <div class="hero-row">
+          <div class="who"><img src="assets/img/profile.jpg" width="900" height="1259" alt="박대승 프로필 사진"></div>
+          <p class="lead"><strong>대형언어모델과 시계열 예측, 대화형 AI를 연구하는 KAIST 연구원</strong>문제의 본질을 코드로 옮기는 일을 합니다. 논문의 한 줄로 압축되기 전, 연구가 실제로 어떻게 흘러갔는지, 그 판단과 시행착오까지 기록합니다.</p>
+        </div>
+      </div>
+      <p class="hint">아래로 스크롤</p>
+    </div>
+  </section>
+
+  <section class="ch" data-name="AddressKG">
+    <div class="stage">
+      <div class="mega" aria-hidden="true">AddressKG <b>Neo4j</b></div>
+      <article class="panel r">
+        <p class="eyebrow">AI · R&amp;D</p>
+        <h2>AddressKG: 국가주소정보 지식그래프</h2>
+        <p class="meta">2026 · Neo4j · FastAPI · Python</p>
+        <p class="sum">도로명주소 데이터를 노드와 링크로 분해해 Neo4j 위에 세운 주소 지식그래프. 표준 온톨로지를 따르는 Core Network(HSM: 계층·공간·의미)와 공공데이터를 잇는 External Network(ESC)로 구성되며, 환각 없는 주소 에이전트 ADDi와 3D 시각화, 전 기능 제어 API + 웹 콘솔을 함께 제공한다.</p>
+        <a class="go" href="https://daeseungpark.com/works/pf-addresskg/">상세 보기 <span aria-hidden="true">→</span></a>
+        <p class="note">도시와 그래프 배치: 장식용 도식</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="도시안전 AI">
+    <div class="stage">
+      <div class="mega ko low" aria-hidden="true">도시안전 AI <b>API</b></div>
+      <article class="panel">
+        <p class="eyebrow">AI · R&amp;D</p>
+        <h2>도시안전 AI API: 재난 상황 인지 멀티모달 모델 서빙 소프트웨어</h2>
+        <p class="meta">2026 · KAIST · 지역혁신클러스터육성(R&amp;D) 도시안전 AI</p>
+        <p class="sum">영상·센서·공간정보·텍스트 4개 모달리티를 하나의 LLM 백본 위에서 함께 읽어 화재·침수·붕괴 상황을 인지하고, 그 결과를 기관 간 표준 스키마로 주고받는 도시안전 AI 추론 서빙 소프트웨어.</p>
+        <a class="go" href="https://daeseungpark.com/works/pf-citysafety-ai-api/">상세 보기 <span aria-hidden="true">→</span></a>
+        <p class="note">위험 지점과 파문: 장식용 도식</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="GeoLLM">
+    <div class="stage">
+      <div class="mega" aria-hidden="true">GeoLLM <b>PostGIS</b></div>
+      <article class="panel r">
+        <p class="eyebrow">AI · R&amp;D</p>
+        <h2>GeoLLM: 지리정보 질의응답 시스템</h2>
+        <p class="meta">2023–2026 · KAIST · 국토부·국토지리정보원 연계</p>
+        <p class="sum">Llama-3 8B 파인튜닝 + RAG(FAISS/PostGIS) + Function Calling 5단계 파이프라인으로 지도 질의에 답하는 지리특화 언어모델. 지식그래프(GNLM)로 QA 정확도 88.4% 달성.</p>
+        <a class="go" href="https://daeseungpark.com/works/pf-geollm/">상세 보기 <span aria-hidden="true">→</span></a>
+        <p class="note">토큰 흐름과 지도: 장식용 도식</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="mmWave">
+    <div class="stage">
+      <div class="mega low" aria-hidden="true">mmWave <b>60GHz</b></div>
+      <article class="panel">
+        <p class="eyebrow">AI · R&amp;D</p>
+        <h2>mmWave 분산 재실 모니터링</h2>
+        <p class="meta">2024–2026 · KAIST · 대전 월드컵경기장 실증</p>
+        <p class="sum">60GHz 다중 레이더를 분산 배치하고 MQTT로 통합 관제해 경기장 규모 실내 재실 현황을 실시간 모니터링.</p>
+        <a class="go" href="https://daeseungpark.com/works/pf-mmwave-monitoring/">상세 보기 <span aria-hidden="true">→</span></a>
+        <p class="note">점군과 스윕: 장식용 도식</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="포트폴리오">
+    <div class="stage">
+      <div class="mega" aria-hidden="true">Portfolio <b>GitHub</b></div>
+      <p class="eyebrow tools-h">포트폴리오: 직접 만든 산출물</p>
+      <nav class="tools" aria-label="포트폴리오 4건">
+        <a data-slab="0" href="https://daeseungpark.com/works/pf-chatbot-platform/"><h3>LLM Lab: 범용 LLM 테스트·연구 플랫폼</h3><p>2026 · GitHub · Vanilla JS · PHP/Python</p></a>
+        <a data-slab="1" href="https://daeseungpark.com/works/pf-universal-login/"><h3>ulogin: 로컬 앱의 API 키를 걷어내는 범용 로그인·SSO 서버</h3><p>2026 · GitHub · PHP 7.2+ / MySQL</p></a>
+        <a data-slab="2" href="https://daeseungpark.com/works/pf-flowboard/"><h3>Flowboard (공개 예정)</h3><p>개발 중 · 공개 예정</p></a>
+        <a data-slab="3" href="https://daeseungpark.com/works/pf-redeye-engine/"><h3>Red-Eye-Engine: HTTP 통신 처리 올인원 C# 라이브러리</h3><p>2023 · GitHub · C#/.NET Framework 3.5 (DLL)</p></a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="ch" data-name="연구 지도">
+    <div class="stage">
+      <div class="mega ko low" aria-hidden="true">연구 지도 <b>Research Map</b></div>
+      <article class="panel">
+        <p class="eyebrow">Research Map</p>
+        <h2>연구 지도</h2>
+        <p class="sum">논문·특허·소프트웨어·포트폴리오·연구 과제·기고를 한 장의 지도로 엮었습니다. 실선은 사이트 문구로 확인되는 연결, 점선은 분야 분류입니다.</p>
+        <ul class="legend" aria-label="노드 유형">
+          <li><i style="color:#fff;background:#fff"></i>인물</li><li><i style="color:#8d9cff;background:#8d9cff"></i>분야</li><li><i style="color:#a9bbff;background:#a9bbff"></i>논문</li><li><i style="color:#f2c66d;background:#f2c66d"></i>특허</li><li><i style="color:#86e0cb;background:#86e0cb"></i>SW 등록</li><li><i style="color:#cdb8ff;background:#cdb8ff"></i>연구 과제</li><li><i style="color:#c6ccff;background:#c6ccff"></i>포트폴리오</li><li><i style="color:#ff8f7a;background:#ff8f7a"></i>기고</li>
+        </ul>
+        <a class="go" href="https://daeseungpark.com/graph.html">연구 지도 열기 <span aria-hidden="true">→</span></a>
+        <p class="note">사이트 공개 관계망 데이터 기반, 3차원 배치는 데모용</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="타임라인">
+    <div class="stage">
+      <div class="mega ko" aria-hidden="true">타임라인 <b>2019–2027</b></div>
+      <article class="panel" style="top:auto;bottom:10vh;transform:none">
+        <p class="eyebrow">Timeline</p>
+        <h2>타임라인</h2>
+        <p class="sum"><strong>한눈에 보는 흐름</strong><br>2019–2027 · 과제는 기간 막대, 논문은 점, 특허·SW는 마름모 (월까지 확인된 기록만)</p>
+        <a class="go" href="https://daeseungpark.com/timeline.html">타임라인 열기 <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch" data-name="인공지능">
+    <div class="stage">
+      <div class="mega ko low" aria-hidden="true">AI 파노라마 <b>20장</b></div>
+      <article class="panel r">
+        <p class="eyebrow">D. PARK Journal · 인공지능</p>
+        <h2>AI 파노라마</h2>
+        <p class="meta">역사에서 LLM·에이전트·피지컬 AI까지 · 서론 · 4부 · 부록(20장)</p>
+        <ol id="toc" aria-label="장 목록">
+          <li data-t="서론: 읽는 법 · 전체 연표 · 학습 지도">서론: 읽는 법 · 전체 연표 · 학습 지도</li>
+          <li data-t="사상적 기원과 계산 이론 (고대–1950)">사상적 기원과 계산 이론 (고대–1950)</li>
+          <li data-t="AI의 탄생과 첫 번째 황금기 (1943–1974)">AI의 탄생과 첫 번째 황금기 (1943–1974)</li>
+          <li data-t="AI 겨울과 전문가 시스템 (1974–1993)">AI 겨울과 전문가 시스템 (1974–1993)</li>
+          <li data-t="연결주의의 귀환 (1982–2006)">연결주의의 귀환 (1982–2006)</li>
+          <li data-t="통계적 ML과 데이터의 시대 (1995–2012)">통계적 ML과 데이터의 시대 (1995–2012)</li>
+          <li data-t="딥러닝 혁명 (2012–2017)">딥러닝 혁명 (2012–2017)</li>
+          <li data-t="트랜스포머와 사전학습 (2017–2020)">트랜스포머와 사전학습 (2017–2020)</li>
+          <li data-t="LLM 과 생성 AI 시대 (2020–2023)">LLM 과 생성 AI 시대 (2020–2023)</li>
+          <li data-t="LLM 내부 구조 심화">LLM 내부 구조 심화</li>
+          <li data-t="정렬·안전·평가">정렬·안전·평가</li>
+          <li data-t="추론 모델과 테스트타임 컴퓨트 (2022–2026)">추론 모델과 테스트타임 컴퓨트 (2022–2026)</li>
+          <li data-t="에이전틱 AI">에이전틱 AI</li>
+          <li data-t="피지컬 AI 와 로봇">피지컬 AI 와 로봇</li>
+          <li data-t="하드웨어·컴퓨트·인프라">하드웨어·컴퓨트·인프라</li>
+          <li data-t="데이터·스케일링·경제학">데이터·스케일링·경제학</li>
+          <li data-t="사회·정책·거버넌스: 윤리에서 법으로, 선언에서 집행으로">사회·정책·거버넌스: 윤리에서 법으로, 선언에서 집행으로</li>
+          <li data-t="연구 프런티어 2026 과 전망: AGI 논쟁, 스케일링의 끝, AI for Science, 그리고 100편 읽기 로드맵">연구 프런티어 2026 과 전망: AGI 논쟁, 스케일링의 끝, AI for Science, 그리고 100편 읽기 로드맵</li>
+          <li data-t="프런티어 모델 보고서 2026: 계보·특장점·성능·가격·트렌드">프런티어 모델 보고서 2026: 계보·특장점·성능·가격·트렌드</li>
+          <li data-t="핵심 논문 서가: AI 90년 필독 논문 150선(원문 바로 보기)">핵심 논문 서가: AI 90년 필독 논문 150선(원문 바로 보기)</li>
+        </ol>
+        <a class="go" href="https://daeseungpark.com/book.html">처음부터 읽기 <span aria-hidden="true">→</span></a>
+        <p class="note">원고 출처: 학습팩 「AI 파노라마」</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="ch ch-end" data-name="D. PARK Journal">
+    <div class="stage">
+      <div class="end-in">
+        <p class="end-who"><img src="assets/img/profile.jpg" width="900" height="1259" alt="" loading="lazy"><span><b>Daeseung Park · 박대승</b>AI &amp; Software Systems Engineer · KAIST</span></p>
+        <p class="end-t">함께 만들 문제를 찾고 있습니다</p>
+        <p class="end-s">연구 협업, 기술 자문, 그리고 흥미로운 문제에 대한 대화를 언제든 환영합니다.</p>
+        <ul class="cta" aria-label="원본 사이트 메뉴">
+          <li><a href="https://daeseungpark.com/articles.html">기고문</a></li>
+          <li><a href="https://daeseungpark.com/portfolio.html">포트폴리오</a></li>
+          <li><a href="https://daeseungpark.com/works.html">논문·특허</a></li>
+          <li><a href="https://daeseungpark.com/research.html">연구 과제</a></li>
+          <li><a href="https://daeseungpark.com/graph.html">연구 지도</a></li>
+          <li><a href="https://daeseungpark.com/timeline.html">타임라인</a></li>
+          <li><a href="https://daeseungpark.com/book.html">인공지능</a></li>
+          <li><a href="https://daeseungpark.com/profile.html">프로필</a></li>
+          <li><a href="https://daeseungpark.com/profile.html#contact">연락처</a></li>
+        </ul>
+        <ul class="quick" aria-label="바로가기">
+          <li><a href="https://portal.daeseungpark.com">Portal</a></li>
+          <li><a href="https://research.daeseungpark.com">R&amp;D Calls</a></li>
+          <li><a href="https://paper.daeseungpark.com/">Paper Compass</a></li>
+          <li><a href="https://github.com/UniverseMaker">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?hl=ko&amp;user=qVom0QUAAAAJ">Scholar</a></li>
+          <li><a href="https://orcid.org/0009-0002-3044-2689">ORCID</a></li>
+          <li><a href="https://codespectrum.net">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+    <footer>
+      <p>© 2026 Daeseung Park. All rights reserved.</p>
+      <p>모션 데모 안내: 도시, 점군, 토큰, 책 배치는 장식용 절차 생성 도식. 연구 지도와 타임라인 장만 사이트 공개 데이터(유형, 분야, 날짜) 사용.</p>
+    </footer>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script src="assets/js/data.js?v=8ac8051e"></script>
+<script src="assets/js/shapes.js?v=1ba68b77"></script>
+<script src="assets/js/engine.js?v=53216304"></script>
+<script src="assets/js/ui.js?v=d8bbb9bd"></script>
+<script type="module">
+  const guard = setTimeout(() => { if (!window.FL || !window.FL.engine) window.FL_fail && window.FL_fail(); }, 12000);
+  try {
+    const [THREE, a, b, c, d, e, f, g] = await Promise.all([
+      import('three'),
+      import('three/addons/postprocessing/EffectComposer.js'),
+      import('three/addons/postprocessing/RenderPass.js'),
+      import('three/addons/postprocessing/UnrealBloomPass.js'),
+      import('three/addons/postprocessing/ShaderPass.js'),
+      import('three/addons/postprocessing/OutputPass.js'),
+      import('three/addons/misc/GPUComputationRenderer.js'),
+      import('three/addons/environments/RoomEnvironment.js')
+    ]);
+    window.FL_start({ THREE, EffectComposer: a.EffectComposer, RenderPass: b.RenderPass, UnrealBloomPass: c.UnrealBloomPass, ShaderPass: d.ShaderPass, OutputPass: e.OutputPass, GPUComputationRenderer: f.GPUComputationRenderer, RoomEnvironment: g.RoomEnvironment });
+  } catch (err) { clearTimeout(guard); window.FL_fail && window.FL_fail(); }
+</script>
+</body>
+</html>

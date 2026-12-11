@@ -792,3 +792,9 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
 @media (max-width: 640px) { #homePromo2 .pp-soon { display: block; margin: 4px 0 0 !important; } }
 /* 12-11: 배지 PRESENTED 가 길어 네 줄 배지 폭을 같이 넓혀 본문 시작선을 맞춤 */
 #homePromo .pp-badge, #homePromo2 .pp-badge, #homePromo3 .pp-badge, #homePromo4 .pp-badge { min-width: 124px; }
+/* 12-11: 홈 왼쪽 아래 「박대승 소개」 버튼(모션그래픽 소개 페이지 intro/ 로 연결) */
+.intro-fab { position: fixed; left: 20px; bottom: 20px; z-index: 40; display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px 0 14px; border-radius: 999px; background: var(--ink); color: var(--bg); font: 700 14px/1 var(--sans, sans-serif); text-decoration: none; box-shadow: 0 6px 20px rgba(0,0,0,.18); transition: transform .18s ease, box-shadow .18s ease; }
+.intro-fab:hover { transform: translateY(-2px); box-shadow: 0 10px 26px rgba(0,0,0,.24); color: var(--bg); }
+.intro-fab-i { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 9px; padding-left: 2px; }
+@media (max-width: 640px) { .intro-fab { left: 12px; bottom: 12px; height: 40px; padding: 0 14px 0 11px; font-size: 13px; } }
+@media print { .intro-fab { display: none; } }
