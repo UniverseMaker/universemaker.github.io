@@ -798,3 +798,5 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
 .intro-fab-i { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 9px; padding-left: 2px; }
 @media (max-width: 640px) { .intro-fab { left: 12px; bottom: 12px; height: 40px; padding: 0 14px 0 11px; font-size: 13px; } }
 @media print { .intro-fab { display: none; } }
+/* 12-11: 푸터의 이전 사이트 링크 */
+.footer-bottom .ft-legacy { margin-left: auto; text-decoration: underline; text-underline-offset: 3px; }
