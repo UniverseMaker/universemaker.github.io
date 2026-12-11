@@ -735,3 +735,6 @@ body.rd-body .rd-toc li a, body.rd-body .rd-info dd { word-break: keep-all; over
 
 /* 2026-12-10 어둡게에서 TRENDING 글자 사라짐 고침: style.css 다크 규칙(#0d1026, 빨간 바탕 전제)이 R8의 바탕 없는 라벨에 걸리던 것 */
 [data-theme="dark"] .ticker .label { color: var(--accent-ink); }
+
+/* 2026-12-11 공지 줄 줄표(—)를 콜론으로: 앞 글자에 붙이고 뒤만 띄움 */
+#homePromo3 .pp-dash, #homePromo4 .pp-dash { margin: 0 .42em 0 .06em; }
