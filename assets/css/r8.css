@@ -790,3 +790,5 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
 /* 12-11: 비검열 AI 줄에도 시범 기간(발리 줄과 같은 작은 회색 글씨) */
 #homePromo2 .pp-soon { white-space: nowrap; }
 @media (max-width: 640px) { #homePromo2 .pp-soon { display: block; margin: 4px 0 0 !important; } }
+/* 12-11: 배지 PRESENTED 가 길어 네 줄 배지 폭을 같이 넓혀 본문 시작선을 맞춤 */
+#homePromo .pp-badge, #homePromo2 .pp-badge, #homePromo3 .pp-badge, #homePromo4 .pp-badge { min-width: 124px; }
