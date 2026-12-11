@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="../../assets/css/style.css?v=723f4fcc">
 <link rel="stylesheet" href="../../assets/css/article.css?v=c9e013b8">
 <link rel="stylesheet" href="../../assets/css/r8.css?v=6d773750">
-<link rel="stylesheet" href="../../assets/css/r8-read.css?v=85f15c87">
+<link rel="stylesheet" href="../../assets/css/r8-read.css?v=2acb7434">
 <script>try{var r=JSON.parse(localStorage.getItem('r8-reader')||'{}'),d=document.documentElement;['size','lh','font','paper','width'].forEach(function(k){if(r[k])d.setAttribute('data-rd-'+k,r[k])})}catch(e){}</script>
 </head>
 <body data-base="../../" id="top" class="rd-body" data-header-width="narrow" style="--page-max:var(--rd-trio)">
@@ -104,7 +104,7 @@
     </div>
 
     <!-- Body -->
-    <div class="prose">
+    <div class="prose fp-doc fp-art"><!-- fp-add:before --><h2 class="fp-add">한눈에 보기</h2><div class="fp-glance"><ul class="fp-ul"><li>무엇: 언어모델이 지리 질문에 틀린 답을 지어내는 문제를 두 가지 구조로 풀어 본 기록이다. 하나는 계산을 공간 데이터베이스에 넘기는 5단계 파이프라인(GeoLLM)이고, 다른 하나는 지리 지식을 그래프로 짜고 답을 다시 검증하는 방식(GNLM)이다.</li><li>핵심 주장: 지리 질의의 정확도는 모델 크기보다 일을 나누는 구조가 좌우한다. 계산은 계산 엔진이, 사실은 지식그래프가, 확인은 검증 단계가 맡는다.</li><li>읽고 나면: 함수 호출, RAG, 지식그래프가 각각 어떤 빈틈을 메우는지 구별할 수 있고, 정확도와 환각률이라는 두 숫자를 섞지 않고 읽을 수 있다.</li></ul></div><h2 class="fp-add">읽기 전에</h2><h3 class="fp-h3">언어모델은 계산기가 아니다</h3><div class="fp-p">대형언어모델은 앞 문맥 뒤에 올 낱말을 확률로 고르는 방식으로 글을 만든다. 자주 본 사실은 잘 맞히지만, 반경 500m 안에 무엇이 있는지처럼 좌표를 놓고 셈해야 하는 질문은 문장 통계로 풀리지 않는다. 이때 모델이 사실처럼 보이는 틀린 내용을 내놓는 현상을 환각이라 부른다.</div><h3 class="fp-h3">공간 질의는 누가 계산하는가</h3><div class="fp-p">지도 데이터를 다루는 시스템(GIS)은 점, 선, 면을 좌표로 저장하고 거리와 포함 관계를 기하 연산으로 구한다. PostGIS는 PostgreSQL 데이터베이스에 이런 연산을 더한 확장이다. 본문에 나오는 <code>ST_Distance</code>는 두 도형 사이의 거리를 돌려주고, <code>ST_DWithin</code>은 두 도형이 주어진 거리 안에 있는지를 참과 거짓으로 돌려준다.</div><h3 class="fp-h3">RAG와 지식그래프는 무엇이 다른가</h3><div class="fp-p">RAG는 질문과 비슷한 글 조각을 찾아 모델에게 함께 건네는 방법이다. 찾는 기준이 글의 비슷함이므로 관계를 따라가는 질문에는 약하다. 지식그래프는 사실을 점(노드)과 선(관계)으로 저장해 두어서, 어느 건물이 어느 도로에 접하는지를 선을 따라가며 확인할 수 있다.</div><aside class="fp-note"><span class="fp-k">알아두기</span>정확도는 맞힌 문항의 비율이라 높을수록 좋고, 환각률은 지어낸 답의 비율이라 낮을수록 좋다. 두 값은 문항 묶음도 다를 수 있으니 표를 볼 때 어느 쪽인지 먼저 확인한다.</aside>
       <span class="chapter-label">Chapter 1. 문제 제기</span>
       <h2>왜 언어모델은 지도를 읽지 못하는가</h2>
       <p>언어모델에게 “서울에서 부산까지 얼마나 머냐”고 물으면 그럴듯한 숫자가 나온다. 학습 데이터에 그 사실이 자주 등장했기 때문이다. 그러나 “내 위치에서 반경 500m 안에 있는 어린이보호구역을 모두 알려 줘”라고 물으면 이야기가 달라진다. 모델은 내 좌표를 모르고, 반경 500m라는 위상 연산을 수행할 수단이 없으며, 어린이보호구역의 최신 경계 데이터를 가지고 있지도 않다. 그럼에도 모델은 침묵하지 않는다. 자신 있게, 그러나 틀린 목록을 지어낸다.</p>
@@ -146,7 +146,7 @@
         <figcaption>영문 질의에 행정경계 GIS 다운로드 링크와 주요 도시를 반환한 지오공간 LLM 데모. 언어에 종속되지 않는 파이프라인 설계를 보여준다.</figcaption>
       </figure>
 
-      <span class="chapter-label">Chapter 3. GNLM과 사실 검증</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>함수 호출은 모델이 답을 직접 쓰지 않고 어떤 함수를 어떤 값으로 부를지를 JSON 같은 정해진 형식으로 내놓는 방식이다. 실제 계산은 그 함수를 가진 프로그램이 한다. LoRA는 모델 전체를 다시 학습하지 않고 작은 덧붙임 행렬만 학습해 특정 분야에 맞추는 방법이어서, GPU 몇 장으로도 미세조정을 할 수 있다.</aside><span class="chapter-label">Chapter 3. GNLM과 사실 검증</span>
       <h2>지도를 지식그래프로 다시 짜다</h2>
       <p>파이프라인이 성숙하면서 더 근본적인 질문이 떠올랐다. 지리 정보를 애초에 언어모델이 다루기 좋은 구조로 표현할 수는 없을까. 그렇게 나온 것이 <strong>GNLM(Graph-Native Language Model)</strong>이다. 핵심은 지리 지식을 텍스트가 아니라 <strong>RDF 트리플(주어–관계–목적어)</strong>의 지식그래프로 표현한 데 있다. 우리가 구축한 그래프는 노드 58,882개와 관계 80,088개로 이루어진, 도로명주소 기반 공간 추론이 가능한 구조였다.</p>
       <p>지식그래프의 힘은 관계가 명시적이라는 데서 나온다. “이 건물은 이 도로에 접한다”, “이 행정동은 이 시군구에 속한다” 같은 사실이 텍스트 속에 흩어져 있지 않고, 탐색 가능한 간선(edge)으로 못 박혀 있다. 그 위에 우리는 <strong>14-Strategy Reasoning Router</strong>를 얹었다. 들어온 질문의 성격에 따라 어떤 추론 전략으로 그래프를 순회할지 라우팅하는 장치다. 최근접 탐색, 경로 추적, 속성 조회, 집계: 질문마다 최적의 경로가 다르기 때문이다.</p>
@@ -155,20 +155,21 @@
 
       <p>그리고 마지막 방어선으로 <strong>Fact Validation Layer</strong>를 두었다. 모델이 생성한 답을 곧이곧대로 내보내지 않고, 그 안의 사실 주장을 지식그래프에 다시 대조해 뒷받침되는지 확인하는 단계다. 그래프에 없는 관계를 주장하면 걸러진다. 이 검증 계층의 정확도는 96.7%로, 답의 신뢰성을 떠받치는 마지막 자물쇠 역할을 했다.</p>
 
-      <span class="chapter-label">Chapter 4. 측정</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>RDF 트리플은 사실 하나를 주어, 관계, 목적어 세 칸으로 적는다. 예를 들면 (어느 건물, 접한다, 어느 도로)다. GNLM 논문의 그래프는 대전 유성구 건축물대장 58,408건과 도로명주소 18,156건을 주된 재료로 삼았고, 그래서 노드 대부분이 건물이다. 논문은 이 구조를 「Graph-First, LLM-Last」라고 부른다. 추론은 그래프 순회가 끝내고, 언어모델은 마지막에 문장만 만든다는 뜻이다.</aside><span class="chapter-label">Chapter 4. 측정</span>
       <h2>구조가 크기를 이긴다</h2>
-      <p>세 접근을 같은 250문항 QA 셋으로 채점했다. 결과는 구조의 손을 확실히 들어 주었다.</p>
+      <p>세 접근의 환각률을 같은 35문항 사실 검증 셋으로 쟀다. 결과는 구조의 손을 확실히 들어 주었다.</p>
       <div class="tbl"><table>
-        <thead><tr><th>방식</th><th>구성</th><th>QA 정확도</th></tr></thead>
+        <thead><tr><th>방식</th><th>구성</th><th>환각률(낮을수록 좋음)</th></tr></thead>
         <tbody>
-          <tr><td>순수 LLM</td><td>맥락 없이 모델 단독</td><td>57.1%</td></tr>
+          <tr><td>순수 LLM</td><td>맥락 없이 모델 단독</td><td>60.0%</td></tr>
           <tr><td>단순 RAG</td><td>벡터 검색 + 생성</td><td>31.4%</td></tr>
-          <tr><td><strong>GNLM</strong></td><td><strong>지식그래프 + 검증</strong></td><td><strong>88.4%</strong></td></tr>
+          <tr><td><strong>GNLM</strong></td><td><strong>지식그래프 + 검증</strong></td><td><strong>5.7%</strong></td></tr>
         </tbody>
       </table></div>
-      <p>눈에 띄는 것은 단순 RAG의 부진이다. 문맥을 붙였는데 오히려 순수 LLM보다 못했다. 지리 질의에서 벡터 검색이 끌어온 “의미적으로 비슷한” 문서는, 정작 필요한 정확한 좌표·관계와 어긋나기 일쑤였기 때문이다. 비슷함은 지리에서 정답이 아니다. 반면 관계를 명시적으로 붙들고 답을 검증한 GNLM은 88.4%까지 올라섰다. 데이터를 <em>어떻게 구조화하느냐</em>가 <em>얼마나 많이 검색하느냐</em>보다 중요했다.</p>
+      <p>눈에 띄는 것은 단순 RAG의 한계다. 문맥을 붙여 순수 LLM보다는 나아졌지만 환각이 여전히 31.4% 남았다. 지리 질의에서 벡터 검색이 끌어온 “의미적으로 비슷한” 문서는, 정작 필요한 정확한 좌표·관계와 어긋나기 일쑤였기 때문이다. 비슷함은 지리에서 정답이 아니다. 반면 관계를 명시적으로 붙들고 답을 검증한 GNLM은 환각률을 5.7%로 낮췄고 250문항 QA 정확도는 88.4%였다. 데이터를 <em>어떻게 구조화하느냐</em>가 <em>얼마나 많이 검색하느냐</em>보다 중요했다.</p>
 
-      <span class="chapter-label">Chapter 5. 뜻밖의 발견</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>GNLM 논문은 시험을 둘로 나눠 치렀다. QA 정확도는 12개 범주 250문항으로 GNLM을 채점한 값이고 88.4%다. 환각률은 주소, 설립 연도, 기관 유형 같은 사실 확인 35문항으로 다섯 시스템을 견준 값이다. 논문의 환각률은 순수 LLM 60.0%, 단순 RAG 31.4%, Dense RAG 25.7%, GraphRAG 17.1%, GNLM 5.7%로, 구조가 더해질수록 낮아진다.
+35문항에서는 한 문항이 약 2.9%p에 해당한다. GNLM의 5.7%는 두 문항이고, 논문은 그 둘이 지어낸 답이 아니라 그래프에 정보가 없어서 생긴 오류라고 설명한다.</aside><span class="chapter-label">Chapter 5. 뜻밖의 발견</span>
       <h2>왜 8B 모델이 GPT-5.2를 이겼는가</h2>
       <p>실험에서 가장 놀란 대목은 따로 있었다. 같은 GNLM 구조 안에 여러 모델을 갈아 끼워 비교했더니, qwen3:8b, llama3.1:8b 같은 소형 오픈모델이 GPT-5.2, Claude Sonnet 4.5 같은 상용 대형 모델을 7~11%p 앞선 것이다. 상식과 어긋나는 결과였다. 더 큰 모델이 더 잘하는 게 당연하지 않은가.</p>
       <p>답은 역할 분담에 있었다. GNLM 구조 안에서 언어모델이 맡는 일은 ‘지식을 기억하는 것’이 아니라 ‘그래프를 순회하고 검증된 사실을 문장으로 엮는 것’이다. 사실의 원천은 지식그래프이고, 진위는 검증 계층이 판정한다. 이 구조에서는 모델이 얼마나 많이 아느냐보다, 주어진 구조를 얼마나 충실히 따르느냐가 중요해진다. 대형 모델의 방대한 파라미터 지식은 오히려 잉여였고, 때로는 그래프가 준 사실 대신 자기 기억을 앞세우다 틀렸다.</p>
@@ -180,12 +181,12 @@
         <figcaption>지표 기반 GIS 코로플레스(주택가치): 신규 건축물·지표 시뮬레이션 전후 비교. 공간 질의의 결과를 정책 판단에 연결하는 방향이다.</figcaption>
       </figure>
 
-      <span class="chapter-label">맺음말</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>GNLM 논문이 모델을 바꿔 가며 직접 비교한 것은 8B급 두 모델(qwen3:8b, llama3.1:8b)이다. 모델을 바꿔도 GNLM의 환각률은 5.7%로 같았다. 반면 모델에게 추론을 맡기는 방식은 약한 모델에서 환각이 늘었다(Dense RAG 25.7%에서 37.1%, GraphRAG 17.1%에서 28.6%). 사실을 그래프가 책임지면 모델 차이가 결과에 덜 드러난다는 근거다.</aside><span class="chapter-label">맺음말</span>
       <h2>모델을 키우기 전에, 구조를 세운다</h2>
       <p>지리 QA라는 좁은 창을 통해 본 풍경은, 사실 생성형 AI 전반에 던지는 물음이기도 하다. 우리는 성능을 끌어올리려 할 때 반사적으로 더 큰 모델을 떠올린다. 그러나 GeoLLM과 GNLM의 경험은 그 반대를 가리켰다. 문제를 올바른 구조로 재정의하면(계산은 계산 엔진에, 사실은 지식그래프에, 검증은 검증 계층에 맡기면) 8B 모델로도 상용 거대 모델을 앞설 수 있었다.</p>
       <p>다만 분명히 해 둘 것이 있다. 이 시스템은 공공 정책·국토 계획 같은 민감한 판단을 <em>대체</em>하지 않는다. 소각장 입지, 매립지 영향, 주택가치 변화 같은 질문의 답은 시민의 삶에 직접 닿는다. GeoLLM은 그런 판단을 내리는 전문가에게 정확한 공간 정보를 빠르게 건네는 <strong>보조 도구</strong>일 뿐, 최종 결정자는 언제나 사람이어야 한다. 좋은 도구의 미덕은 자신의 한계를 정직하게 드러내는 데 있다. 모델이 강해질수록, 그 한계를 설계하는 일은 더 중요해진다.</p>
 
-      <div class="references">
+      <!-- fp-add:after --><h2 class="fp-add">정리: 이 글에서 배울 점</h2><ul class="fp-ul"><li>모델이 못하는 일을 프롬프트로 다그치지 않고 다른 부품에 넘긴다. 거리와 포함 관계는 공간 데이터베이스가 계산하고, 모델은 어떤 함수를 부를지만 고른다.</li><li>검색을 붙였다고 환각이 사라지지는 않는다. 비슷한 글을 찾는 검색과 관계를 따라가는 그래프 순회는 푸는 문제가 다르다.</li><li>모델이 쓴 문장은 내보내기 전에 원천과 대조한다. 대조에 실패하면 한계를 밝힌 답이나 규칙으로 만든 답으로 돌아간다.</li><li>숫자를 인용할 때는 무엇을 몇 문항으로 쟀는지 함께 적는다. 정확도와 환각률은 방향이 반대다.</li></ul><h2 class="fp-add">스스로 확인하기</h2><details class="fp-qa"><summary>「반경 500m 안의 어린이보호구역」 질문을 언어모델 혼자 풀기 어려운 이유는 무엇인가?</summary><p>사용자의 좌표를 모르고, 반경 안에 드는지 가리는 기하 연산 수단이 없으며, 최신 경계 데이터도 갖고 있지 않기 때문이다. 모델은 그 빈자리를 그럴듯한 문장으로 채운다.</p></details><details class="fp-qa"><summary>5단계 파이프라인에서 거리와 포함 관계를 실제로 계산하는 것은 무엇인가?</summary><p>PostGIS의 공간 함수다. 모델은 <code>ST_DWithin</code>이나 <code>ST_Distance</code> 가운데 무엇을 어떤 인자로 부를지만 정한다.</p></details><details class="fp-qa"><summary>환각률 5.7%와 QA 정확도 88.4%를 더하면 100%가 되지 않는다. 왜 그런가?</summary><p>두 값은 서로 다른 시험에서 나왔다. 정확도는 250문항, 환각률은 사실 확인 35문항으로 쟀고 채점 기준도 다르다.</p></details><details class="fp-qa"><summary>검증 단계는 무엇을 무엇과 대조하는가?</summary><p>모델이 만든 문장 속 주소나 연도 같은 사실을 지식그래프에 저장된 값과 대조한다. 어긋나면 그 문장을 쓰지 않는다.</p></details><h2 class="fp-add">용어 풀이</h2><dl class="fp-terms"><div><dt>환각</dt><dd>언어모델이 근거 없는 내용을 사실처럼 만들어 내는 현상.</dd></div><div><dt>GIS</dt><dd>지리정보시스템. 좌표가 붙은 데이터를 저장하고 분석하는 소프트웨어를 두루 이른다.</dd></div><div><dt>PostGIS</dt><dd>PostgreSQL에 도형 자료형과 공간 연산 함수를 더하는 확장.</dd></div><div><dt>위상 연산</dt><dd>포함, 인접, 교차처럼 도형끼리의 관계를 가리는 연산.</dd></div><div><dt>RAG</dt><dd>검색 증강 생성. 질문과 관련된 글을 찾아 모델 입력에 덧붙여 답하게 하는 방법.</dd></div><div><dt>벡터 데이터베이스</dt><dd>글을 숫자 벡터로 바꿔 저장하고 뜻이 가까운 것을 찾아 주는 저장소. FAISS가 그런 검색 도구다.</dd></div><div><dt>함수 호출</dt><dd>모델이 답 대신 실행할 함수 이름과 인자를 정해진 형식으로 내놓는 방식.</dd></div><div><dt>LoRA</dt><dd>모델 본체는 그대로 두고 작은 덧붙임 행렬만 학습하는 미세조정 방법.</dd></div><div><dt>RDF 트리플</dt><dd>사실 하나를 주어, 관계, 목적어로 적는 표기.</dd></div><div><dt>환각률</dt><dd>답 가운데 지어낸 것으로 판정된 비율. 낮을수록 좋다.</dd></div></dl><div class="references">
         <h4>참고</h4>
         <ol>
           <li>D. Park et al. (제2저자), “A Declarative Geographic Knowledge Graph Framework,” <em>IEEE Access</em>, 2026. DOI: 10.1109/ACCESS.2026.3695549.</li>

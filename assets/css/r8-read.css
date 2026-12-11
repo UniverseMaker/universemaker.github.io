@@ -402,3 +402,9 @@ a.rd-pg:hover .rd-pg-t { color: var(--accent-ink); }
 .rd-doc .fp-doc code { padding: .08em .35em; border-radius: 5px; background: var(--surface-2, var(--surface)); font: 500 .88em ui-monospace, Consolas, monospace; }
 @media (max-width: 640px) { .rd-doc .fp-doc .fp-terms > div { grid-template-columns: 1fr; } .rd-doc .fp-doc .fp-figbox { padding: 8px; } }
 @media print { .rd-doc .fp-doc .fp-note, .rd-doc .fp-doc .fp-fig, .rd-doc .fp-doc .fp-alg { break-inside: avoid; } .rd-doc .fp-doc details > * { display: block; } }
+
+/* 12-11: 기고문 보강(fp-art). 본문은 그대로, 덧붙인 길잡이만 fp-* 모양을 씀 */
+.rd-doc .prose.fp-art pre code, .rd-doc .prose.fp-art .blog-code code { padding: 0; border-radius: 0; background: none; font: inherit; }
+.rd-doc .prose.fp-art > h2.fp-add { padding-top: .8em; border-top: 1px solid var(--line); }
+.rd-doc .prose.fp-art > .fp-glance + h2.fp-add, .rd-doc .prose.fp-art > h2.fp-add:first-of-type { border-top: 0; padding-top: 0; }
+.rd-doc .prose.fp-art > .fp-note { margin-top: 1.4em; margin-bottom: 1.6em; }

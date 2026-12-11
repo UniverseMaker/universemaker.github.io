@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="../../assets/css/style.css?v=723f4fcc">
 <link rel="stylesheet" href="../../assets/css/article.css?v=c9e013b8">
 <link rel="stylesheet" href="../../assets/css/r8.css?v=6d773750">
-<link rel="stylesheet" href="../../assets/css/r8-read.css?v=85f15c87">
+<link rel="stylesheet" href="../../assets/css/r8-read.css?v=2acb7434">
 <script>try{var r=JSON.parse(localStorage.getItem('r8-reader')||'{}'),d=document.documentElement;['size','lh','font','paper','width'].forEach(function(k){if(r[k])d.setAttribute('data-rd-'+k,r[k])})}catch(e){}</script>
 </head>
 <body data-base="../../" id="top" class="rd-body" data-header-width="narrow" style="--page-max:var(--rd-trio)">
@@ -102,7 +102,7 @@
     </div>
 
     <!-- Body -->
-    <div class="prose">
+    <div class="prose fp-doc fp-art"><!-- fp-add:before --><h2 class="fp-add">한눈에 보기</h2><div class="fp-glance"><ul class="fp-ul"><li>무엇: Claude Desktop에서 계정을 바꾸면 대화 목록이 달라지는 문제를 조사하고, 그 결과로 만든 Windows용 도구 「클로드 코드세션 스위처」를 소개한 글이다.</li><li>핵심 주장: 대화 원문은 컴퓨터에 하나만 있고, 계정 폴더에는 그 원문을 가리키는 작은 등록 파일만 있다. 그래서 대화를 옮길 필요 없이 빠진 계정 폴더에 등록 파일을 넣어 주면 된다. 어려운 쪽은 그 일을 남의 데이터를 망가뜨리지 않고 하는 것이다.</li><li>읽고 나면: 원본과 포인터를 나눠 저장하는 구조, 멱등, 바이트 그대로 복사, fail-closed 같은 설계 개념을 실제 사례로 설명할 수 있다.</li></ul></div><h2 class="fp-add">읽기 전에</h2><h3 class="fp-h3">글에 나오는 세 가지 이름</h3><div class="fp-p">Claude Desktop은 Anthropic이 만든 데스크톱 앱이다. Claude Code는 코드 작업을 돕는 Anthropic의 도구이고, 본문은 Claude Desktop 안에서 쓰는 Claude Code 세션을 다룬다. Cowork는 본문이 「에이전트 모드」라고 풀어 쓴 기능이다. 본문 7장은 Code와 Cowork의 저장 구조가 서로 다르다는 점을 따로 설명한다.</div><h3 class="fp-h3">포인터는 도서관의 목록 카드와 같다</h3><div class="fp-p">책은 서가에 한 권만 있고, 목록 카드는 그 책이 어디 있는지를 적어 둔 쪽지다. 카드를 여러 장 만들어 여러 서랍에 넣어도 책은 한 권이다. 어느 서랍에 카드가 없으면 그 서랍만 보는 사람에게는 책이 없는 것처럼 보인다. 본문의 「대화 원문」이 책이고, 계정 폴더의 「등록 파일」이 카드다. Windows의 바로 가기 아이콘도 같은 원리다.</div><h3 class="fp-h3">경로와 파일 형식 읽는 법</h3><div class="fp-p"><code>%APPDATA%</code>와 <code>%USERPROFILE%</code>은 Windows가 사용자마다 다른 폴더 위치를 대신 적어 주는 이름이다. 보통 앞의 것은 <code>C:\Users\사용자이름\AppData\Roaming</code>, 뒤의 것은 <code>C:\Users\사용자이름</code>을 가리킨다. <code>.jsonl</code>은 한 줄에 JSON 한 덩어리씩 적는 글 파일이다. 새 내용을 파일 끝에 한 줄씩 붙이기 쉬워서 대화 기록처럼 계속 자라는 자료에 쓴다. UUID는 <code>123e4567-e89b-12d3-a456-426614174000</code>처럼 하이픈으로 나눈 긴 식별자로, 겹칠 일이 사실상 없도록 만든 번호다.</div><aside class="fp-note"><span class="fp-k">알아두기</span>본문이 거듭 밝히듯 이 도구는 Anthropic의 공식 도구가 아니고, 설명한 저장 구조는 조사한 시점의 특정 빌드 기준이다. 앱이 업데이트되면 달라질 수 있다.</aside>
       <span class="chapter-label">Chapter 1. 문제</span>
       <h2>계정을 바꾸면 어제의 대화가 사라진다</h2>
       <p>Claude를 계정 하나로만 쓰는 사람은 이 글의 문제를 겪을 일이 없다. 그런데 나처럼 회사 계정과 개인 계정을 오가고, 회사 계정 안에서도 조직(organization)이 둘 이상인 환경에서 Claude Desktop과 Claude Code를 매일 쓰다 보면 아주 구체적인 불편이 쌓인다. 계정을 바꾸는 순간 사이드바의 세션 목록이 통째로 바뀐다. 어제 오후 내내 붙잡고 있던 결제 웹훅 재시도 로직 대화가, 다른 계정으로 로그인하면 흔적도 없이 사라진다. 다시 원래 계정으로 돌아가면 멀쩡히 거기 있다.</p>
@@ -175,7 +175,8 @@
       <div class="callout"><b>근거 등급을 밝혀 둔다.</b> 등록 파일에 계정 필드가 없다는 것(143개 전수)과 전사에 조직 정보가 없다는 것(984파일 1.10GB 전수)은 전수 스캔으로 확인한 사실이다. 실패 사유가 다섯 개뿐이라는 것은 번들 코드를 직접 읽어 확인했다. 그러나 “다른 조직” 문구가 웹 프런트의 폴백이라는 결론은 <strong>소거법에 의한 강한 추론</strong>이다. 네이티브 쪽에 그런 판정 로직이 없다는 것은 확정이지만, 웹 번들을 직접 열어 그 문자열의 출처 코드를 짚지는 못했다. 이 글에서도 그 수준 이상으로 단정하지 않는다.</div>
       <p>실제로 세션이 안 열리는 원인은 거의 항상 저 다섯 개 중 하나였다. 흔한 것은 그 PC에 작업 폴더가 없는 경우(<code>folder_missing</code>)나 작업 폴더가 신뢰 목록에 없는 경우(<code style="overflow-wrap:anywhere;">workspace_untrusted</code>)라고 짐작하지만, 어느 것이 가장 잦은지는 통계로 확인하지 않았다. 문구를 증거로 착각한 것이 오진의 핵심이었다는 점만은 분명하다.</p>
 
-      <span class="chapter-label">Chapter 3. 무엇을 하는 도구인가</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>Electron은 웹 기술로 데스크톱 앱을 만드는 틀이고, <code>app.asar</code>는 그 앱의 코드를 한 파일로 묶어 둔 것이다. 저자는 이 묶음을 풀어 앱이 세션을 읽는 순서를 직접 따라갔다.
+이 장은 주장마다 근거의 등급을 달리 적는다. 「전수」는 표본을 뽑지 않고 전부 확인했다는 뜻이다. 「소거법에 의한 추론」은 다른 가능성을 하나씩 지워서 남은 결론이라는 뜻으로, 직접 본 것보다 한 단계 약하다. 기술 글을 읽을 때 이 구분이 적혀 있는지 보는 습관은 쓸모가 있다.</aside><span class="chapter-label">Chapter 3. 무엇을 하는 도구인가</span>
       <h2>화면 네 개, 버튼 하나</h2>
       <p>스위처는 이 발견을 그대로 기능으로 옮긴 도구다. 화면은 네 개다.</p>
 
@@ -230,7 +231,8 @@
         <figcaption>그림 3. 대화 18개 = 등록된 16개(연결 대상) + 미등록 2개. 등록된 16개는 다시 “이미 모든 계정에 연결됨 12개”와 “빠진 곳이 있음 4개”로 나뉜다. 그림 2의 데모 화면과 같은 숫자다.</figcaption>
       </figure>
 
-      <span class="chapter-label">Chapter 4. 특장점</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>멱등은 같은 일을 여러 번 해도 결과가 한 번 한 것과 같다는 성질이다. 이미 눌린 엘리베이터 버튼을 다시 눌러도 달라지는 것이 없는 것과 같다. 멱등인 버튼은 「혹시 두 번 눌렀나」를 걱정할 필요가 없다.
+숫자 읽는 법: 그림 3의 18은 등록된 16과 미등록 2의 합이고, 16은 다시 이미 연결된 12와 빠진 곳이 있는 4의 합이다. 화면이 「미연결」이라고 세는 것은 맨 마지막의 4뿐이다.</aside><span class="chapter-label">Chapter 4. 특장점</span>
       <h2>무엇이 다른가</h2>
 
       <h3>① 통합연결: 방향이 없는 합집합, 그리고 멱등</h3>
@@ -485,7 +487,11 @@
         </tbody>
       </table></div></div>
 
-      <span class="chapter-label">Chapter 5. 활용</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>합집합은 여러 묶음에 든 것을 겹치지 않게 모두 모은 것이다. 세 계정이 각각 16개, 12개, 12개를 보더라도 서로 겹치면 합집합은 16개가 될 수 있다.
+JSON 파일을 프로그램으로 읽었다가 다시 쓰면 공백이나 항목 순서 같은 겉모습이 달라질 수 있고, 필요한 항목만 골라 새로 만들면 나머지는 사라진다. 바이트 그대로 복사는 내용을 해석하지 않으므로 모르는 항목도 그대로 남는다.
+순수 함수는 같은 입력에 늘 같은 결과를 내고 바깥 상태를 건드리지 않는 함수다. 시계를 직접 읽지 않고 시각을 인자로 받으면, 원하는 시각을 넣어 바로 시험할 수 있다.
+fail-closed는 안전장치가 실패하면 작업을 진행하지 않는 쪽으로 설계하는 방식이다. 반대로 fail-open은 실패해도 일단 진행한다.
+숫자 읽는 법: 여섯 스크립트의 항목 57, 34, 55, 17, 9를 더하면 172다. 1,115MB가 896MB가 됐으니 압축 뒤 크기는 원본의 약 80%다. 28초 이상에서 0.41초가 된 것은 68배 넘게 빨라진 것이다.</aside><span class="chapter-label">Chapter 5. 활용</span>
       <h2>이럴 때 쓴다</h2>
       <p><strong>회사 계정과 개인 계정을 오가는 개발자.</strong> 가장 흔한 경우다. 오전에는 회사 계정으로 사내 저장소 작업을 하고, 저녁에는 개인 계정으로 사이드 프로젝트를 하는데, 같은 컴퓨터의 같은 작업 폴더에서 이어지는 대화가 계정마다 따로 보인다. 통합연결을 한 번 누르면 두 계정 모두에서 모든 대화가 보이고, 이후에는 새 대화가 생겼을 때만 다시 누르면 된다.</p>
       <p><strong>한 계정 안에 조직이 여럿인 경우.</strong> 같은 이메일이라도 조직이 다르면 계정 폴더 아래에 조직 폴더가 따로 생긴다. 조직을 바꾸면 사이드바가 바뀌는 것도 같은 이유다. 스위처는 계정/조직 쌍을 하나의 연결 대상으로 보므로, 조직 A에서 시작한 대화를 조직 B에서도 목록에 띄울 수 있다.</p>
@@ -559,7 +565,8 @@ python main.py</pre>
       <p><strong>5단계: 복원.</strong> 다른 컴퓨터에서는 가져오기 쪽에서 백업을 고르면 안에 무엇이 들어 있는지 먼저 보여 준다. <em>이 백업에서 복원...</em> 또는 <em>파일에서...</em>를 누르면, 겹치는 대화가 있을 때 그림 6의 창이 뜬다. 그대로 두면 합치기다. 복원이 끝나면 통합연결이 자동으로 돈다. 마지막으로 Claude Desktop을 재시작한다.</p>
       <p><strong>6단계: 정기 백업.</strong> 정기 백업 화면에서 대화와 Cowork 카드를 각각 켜고 방식을 고른다(그림 8). 그리고 사이드바의 <strong>트레이에 상주</strong>를 켜 둔다. 이 프로그램이 꺼져 있으면 정기 백업도 돌지 않는다.</p>
 
-      <span class="chapter-label">Chapter 7. 동작 원리 심화</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>소스로 실행하는 네 줄의 뜻은 이렇다. <code>git clone 주소</code>는 저장소를 내 컴퓨터로 복사한다. <code>cd 폴더</code>는 그 폴더로 들어간다. <code>pip install -r requirements.txt</code>는 그 파일에 적힌 파이썬 패키지를 한꺼번에 설치한다. <code>python main.py</code>는 프로그램을 시작한다.
+패키지를 시스템 전체에 설치하고 싶지 않으면 먼저 <code>python -m venv .venv</code>로 가상 환경을 만들고 켠 뒤 설치하면 된다. 실행 파일(.exe)을 받아 쓰는 경우에는 이 과정이 필요 없다.</aside><span class="chapter-label">Chapter 7. 동작 원리 심화</span>
       <h2>왜 이게 되는가: Cowork와 Code의 비대칭</h2>
       <p>개발 초기에 가장 헷갈렸던 것은 Cowork(에이전트 모드) 작업은 폴더째 복사하면 다른 계정에서도 잘 열리는데, 왜 Code 세션만 안 되느냐였다. 답은 두 트리의 구조가 비대칭이라는 데 있었다.</p>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;"><div class="tbl"><table>
@@ -611,7 +618,9 @@ python main.py</pre>
       <h3>“지금 로그인한 계정”은 생각보다 어렵다</h3>
       <p>한때 앱이 Desktop에서 계정을 바꿔도 계속 처음 계정을 보여 준 적이 있다. 원인은 <code style="overflow-wrap:anywhere;">%USERPROFILE%\.claude.json</code> 한 곳만 보고 있었던 것이다. 그런데 거기 적힌 것은 Claude Code <strong>CLI</strong>의 로그인 정보이고, Desktop의 로그인과 다를 수 있다. 지금은 Desktop이 기억하는 현재 계정을 <code style="overflow-wrap:anywhere;">%APPDATA%\Claude\config.json</code>에서 읽고, 계정 폴더 <em>안 파일들</em>의 수정 시각으로 교차검증한다. 폴더 자체의 수정 시각은 믿지 않는다. 스위처 자신의 백업·복원이 모든 계정 폴더의 수정 시각을 갱신해, 자기가 만든 노이즈를 신호로 읽고 있었기 때문이다. 그리고 추측을 확정처럼 보여 주지 않는다. 직접 근거가 있는 것만 이메일로 표시하고, 나머지는 계정 ID와 사용자가 붙인 별명에 맡긴다.</p>
 
-      <span class="chapter-label">Chapter 8. 사고에서 배운 것</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>숫자 읽는 법: 992개 가운데 46개가 대화이므로 파일 수는 대화 수의 약 21.6배다. 946을 992로 나누면 95.4%로 그림 14의 값과 맞는다.
+파이썬의 <code>str.splitlines()</code>는 줄바꿈 문자(<code>\n</code>, <code>\r</code>)뿐 아니라 유니코드의 줄 구분 문자(<code>\u2028</code>)와 문단 구분 문자(<code>\u2029</code>) 같은 여러 문자에서도 줄을 나눈다. <code>split("\n")</code>과 결과가 다를 수 있다는 뜻이다. 두 자료를 비교할 때 한쪽만 다른 방법으로 나누면 내용이 같아도 다르다고 나온다.
+수정 시각은 파일이나 폴더가 마지막으로 바뀐 때를 운영체제가 적어 둔 값이다. 자기 프로그램이 그 값을 바꿔 놓고 다시 그 값을 근거로 삼으면 판단이 흐려진다는 것이 이 장 마지막 문단의 요지다.</aside><span class="chapter-label">Chapter 8. 사고에서 배운 것</span>
       <h2>조용히 망가지는 것이 가장 나쁘다</h2>
       <p>이 프로젝트의 설계 원칙은 대부분 책상에서 나오지 않았다. 실제로 데이터가 손상됐거나 손상될 뻔한 사고에서 나왔다. 부끄럽지만 적어 둔다. 같은 실수를 다시 하지 않기 위해서다.</p>
       <p><strong>등록 파일을 합성해 필드를 날렸다.</strong> 초기 구현은 등록 파일을 새로 만들어 썼다. 원본은 24~32개 필드인데 합성본은 8개였다. 사용자 눈에는 “세션이 목록에 떴다”로 보인다. 제목도 있고 열리기도 한다. 그래서 한참 뒤에야, 포크가 사라졌거나 어떤 메타데이터가 초기화됐다는 걸 발견한다. 더 나빴던 것은 배포 경로는 이미 원본 이식으로 옮겨 갔는데 복원 경로만 옛 합성 방식으로 남아 있었다는 점이다. 같은 문제에 대한 두 진입점이 서로 다른 정책을 갖고 있었다. 지금은 두 경로 모두 “원본이 있으면 이식, 없으면 합성”으로 통일했다. 합성은 금지가 아니라 최후 수단이고, 최후 수단을 썼다는 사실을 경고로 알린다.</p>
@@ -625,7 +634,8 @@ python main.py</pre>
       <p><strong>테스트가 내 실데이터를 건드렸다.</strong> 두 번이나 그랬다. 경로 상수를 모듈마다 사본으로 들고 있는데 일부만 바꿔 놓은 탓이다. 그 뒤로 모든 격리 테스트는 경로를 참조하는 모듈을 전부 세어 덮어쓰고 <code>assert</code>로 확인한 뒤에야 돈다. 그리고 <strong>백업이 디스크 40GB를 먹은</strong> 적도 있다. 기본 백업 위치가 실행 파일 옆이어서 버전 폴더마다 백업이 쌓였고, C 드라이브 여유가 230MB까지 떨어져 실행 파일이 아예 뜨지 않았다. 지금 백업은 문서 폴더 아래로 간다. 같은 초에 백업을 두 번 만들면 앞의 zip을 조용히 덮어쓰던 버그는 공개 배포 직전, 데모용 백업 두 개를 만들다 하나가 사라져서 발견했다.</p>
       <div class="callout"><b>사고에서 남은 설계 원칙.</b> ① 원본은 바이트 그대로: 재구성하지 않는다, 우리가 모르는 필드가 24개 넘게 있다. ② 삭제보다 남기기. ③ 되돌릴 수 없는 쓰기 전에는 스냅샷, 스냅샷이 실패하면 쓰지 않는다(fail-closed). ④ 대상이 자기 원본을 갖고 있으면 손대지 않는다. ⑤ 추측을 확정처럼 보여 주지 않는다. ⑥ 양쪽을 비교할 때는 같은 헬퍼를 쓴다. ⑦ <code>None</code>(전부)과 <code>[]</code>(아무것도 안 함)를 섞지 않는다. 섞으면 “체크를 다 풀었는데 전부 실행됐다”가 된다.</div>
 
-      <span class="chapter-label">Chapter 9. 한계와 주의</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>「오판에는 방향이 있다」는 틀린 판정 두 가지의 값이 서로 다르다는 뜻이다. 원본을 합성본으로 잘못 보면 삭제로 이어져 되돌릴 수 없고, 합성본을 원본으로 잘못 보면 정리가 덜 될 뿐이다. 경계값을 정할 때는 되돌릴 수 없는 쪽의 오판이 나오지 않도록 잡는다.
+파이썬에서 <code>None</code>은 「값을 주지 않았다」이고 <code>[]</code>는 「빈 목록을 줬다」이다. <code>if not 값:</code>으로 검사하면 둘 다 거짓으로 처리되어 구분이 사라진다. 둘을 나눠야 하면 <code>값 is None</code>으로 따로 확인한다.</aside><span class="chapter-label">Chapter 9. 한계와 주의</span>
       <h2>아직 확인하지 못한 것들</h2>
       <p>좋은 점만 적으면 공정하지 않다. 이 도구를 쓰기 전에 알아 두어야 할 것들이다.</p>
       <ul>
@@ -650,7 +660,7 @@ python main.py</pre>
         <li>라이선스: MIT</li>
       </ul>
 
-      <div class="references">
+      <!-- fp-add:after --><h2 class="fp-add">정리: 이 글에서 배울 점</h2><ul class="fp-ul"><li>화면에 뜬 안내 문구는 원인을 알려 주는 증거가 못 될 수 있다. 저자는 파일을 전부 읽고 코드를 끝까지 따라가서 전제를 뒤집었다.</li><li>원본을 한 곳에 두고 가리키는 정보만 여러 곳에 두는 구조에서는 「옮기기」보다 「가리키기」가 맞는 해법이다.</li><li>뜻을 다 알지 못하는 파일은 해석해서 다시 쓰지 말고 그대로 복사하는 편이 안전하다.</li><li>틀릴 수 있다면 되돌릴 수 있는 쪽으로 틀리게 설계한다. 백업이 실패하면 작업도 하지 않는다.</li><li>테스트가 실제 데이터를 건드리지 못하게 경로를 격리했는지 먼저 확인하고 나서 돌린다.</li></ul><h2 class="fp-add">내 컴퓨터에서 구조만 눈으로 확인하기</h2><p class="fp-p">도구를 설치하지 않아도 본문이 설명한 두 저장 위치를 볼 수 있다. Windows 키와 R을 함께 눌러 실행 창을 열고 다음 경로를 하나씩 넣는다.</p><ul class="fp-ul"><li><code>%APPDATA%\Claude\claude-code-sessions</code>: 계정과 조직 이름으로 된 폴더가 보이면 본문의 등록 파일 자리다.</li><li><code>%USERPROFILE%\.claude\projects</code>: 작업 폴더별로 <code>.jsonl</code> 파일이 보이면 본문의 대화 원문 자리다.</li></ul><p class="fp-p">파일은 열어 보기만 하고 옮기거나 지우지 않는다. 폴더가 없거나 모양이 다르면 설치 방식이나 앱 버전이 본문의 조사 시점과 다른 경우일 수 있다.</p><h2 class="fp-add">스스로 확인하기</h2><details class="fp-qa"><summary>계정을 바꾸면 사이드바에서 대화가 사라지는 것처럼 보이는 이유는 무엇인가?</summary><p>대화 원문은 그대로 있지만, 지금 로그인한 계정의 폴더에 그 대화를 가리키는 등록 파일이 없기 때문이다. 앱은 로그인한 계정에 해당하는 폴더만 읽는다.</p></details><details class="fp-qa"><summary>통합연결이 멱등이라는 것은 쓰는 사람에게 어떤 뜻인가?</summary><p>이미 연결된 대화는 건너뛰므로 버튼을 몇 번 눌러도 결과가 같다. 새 대화가 생겼을 때 걱정 없이 다시 누르면 된다.</p></details><details class="fp-qa"><summary>등록 파일을 새로 만들지 않고 바이트 그대로 복사하는 이유는 무엇인가?</summary><p>원본에는 24~32개 필드가 있는데 밖에서 재구성할 수 있는 것은 많아야 8개다. 새로 만들면 나머지 필드가 사라지고 포크 관계가 끊긴다. 그대로 복사하면 뜻을 모르는 필드까지 보존된다.</p></details><details class="fp-qa"><summary>원본과 합성본을 가르는 경계값을 합성 쪽 바로 위인 9개로 잡은 까닭은 무엇인가?</summary><p>원본을 합성본으로 잘못 보면 삭제로 이어져 복구할 수 없기 때문이다. 반대 방향의 오판은 정리를 덜 하는 것으로 끝나 되돌릴 수 있다.</p></details><h2 class="fp-add">용어 풀이</h2><dl class="fp-terms"><div><dt>세션</dt><dd>한 번 시작해서 이어 가는 대화 하나. 사이드바의 한 줄에 해당한다.</dd></div><div><dt>등록 파일</dt><dd>계정 폴더 안에 놓여 대화 원문을 가리키는 작은 JSON 파일. 본문의 포인터가 이것이다.</dd></div><div><dt>전사(transcript)</dt><dd>대화 내용이 실제로 적힌 <code>.jsonl</code> 파일. 대화 원문.</dd></div><div><dt>포인터</dt><dd>내용이 있는 곳을 가리키는 정보. 내용 자체는 담지 않는다.</dd></div><div><dt>멱등</dt><dd>같은 동작을 여러 번 해도 결과가 한 번 한 것과 같은 성질.</dd></div><div><dt>합집합</dt><dd>여러 묶음에 든 것을 겹치지 않게 모두 모은 것.</dd></div><div><dt>포크</dt><dd>한 대화에서 갈라져 나온 새 대화. 본문에서는 부모 대화의 ID로 이어진다.</dd></div><div><dt>보조 기록</dt><dd>대화가 부린 서브에이전트가 남긴 딸린 기록 파일.</dd></div><div><dt>fail-closed</dt><dd>안전장치가 실패하면 작업을 진행하지 않도록 한 설계.</dd></div><div><dt>순수 함수</dt><dd>같은 입력에 늘 같은 결과를 내고 바깥 상태를 바꾸지 않는 함수.</dd></div><div><dt>스냅샷</dt><dd>바꾸기 직전의 상태를 그대로 떠 둔 사본.</dd></div><div><dt>UUID</dt><dd>겹칠 일이 사실상 없도록 만든 긴 식별자. 하이픈으로 다섯 묶음을 나눠 적는다.</dd></div></dl><div class="references">
         <h4>참고</h4>
         <ol>
           <li>박대승(UniverseMaker), 「클로드 코드세션 스위처 · Claude Session Switcher」 README (한국어·English). 저장 구조, 화면별 기능, 동작 원리, 안전 설계, 검증 172항목과 실데이터 백업 실측, 한계. 스크린샷 6장은 모두 가짜 데모 데이터로 촬영. <a href="https://github.com/UniverseMaker/Claude-Desktop-Application-Cowork-and-Code-Session-Transfer" target="_blank" rel="noopener" style="overflow-wrap:anywhere;">github.com/UniverseMaker/…Session-Transfer</a></li>

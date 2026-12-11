@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="../../assets/css/style.css?v=723f4fcc">
 <link rel="stylesheet" href="../../assets/css/article.css?v=c9e013b8">
 <link rel="stylesheet" href="../../assets/css/r8.css?v=6d773750">
-<link rel="stylesheet" href="../../assets/css/r8-read.css?v=85f15c87">
+<link rel="stylesheet" href="../../assets/css/r8-read.css?v=2acb7434">
 <script>try{var r=JSON.parse(localStorage.getItem('r8-reader')||'{}'),d=document.documentElement;['size','lh','font','paper','width'].forEach(function(k){if(r[k])d.setAttribute('data-rd-'+k,r[k])})}catch(e){}</script>
 </head>
 <body data-base="../../" id="top" class="rd-body" data-header-width="narrow" style="--page-max:var(--rd-trio)">
@@ -102,7 +102,7 @@
     </div>
 
     <!-- Body -->
-    <div class="prose">
+    <div class="prose fp-doc fp-art"><!-- fp-add:before --><h2 class="fp-add">한눈에 보기</h2><div class="fp-glance"><ul class="fp-ul"><li>무엇: RAG에서 문서를 찾아오는 네 가지 방식(Lexical, Semantic, Hybrid, Graph)을 원리, 강점, 약점 순으로 견주고, 검색을 붙여도 남는 환각을 어떻게 줄이고 재는지 다룬 해설 글이다.</li><li>핵심 주장: 어느 질의에나 가장 좋은 검색기는 없다. 질의에 맞는 검색을 고르고, 나온 답을 다시 확인하는 절차까지 설계해야 환각이 실용 수준으로 줄어든다.</li><li>읽고 나면: BM25와 임베딩 검색이 어디서 강하고 약한지, RRF가 왜 점수 대신 순위를 쓰는지, 충실성과 사실성이 왜 서로 다른 잣대인지 설명할 수 있다.</li></ul></div><h2 class="fp-add">읽기 전에</h2><h3 class="fp-h3">RAG가 일하는 두 시점</h3><div class="fp-p">RAG 시스템은 두 시점에 일한다. 미리 해 두는 일은 색인이다. 문서를 적당한 크기의 조각(청크)으로 자르고, 나중에 빨리 찾을 수 있는 형태로 저장한다. 질문이 들어온 뒤에는 검색과 생성을 한다. 질문과 관련이 깊은 조각 몇 개를 골라 질문과 함께 언어모델에 넣으면, 모델이 그 조각을 근거로 답을 쓴다. 본문의 네 아키텍처는 이 가운데 저장하는 형태와 고르는 방법이 서로 다르다.</div><h3 class="fp-h3">검색 품질을 읽는 말</h3><div class="fp-p">본문에 recall@20 같은 표기가 나온다. 재현율(recall)은 찾아야 할 문서 가운데 실제로 찾아낸 비율이고, @20은 상위 20개 결과만 놓고 셌다는 뜻이다. 정밀도(precision)는 찾아온 것 가운데 쓸모 있는 것의 비율이다. 언어모델에 넣을 수 있는 조각 수는 한정되므로, RAG에서는 상위 몇 개 안에 필요한 문서가 들어오는지가 중요하다.</div><aside class="fp-note"><span class="fp-k">알아두기</span>퍼센트(%)와 퍼센트포인트(%p)는 다르다. 재현율이 60%에서 80%가 되면 20%p 오른 것이다. 본문의 「약 20%포인트」는 이런 차이값이다.</aside><h3 class="fp-h3">벡터가 가깝다는 말의 뜻</h3><div class="fp-p">임베딩은 문장을 수백에서 수천 개의 숫자 목록(벡터)으로 바꾼 것이다. 임베딩 모델은 뜻이 비슷한 문장이 비슷한 숫자 배열을 갖도록 학습된다. 두 벡터가 얼마나 가까운지는 흔히 코사인 유사도로 잰다. 두 벡터가 가리키는 방향이 같을수록 값이 1에 가까워진다.</div>
       <span class="chapter-label">Chapter 1. 왜 검색인가</span>
       <h2>굳어 버린 지식과 외부 기억의 결합</h2>
       <p>대형언어모델은 방대한 텍스트를 삼켜 그 통계적 규칙을 수십억 개의 가중치 속에 압축한다. 이렇게 모델 안에 녹아든 지식을 <strong>파라메트릭 지식(parametric knowledge)</strong>이라 부른다. 놀랍도록 유창하지만, 이 지식에는 세 가지 구조적 약점이 있다. 첫째, <em>정적</em>이다. 학습이 끝난 시점에 세상이 멈춰 버려, 그 이후의 사실을 알지 못한다. 둘째, <em>불투명</em>하다. 어떤 답이 어느 문서에서 왔는지 되짚을 수 없어, 근거를 요구받으면 침묵하거나 지어낸다. 셋째, 바로 그 지어냄, <em>환각(hallucination)</em>이 유창함의 그림자처럼 따라붙는다. 모델은 “모른다”보다 “그럴듯한 무언가”를 더 자연스럽게 생성하도록 훈련되어 있기 때문이다.</p>
@@ -166,7 +166,7 @@
         <figcaption>네 가지 RAG 검색 아키텍처의 파이프라인 대비. Lexical은 단어를 역색인으로 정확히 맞추고, Semantic은 의미를 벡터 근접으로 찾으며, Hybrid는 둘의 순위를 RRF로 융합·재순위하고, Graph는 지식그래프의 커뮤니티 요약으로 전역 맥락을 세운다.</figcaption>
       </figure>
 
-      <span class="chapter-label">Chapter 2. Lexical RAG</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>파라메트릭 지식과 비파라메트릭 지식의 차이는 시험 방식에 빗대면 쉽다. 책을 덮고 외운 것만으로 답하는 시험이 파라메트릭이고, 책을 펴 놓고 찾아보며 답하는 오픈북 시험이 RAG다. 오픈북 시험에서도 엉뚱한 쪽을 펴면 틀린 답을 쓴다. 본문이 검색기의 품질을 강조하는 까닭이다.</aside><span class="chapter-label">Chapter 2. Lexical RAG</span>
       <h2>단어를 그대로 맞추는 힘: 역색인과 BM25</h2>
       <p>가장 오래됐고 가장 견고한 검색은 단어를 그대로 맞추는 방식이다. 이를 <strong>희소 검색(sparse retrieval)</strong> 혹은 어휘 검색(lexical retrieval)이라 한다. 핵심 자료구조는 <strong>역색인(inverted index)</strong>이다. 각 단어(term)마다 그 단어가 등장하는 문서 목록을 미리 만들어 두어, 질의어가 들어오면 해당 목록을 즉시 끌어올린다. 그리고 그 문서들을 얼마나 관련 있는지 점수로 매기는 대표적 함수가 <strong>BM25</strong>다.</p>
 
@@ -178,7 +178,8 @@
 
       <p>그러나 치명적 약점이 하나 있다. <strong>어휘 불일치(vocabulary mismatch)</strong>다. 사용자가 “자동차”를 찾는데 문서에는 “차량”이라고만 쓰여 있으면, 단어가 다르다는 이유만으로 놓친다. 의미가 같아도 표면형이 다르면 검색되지 않는 것이다. 이 한계가 다음 아키텍처를 불러왔다.</p>
 
-      <span class="chapter-label">Chapter 3. Semantic RAG</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>k1과 b 읽는 법: k1이 클수록 같은 단어가 여러 번 나올 때 점수가 더 오래 오르고, 작을수록 빨리 포화한다. b는 0이면 문서 길이를 전혀 보정하지 않고, 1이면 길이에 비례해 온전히 보정한다.
+한국어에서는 「자동차를」과 「자동차의」가 같은 단어로 잡히도록, 형태소 분석기로 조사를 떼어 낸 뒤 색인하는 것이 보통이다.</aside><span class="chapter-label">Chapter 3. Semantic RAG</span>
       <h2>의미를 벡터로 맞추다: 임베딩과 근사최근접</h2>
       <p><strong>의미 검색(semantic retrieval)</strong> 혹은 <strong>밀집 검색(dense retrieval)</strong>은 단어의 표면형 대신 <em>의미</em>를 맞춘다. 질의와 문서를 각각 고차원 실수 벡터(embedding)로 바꾼 뒤, 벡터 공간에서 가까운 것을 관련 있다고 본다. 의미가 비슷하면 표현이 달라도 벡터가 가까워지므로, 어휘 불일치 문제가 자연스럽게 풀린다. “자동차”와 “차량”은 다른 단어지만 이웃한 좌표에 놓인다.</p>
 
@@ -190,7 +191,8 @@
 
       <p>밀집 검색의 강점은 <strong>의미·동의어·다국어</strong>다. 표현이 달라도, 심지어 언어가 달라도 의미가 통하면 찾아낸다. 대신 약점도 뚜렷하다. 첫째, <strong>정확용어와 희귀 엔티티</strong>에 약하다. 학습 때 거의 못 본 제품 코드나 신조어는 벡터 공간에서 자리를 잘 못 잡아, 오히려 BM25가 이길 때가 많다. 둘째, <strong>도메인 갭(domain gap)</strong>이다. 임베딩 모델이 학습한 분포와 동떨어진 전문 도메인(의료·법률·사내 문서)에서는 성능이 떨어진다. 셋째, <strong>청킹 민감성(chunking sensitivity)</strong>이다. 문서를 어떤 크기로 잘라 벡터화하느냐에 따라 결과가 크게 흔들린다. 너무 잘게 자르면 맥락이 끊기고, 너무 크게 자르면 한 벡터에 여러 주제가 섞여 초점이 흐려진다.</p>
 
-      <span class="chapter-label">Chapter 4. Hybrid RAG</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>본문의 65시간과 5초가 이렇게 벌어지는 까닭은 쌍의 수에 있다. 문장이 n개면 견줄 쌍은 n(n-1)/2개다. 문장 1만 개면 약 5천만 쌍이다. 쌍마다 모델을 돌리는 방식은 이 수만큼 계산해야 하고, 바이-인코더는 문장 1만 개만 벡터로 바꾼 뒤 값싼 벡터 연산으로 견준다.
+HNSW의 층 구조는 길 찾기와 닮았다. 고속도로로 목적지 근처까지 간 다음 국도와 골목으로 좁혀 들어간다.</aside><span class="chapter-label">Chapter 4. Hybrid RAG</span>
       <h2>희소와 밀집을 함께: RRF 융합과 재순위</h2>
       <p>Lexical과 Semantic의 강약점을 나란히 놓으면, 둘이 <em>상보적(complementary)</em>이라는 사실이 드러난다. 하나가 약한 곳에서 다른 하나가 강하다. 그래서 실무의 자연스러운 답은 “둘 다 쓰자”다. 이것이 <strong>하이브리드 검색(hybrid retrieval)</strong>이다. 다만 두 검색기의 결과를 어떻게 <em>합칠지</em>가 문제다. BM25 점수와 코사인 유사도는 척도도 분포도 달라, 단순히 더할 수 없다.</p>
 
@@ -245,7 +247,7 @@
 
       <p>이 모든 선택은 <strong>BEIR</strong> 벤치마크의 교훈 위에 서 있다. 다양한 도메인의 검색 과제를 <em>제로샷(zero-shot)</em>으로 평가한 BEIR에서, BM25는 학습 없이도 여러 도메인에 걸쳐 놀랍도록 견고한 기준선으로 남았고, 밀집 검색 단독은 학습 분포를 벗어나면 <em>일반화</em>에 약점을 보였다. 반면 재순위와 late interaction 계열은 평균적으로 가장 높은 성능을 냈지만 그만큼 계산 비용이 컸다. 요컨대 <strong>공짜 점심은 없다</strong>. 견고함·성능·비용의 삼각형에서 어디에 설지 고르는 일이 하이브리드 설계의 본질이다.</p>
 
-      <span class="chapter-label">Chapter 5. Graph RAG</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>RRF 계산 예: 문서의 점수는 각 검색기에서 받은 순위 r에 1/(k+r)을 매겨 더한 값이다. k=60일 때 BM25에서 1위, 밀집 검색에서 3위인 문서는 1/61+1/63으로 약 0.0323이다. 한쪽에서만 1위이고 다른 쪽 목록에 없는 문서는 1/61로 약 0.0164다. 두 검색기가 함께 고른 문서가 위로 올라온다.</aside><span class="chapter-label">Chapter 5. Graph RAG</span>
       <h2>점이 아니라 그물로: 지식그래프 기반 검색</h2>
       <p>앞의 세 방식은 모두 문서를 <em>서로 독립된 조각</em>으로 다룬다. 질의와 각 조각의 관련도를 재서 상위 몇 개를 뽑을 뿐, 조각들 사이의 관계는 보지 않는다. 이 구조는 “A 조각 안에 답이 있는” 국소적 질문에는 잘 듣지만, “이 코퍼스 전체에서 반복되는 주제는 무엇인가” 같은 <strong>전역적 이해(sensemaking)</strong>나, 여러 문서를 건너뛰며 근거를 이어야 하는 <strong>멀티홉(multi-hop)</strong> 질문에는 취약하다. 필요한 근거가 한 조각에 모여 있지 않기 때문이다.</p>
 
@@ -316,7 +318,8 @@
       </table></div>
       </div>
 
-      <span class="chapter-label">Chapter 6. 환각의 해부</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>멀티홉 질문의 예: 「A사를 세운 사람이 졸업한 학교는 어느 도시에 있는가」. A사와 설립자를 잇는 문서, 설립자와 학교를 잇는 문서, 학교와 도시를 잇는 문서가 따로 있으면 조각 하나만 찾아서는 답할 수 없다. 그래프는 이 연결을 미리 이어 둔다.
+map-reduce는 큰 일을 여러 조각으로 나눠 각각 처리한 뒤(map) 결과를 하나로 모으는(reduce) 처리 방식이다.</aside><span class="chapter-label">Chapter 6. 환각의 해부</span>
       <h2>RAG는 환각을 줄이지만, 없애지 못한다</h2>
       <p>이제 이 글의 심장으로 들어간다. RAG가 등장한 가장 큰 이유가 환각이었으니, 그것이 정말 얼마나 해결되는지를 정직하게 따져야 한다. 먼저 <strong>환각(hallucination)</strong>을 정의하자. 환각은 크게 두 축으로 나뉜다. 하나는 <strong>내재적(intrinsic) 환각</strong>으로, 생성한 내용이 <em>주어진 소스와 모순</em>되는 경우다. 다른 하나는 <strong>외재적(extrinsic) 환각</strong>으로, 소스만으로는 <em>참·거짓을 검증할 수 없는</em> 내용을 지어내는 경우다. 이와 겹치되 다른 구분으로 <strong>사실성(factuality)</strong>과 <strong>충실성(faithfulness)</strong>이 있다. 사실성은 “세상의 진실과 맞는가”이고, 충실성은 “주어진 근거에 충실한가”이다. RAG가 직접 겨누는 것은 주로 <em>충실성</em>이다. 근거를 붙여 그 근거에 답을 매어 두려는 것이기 때문이다.</p>
 
@@ -374,7 +377,8 @@
       <h3>어떻게 측정하나</h3>
       <p>완화만큼 중요한 것이 측정이다. 무엇을 못 재면 무엇을 못 고친다. <strong>RAGAS</strong>는 RAG를 세 축으로 평가하는 대표 프레임워크다. <em>충실성(faithfulness)</em>: 답이 검색 문맥에 뒷받침되는가, <em>답변 관련성(answer relevance)</em>: 답이 질문에 맞는가, <em>문맥 정밀도/관련성(context precision·relevance)</em>: 검색된 문맥이 정말 필요한 것이었는가. 생성과 검색을 분리해 각각의 책임을 물을 수 있다는 점이 이 접근의 미덕이다. 한편 <strong>RAGTruth</strong>는 대규모 언어모델 응답에 <em>단어 수준(word-level)</em>으로 환각을 주석한 코퍼스로, 환각 탐지 모델을 학습·평가할 정밀한 바탕을 제공한다. 앞서 언급한 실무 관찰(청킹·검색 실패·문맥 통합 등)을 정리한 “7 Failure Points” 유형화는, 이런 평가가 어디를 봐야 하는지에 대한 실전 지도가 된다.</p>
 
-      <span class="chapter-label">Chapter 7. 맺음말</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>내재적 환각과 외재적 환각의 예: 근거 문서에 「회의는 화요일」이라고 적혀 있는데 답이 「수요일」이면 내재적 환각이다. 근거에 없는 「회의실은 3층」을 덧붙이면 외재적 환각이다. 뒤쪽은 우연히 사실일 수도 있지만 근거로는 확인할 수 없다.
+lost in the middle을 줄이려고, 가장 관련이 깊은 조각을 프롬프트의 맨 앞이나 맨 뒤에 두는 배치를 쓴다.</aside><span class="chapter-label">Chapter 7. 맺음말</span>
       <h2>단일 정답은 없다: 선택과 검증의 설계</h2>
       <p>네 아키텍처를 지나오며 반복된 결론은 하나다. <strong>보편적 최선은 없다</strong>. 정확한 키워드·코드·고유명사가 중요한 질의에는 Lexical이, 개념과 의도를 자연어로 묻는 질의에는 Semantic이, 대부분의 프로덕션 검색에는 둘을 융합·재순위한 Hybrid가, 코퍼스 전체의 주제를 조망하거나 여러 문서를 이어야 하는 질의에는 Graph가 어울린다. 실전 시스템은 이들을 배타적으로 고르기보다 <em>상보적으로 조합</em>한다. 하이브리드가 기본선이 되고, 필요에 따라 그래프 층을 얹는 식이다.</p>
 
@@ -384,7 +388,7 @@
 
       <p>결국 RAG 설계의 성숙도는 “어떤 검색기를 쓰는가”라는 질문에서, “<em>질의마다 알맞은 검색을 고르고, 그 결과를 어떻게 검증하는가</em>”라는 질문으로 옮겨 간다. 검색이 지능을 구원하는 네 가지 방법은 서로의 약점을 메우는 네 개의 손이고, 환각은 그 손들이 함께 눌러야 하는 하나의 그림자다. 완벽한 검색기 하나를 찾는 대신, 상보와 검증으로 짜인 <strong>시스템</strong>을 설계하는 것, 그것이 이 분야가 도달한, 그리고 당분간 머무를 실용적 지혜다.</p>
 
-      <div class="references">
+      <!-- fp-add:after --><h2 class="fp-add">정리: 이 글에서 배울 점</h2><ul class="fp-ul"><li>검색 방식은 질의의 성격에 맞춰 고른다. 제품 코드나 조문 번호처럼 글자가 정확히 맞아야 하는 질의와, 표현은 달라도 뜻이 통하면 되는 질의는 강한 검색기가 다르다.</li><li>두 검색기의 점수는 단위가 달라 그대로 더할 수 없다. 순위만 쓰는 RRF가 널리 쓰이는 까닭이다.</li><li>문서 사이의 관계가 답의 일부라면 조각 단위 검색으로는 부족하다. 다만 그래프는 만드는 비용이 크고, 추출 단계의 오류가 그대로 남는다.</li><li>검색을 붙여도 환각은 남는다. 답이 근거에 매여 있는지(충실성)와 그 근거가 옳은지(사실성)를 따로 잰다.</li></ul><h3 class="fp-h3">처음 만든다면</h3><p class="fp-p">작은 평가 묶음부터 만든다. 실제로 들어올 법한 질문과, 그 답이 들어 있는 문서를 짝지어 둔 목록이다. 이것이 있어야 검색기를 바꿨을 때 좋아졌는지 나빠졌는지 알 수 있다. 그다음 BM25만으로 기준선을 재고, 밀집 검색과 융합, 재순위를 하나씩 더하면서 같은 묶음으로 다시 잰다. 단계마다 재현율이 오르는지, 응답 시간과 비용이 얼마나 느는지를 함께 본다.</p><h2 class="fp-add">스스로 확인하기</h2><details class="fp-qa"><summary>사용자가 「차량 정비 주기」를 물었는데 문서에는 「자동차 점검 간격」이라고만 적혀 있다. 어느 검색 방식이 놓치기 쉽고, 왜 그런가?</summary><p>어휘 검색이 놓치기 쉽다. BM25는 질의와 문서에 같은 단어가 있어야 점수를 주는데, 두 표현은 뜻이 같아도 겹치는 단어가 없다. 임베딩 검색은 뜻이 가까운 문장을 가까운 벡터로 두므로 찾을 수 있다.</p></details><details class="fp-qa"><summary>BM25 점수와 코사인 유사도를 그냥 더하면 안 되는 이유는 무엇이고, RRF는 이를 어떻게 피하는가?</summary><p>두 점수는 범위와 분포가 달라, 더하면 값이 큰 쪽이 결과를 좌우한다. RRF는 점수를 버리고 각 검색기의 순위만 써서 1/(k+순위)를 더하므로 단위를 맞출 필요가 없다.</p></details><details class="fp-qa"><summary>답이 근거 문서와 정확히 일치하는데도 틀린 답일 수 있는가?</summary><p>있다. 근거 문서가 틀렸거나 낡았으면, 근거에 충실한 답도 사실과 다르다. 충실성과 사실성을 따로 평가해야 하는 까닭이다.</p></details><details class="fp-qa"><summary>「이 문서 묶음 전체에서 되풀이되는 주제는 무엇인가」 같은 질문에 조각 단위 검색이 약한 이유는?</summary><p>답이 어느 한 조각에 들어 있지 않고 여러 문서에 흩어져 있기 때문이다. 상위 몇 조각만 뽑아서는 전체를 볼 수 없다. GraphRAG는 미리 만든 커뮤니티 요약을 모아 이런 질문에 답한다.</p></details><h2 class="fp-add">용어 풀이</h2><dl class="fp-terms"><div><dt>RAG(검색증강생성)</dt><dd>질문과 관련된 문서를 먼저 찾아 언어모델 입력에 덧붙인 뒤 답을 쓰게 하는 방식.</dd></div><div><dt>청크</dt><dd>검색 단위로 쓰려고 문서를 잘라 낸 조각.</dd></div><div><dt>역색인</dt><dd>단어마다 그 단어가 나오는 문서 목록을 적어 둔 색인. 책 뒤의 찾아보기와 같은 구조다.</dd></div><div><dt>BM25</dt><dd>단어 빈도, 단어의 희귀도, 문서 길이를 함께 따져 문서의 관련도를 매기는 점수 함수.</dd></div><div><dt>임베딩</dt><dd>글의 뜻을 숫자 벡터로 바꾼 것. 뜻이 비슷하면 벡터도 가깝다.</dd></div><div><dt>바이-인코더</dt><dd>질의와 문서를 따로 벡터로 바꾸는 모델 구조. 문서 벡터를 미리 계산해 둘 수 있다.</dd></div><div><dt>크로스-인코더</dt><dd>질의와 문서를 한 입력으로 붙여 함께 읽는 구조. 정확하지만 문서마다 다시 계산해야 한다.</dd></div><div><dt>근사최근접탐색(ANN)</dt><dd>가장 가까운 벡터를 정확히 찾는 대신, 조금의 오차를 허용하고 훨씬 빠르게 찾는 방법.</dd></div><div><dt>재순위</dt><dd>1차 검색으로 모은 후보를 더 정밀한 모델로 다시 줄 세우는 단계.</dd></div><div><dt>멀티홉 질문</dt><dd>여러 문서의 사실을 차례로 이어야 답할 수 있는 질문.</dd></div><div><dt>충실성</dt><dd>답이 주어진 근거 문서로 뒷받침되는 정도.</dd></div><div><dt>제로샷 평가</dt><dd>해당 데이터로 따로 학습하지 않은 모델을 그대로 시험하는 평가.</dd></div></dl><div class="references">
         <h4>참고문헌 (References)</h4>
         <ol>
           <li>Lewis et al., “Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,” NeurIPS 2020. RAG의 원 논문: 파라메트릭+비파라메트릭 지식 결합. <a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener">arxiv.org/abs/2005.11401</a></li>

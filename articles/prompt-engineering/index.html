@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="../../assets/css/style.css?v=723f4fcc">
 <link rel="stylesheet" href="../../assets/css/article.css?v=c9e013b8">
 <link rel="stylesheet" href="../../assets/css/r8.css?v=6d773750">
-<link rel="stylesheet" href="../../assets/css/r8-read.css?v=85f15c87">
+<link rel="stylesheet" href="../../assets/css/r8-read.css?v=2acb7434">
 <script>try{var r=JSON.parse(localStorage.getItem('r8-reader')||'{}'),d=document.documentElement;['size','lh','font','paper','width'].forEach(function(k){if(r[k])d.setAttribute('data-rd-'+k,r[k])})}catch(e){}</script>
 </head>
 <body data-base="../../" id="top" class="rd-body" data-header-width="narrow" style="--page-max:var(--rd-trio)">
@@ -102,7 +102,7 @@
     </div>
 
     <!-- Body -->
-    <div class="prose">
+    <div class="prose fp-doc fp-art"><!-- fp-add:before --><h2 class="fp-add">한눈에 보기</h2><div class="fp-glance"><ul class="fp-ul"><li>무엇: 언어모델에 건네는 입력 글(프롬프트)을 어떻게 짜고 어떻게 검증할지 다룬 해설이다. 저자가 Journal of Web Engineering에 실은 프롬프트 연구가 바탕에 있다.</li><li>핵심 주장: 프롬프트는 감으로 고르지 않고 재서 고른다. 같은 평가 셋으로 점수를 매겨야 어느 문장이 나은지 말할 수 있다.</li><li>읽고 나면: 역할 지정, 단계별 추론, 예시 제시, 출력 형식 고정, 반복 측정이라는 다섯 손잡이를 자기 프롬프트에 하나씩 적용해 볼 수 있다.</li></ul></div><h2 class="fp-add">읽기 전에</h2><h3 class="fp-h3">언어모델은 다음 조각을 고르는 기계다</h3><div class="fp-p">대형언어모델(LLM)은 글을 토큰이라는 작은 조각으로 나눈 뒤, 지금까지 나온 조각 뒤에 올 조각을 확률로 고른다. 저장된 답을 찾아오는 검색기와 달리, 앞에 놓인 글에 가장 어울리는 뒷글을 이어 쓴다. 그래서 앞에 놓인 글, 곧 프롬프트가 조금만 달라져도 이어지는 글이 달라진다. 본문 1장의 「초기 조건」이 이 뜻이다.</div><aside class="fp-note"><span class="fp-k">알아두기</span>토큰은 낱말과 꼭 일치하지 않는다. 한 낱말이 여러 토큰으로 쪼개지기도 하고, 띄어쓰기와 문장부호도 토큰이 된다. 띄어쓰기 하나가 결과를 가른다는 본문의 말은 여기서 나온다.</aside><h3 class="fp-h3">다시 학습시키지 않고 일을 가르치는 길</h3><div class="fp-p">모델에게 새 일을 시키는 길은 크게 둘이다. 하나는 미세조정으로, 추가 데이터를 넣어 모델을 다시 학습시킨다. 다른 하나는 프롬프트 안에 예시를 넣어 보여 주는 방법이다. 예시가 없으면 제로샷, 하나면 원샷, 몇 개면 퓨샷이라고 부른다. 둘째 길은 데이터와 학습 비용이 거의 들지 않는다. 본문의 다섯 지렛대는 모두 이 둘째 길에 속한다.</div><h3 class="fp-h3">저자 논문은 무엇을 쟀나</h3><div class="fp-p">본문은 논문의 실험을 자세히 옮기지 않는다. 미리 알아 두면 3장이 쉽게 읽힌다. 논문은 한국어 생성 모델 두 개(SKT GPT-2, 카카오브레인 KoGPT)에 같은 질문을 네 가지 꼴로 넣고, 생성된 답을 SSA라는 지표로 채점했다. 질문을 모델이 알아듣기 쉬운 꼴로 바꾸는 장치를 논문은 질의 변환 모듈(QTM)이라고 부른다.</div><div class="tbl"><table class="wd-table"><thead><tr><th>질의 꼴</th><th>프롬프트에 넣는 것</th></tr></thead><tbody><tr><td>일반 질의</td><td>사용자의 질문 그대로. 비교 기준이 된다</td></tr><tr><td>PPQ(선행 구절 질의)</td><td>답의 첫 문장이나 첫 낱말을 미리 써 준다</td></tr><tr><td>CQ(빈칸 질의)</td><td>질문과 답 예시 몇 쌍을 보여 주고 빈칸을 채우게 한다</td></tr><tr><td>PEQ(목적 명시 질의)</td><td>질의의 목적을 밝히고 갈래별 예시를 함께 준다</td></tr></tbody></table></div>
       <span class="chapter-label">Chapter 1. 문제 제기</span>
       <h2>왜 같은 모델이 어떤 날은 똑똑하고 어떤 날은 멍청한가</h2>
       <p>언어모델을 처음 다루는 사람들이 가장 먼저 부딪히는 당혹스러움이 있다. 어제는 완벽한 코드를 짜 주던 모델이, 오늘은 같은 요청에 엉뚱한 답을 내놓는다. 모델은 바뀌지 않았다. 바뀐 것은 우리가 던진 문장이다. 띄어쓰기 하나, 예시의 순서, “단계별로 생각해 봐”라는 한 줄의 유무. 이런 사소해 보이는 차이가 결과를 가른다.</p>
@@ -112,7 +112,7 @@
 
       <p>필자는 생성형 AI의 프롬프트 설계가 성능에 미치는 영향을 정량적으로 다룬 연구를 <em>Journal of Web Engineering</em>(SCIE)에 발표한 바 있다. 그 과정에서 얻은 가장 중요한 교훈은 의외로 단순하다. <strong>프롬프트는 감(感)이 아니라 측정의 대상이다.</strong> 측정할 수 있으면 개선할 수 있고, 개선할 수 있으면 공학이 된다.</p>
 
-      <span class="chapter-label">Chapter 2. 다섯 가지 지렛대</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>같은 문장을 넣어도 답이 달라지는 까닭이 하나 더 있다. 모델은 확률이 가장 높은 토큰만 고르지 않고 확률에 따라 뽑기도 한다. 이 무작위의 세기를 정하는 값이 온도(temperature)다. 프롬프트 둘을 견줄 때는 온도를 낮추거나 여러 번 돌려 평균을 보아야 문장의 차이와 우연을 가를 수 있다.</aside><span class="chapter-label">Chapter 2. 다섯 가지 지렛대</span>
       <h2>모델을 바꾸지 않고 결과를 바꾸는 법</h2>
       <p>더 큰 모델로 갈아타는 것은 가장 비싸고, 때로는 가장 게으른 해법이다. 그 전에 점검해야 할 다섯 가지 설계 지렛대가 있다. 각각은 독립적으로도 효과가 있지만, 함께 쓸 때 곱셈으로 작동한다.</p>
 
@@ -133,7 +133,7 @@
       <h3>5. 한 번에 맞추려 하지 않는다</h3>
       <p>좋은 프롬프트는 한 번에 완성되지 않는다. 작은 평가 셋(대표 입력 20~50개)을 만들어 두고, 프롬프트를 조금씩 바꿔 가며 정답률·형식 준수율을 측정하는 루프를 도는 것이 정공법이다. 이 루프가 있으면 “이게 더 나아 보인다”는 인상이 “이게 8%포인트 높다”는 사실로 바뀐다.</p>
 
-      <span class="chapter-label">Chapter 3. 측정</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>본문의 「8%포인트」는 예로 든 숫자다. 퍼센트포인트는 두 비율을 그대로 뺀 값이다. 정답률이 60%에서 68%가 되면 8%포인트 올랐고, 비율로 치면 약 13% 늘었다.<br>평가 셋이 20~50개로 작으면 문제 하나가 2~5%포인트를 움직인다. 한두 문제 차이는 우연일 수 있으니 틀린 사례를 함께 읽는다.</aside><span class="chapter-label">Chapter 3. 측정</span>
       <h2>프롬프트를 실험으로 다룬다는 것</h2>
       <p>여기서부터가 ‘엔지니어링’의 핵심이다. 프롬프트 두 개 중 무엇이 더 나은지 인상으로 판단하는 순간, 우리는 미신의 영역에 들어선다. 필자가 연구에서 채택한 절차는 단순하지만 엄격하다.</p>
       <div class="tbl"><table>
@@ -153,7 +153,7 @@
         <figcaption>프롬프트 개선 루프: 정의 → 평가 셋 → 변형 → 측정 → 반영의 순환. 모델 교체보다 먼저 돌려야 할 사이클이다.</figcaption>
       </figure>
 
-      <span class="chapter-label">Chapter 4. 함정</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>저자 논문은 이 절차를 실제로 밟았다. 채점 기준인 SSA는 답이 말이 되는지(sensibleness)와 질문에 맞게 구체적인지(specificity)를 각각 0 또는 1로 매겨 평균한 값이다.<br>미세조정하지 않은 두 모델의 평균 점수는 일반 질의 21.4%, PPQ 23.9%, CQ 30.3%, PEQ 44.4%였다. 변환한 세 꼴의 평균은 약 32.9%로 일반 질의보다 11%포인트 남짓 높다. 논문 결론은 이를 평균 11.46% 향상으로 요약한다. 갈라 보면 구체성 점수가 8.9%에서 40%로 가장 크게 올랐다. 같은 논문이 인용한 사람의 SSA 점수는 86%다.<br>평가 범위는 예문 3개와 질의 방식 4개를 조합한 12가지였다. 논문도 범위가 좁다는 점을 결론에 적었다.</aside><span class="chapter-label">Chapter 4. 함정</span>
       <h2>흔한 착각 세 가지</h2>
       <p><strong>첫째, 길수록 좋다는 착각.</strong> 프롬프트가 길어질수록 모델은 더 똑똑해지지 않는다. 오히려 핵심 지시가 잡음에 묻혀 무시되기 쉽다. 좋은 프롬프트는 길지 않고 ‘조밀’하다. 모든 문장이 출력에 영향을 주어야 한다.</p>
       <p><strong>둘째, 한 번 통하면 끝이라는 착각.</strong> 모델 버전이 올라가면 같은 프롬프트의 거동이 달라질 수 있다. 프롬프트는 코드처럼 버전 관리하고, 모델 업데이트 때마다 평가 셋으로 회귀 테스트를 돌려야 한다.</p>
@@ -161,11 +161,11 @@
 
       <div class="pullquote">우리가 명시하지 않은 것은, 모델이 평균값으로 채운다. 평균이 곧 평범함이다.</div>
 
-      <span class="chapter-label">맺음말</span>
+      <aside class="fp-note"><span class="fp-k">알아두기</span>회귀 테스트는 무언가를 바꾼 뒤 전에 되던 것이 여전히 되는지 다시 확인하는 검사다. 소프트웨어 개발에서 쓰던 말을 프롬프트에 옮겨 왔다. 모델 버전이 바뀌면 고정해 둔 평가 셋을 그대로 다시 돌려 점수가 떨어진 항목부터 살핀다.</aside><span class="chapter-label">맺음말</span>
       <h2>주문에서 설계로</h2>
       <p>프롬프트 엔지니어링은 마법 주문을 외우는 일이 아니다. 그것은 모델의 작동 원리를 이해하고, 입력이라는 초기 조건을 의도적으로 설계하며, 그 결과를 측정하고 개선하는, 지극히 공학적인 활동이다. 모델은 점점 강력해질 것이다. 그러나 ‘무엇을, 어떻게 물을 것인가’를 설계하는 능력은, 모델이 아무리 발전해도 사람의 몫으로 남는다. 좋은 질문이 좋은 답을 만든다는 오래된 진실은, AI 시대에 오히려 더 또렷해진다.</p>
 
-      <div class="references">
+      <!-- fp-add:after --><h2 class="fp-add">정리: 이 글에서 배울 점</h2><ul class="fp-ul"><li>프롬프트는 모델이 이어 쓸 글의 앞부분이다. 앞부분이 구체적일수록 뒷부분의 폭이 좁아진다.</li><li>역할, 단계별 추론, 예시, 출력 형식은 하나씩 써도 효과가 있고, 본문은 함께 쓸 때 효과가 더 커진다고 본다.</li><li>어느 프롬프트가 나은지는 고정한 평가 셋의 점수로 정한다. 점수와 함께 틀린 사례를 읽어야 다음에 고칠 곳이 보인다.</li><li>프롬프트는 길이보다 밀도를 본다. 모델이 바뀌면 다시 검증한다.</li></ul><h3 class="fp-h3">바로 해 볼 연습</h3><p class="fp-p">자주 쓰는 요청 하나를 골라 대표 입력 20개와 기대하는 답을 적는다. 지금 쓰는 프롬프트로 점수를 낸 뒤, 다섯 지렛대 가운데 하나만 바꿔 다시 잰다. 한 번에 하나만 바꿔야 점수가 달라진 까닭을 알 수 있다.</p><h2 class="fp-add">스스로 확인하기</h2><details class="fp-qa"><summary>언어모델을 「확률 기계」로 보면 프롬프트의 역할이 어떻게 달라지나?</summary><p>저장된 값을 찾아 주는 장치라면 질문 표현이 달라도 같은 값을 돌려준다. 확률 기계는 앞에 놓인 글에 이어질 토큰을 고르므로 프롬프트가 곧 출력의 출발 조건이 된다. 표현, 예시 순서, 지시 한 줄이 결과를 바꾸는 까닭이다.</p></details><details class="fp-qa"><summary>단계별로 생각하게 하면 왜 정답률이 오르나?</summary><p>모델이 중간 추론을 출력으로 적으면 그 글이 다음 토큰을 고를 때 맥락으로 쓰인다. 적어 둔 추론이 작업 기억 구실을 해서 더 긴 추론을 이어 갈 수 있다.</p></details><details class="fp-qa"><summary>평가 셋 30개에서 프롬프트 A가 21개, B가 22개를 맞혔다. B가 낫다고 말할 수 있나?</summary><p>말하기 어렵다. 한 문제 차이는 약 3.3%포인트이고 이 정도는 우연으로도 생긴다. 평가 셋을 늘리거나 여러 번 돌려 차이가 유지되는지 보고, 두 프롬프트가 서로 다르게 틀린 사례를 읽는다.</p></details><details class="fp-qa"><summary>저자 논문에서 질의 변환의 효과는 어떤 지표로, 어느 정도로 보고됐나?</summary><p>SSA 지표로 쟀다. 미세조정하지 않은 두 모델의 평균 점수가 일반 질의에서 21.4%, 목적과 예시를 함께 준 PEQ에서 44.4%였고, 논문은 세 가지 변환의 효과를 평균 11.46% 향상으로 정리했다.</p></details><h2 class="fp-add">용어 풀이</h2><dl class="fp-terms"><div><dt>프롬프트</dt><dd>언어모델에 넣는 입력 글. 지시, 맥락, 예시, 질문이 모두 들어간다.</dd></div><div><dt>토큰</dt><dd>모델이 글을 다루는 최소 조각. 낱말 전체일 수도, 낱말의 일부나 문장부호일 수도 있다.</dd></div><div><dt>미세조정(fine-tuning)</dt><dd>이미 학습된 모델에 추가 데이터를 넣어 특정 일에 맞게 다시 학습시키는 것.</dd></div><div><dt>퓨샷(few-shot)</dt><dd>프롬프트 안에 예시 몇 개를 넣어 원하는 답의 꼴을 보여 주는 방법. 예시가 없으면 제로샷이다.</dd></div><div><dt>Chain-of-Thought</dt><dd>결론을 내기 전에 추론 과정을 단계별로 적게 하는 프롬프트 기법.</dd></div><div><dt>평가 셋</dt><dd>프롬프트나 모델을 견주려고 고정해 둔 입력과 정답(또는 채점 규칙)의 묶음.</dd></div><div><dt>퍼센트포인트(%p)</dt><dd>두 백분율을 그대로 뺀 차이. 60%에서 68%는 8%포인트 차이다.</dd></div><div><dt>SSA</dt><dd>Sensibleness and Specificity Average. 답이 말이 되는지와 구체적인지를 0 또는 1로 매겨 평균하는 대화 품질 지표.</dd></div><div><dt>QTM</dt><dd>Query Transformation Module. 저자 논문이 제안한, 사용자 질의를 모델이 알아듣기 쉬운 꼴로 바꾸는 모듈.</dd></div><div><dt>온도(temperature)</dt><dd>다음 토큰을 뽑을 때 무작위의 세기를 정하는 값. 낮을수록 같은 답이 나오기 쉽다.</dd></div><div><dt>회귀 테스트</dt><dd>변경 뒤에도 이전 성능이 유지되는지 같은 시험으로 다시 확인하는 일.</dd></div><div><dt>JSON 스키마</dt><dd>JSON 데이터가 가져야 할 항목과 자료형을 정해 둔 규칙. 출력 형식을 고정할 때 쓴다.</dd></div></dl><div class="references">
         <h4>참고</h4>
         <ol>
           <li>D. Park et al., “A Study on Performance Improvement of Prompt Engineering for Generative AI with a Large Language Model,” <em>Journal of Web Engineering</em> (SCIE), 2024.</li>
