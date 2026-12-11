@@ -163,3 +163,58 @@
     if (sorted.some(function (r, k) { return r !== rows[k]; })) sorted.forEach(function (r) { box.insertBefore(r, after); });
   });
 })();
+
+/* 12-11: 홈 공지 4줄 첫 방문 강조 — 방문(세션)당 한 번, 박스가 보일 때 테두리 빛 + 양쪽 폭죽. 움직임 줄이기 설정이면 생략 */
+(function () {
+  var first = document.querySelector('#homePromo .paper-promo'), last = document.querySelector('#homePromo4 .paper-promo');
+  if (!first || !last || !window.IntersectionObserver) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  try { if (sessionStorage.getItem('pfx.done')) return; } catch (e) {}
+  var io = new IntersectionObserver(function (es) {
+    if (!es.some(function (e) { return e.isIntersecting; })) return;
+    io.disconnect(); try { sessionStorage.setItem('pfx.done', '1'); } catch (e) {}
+    setTimeout(play, 650);
+  }, { threshold: 0.9 });
+  io.observe(last);
+
+  function box() {
+    var a = first.getBoundingClientRect(), b = last.getBoundingClientRect();
+    return { l: a.left + scrollX, t: a.top + scrollY, w: a.width, h: b.bottom - a.top, vl: a.left, vt: a.top, vb: b.bottom };
+  }
+  function play() {
+    var ring = document.createElement('div'), glow = document.createElement('div');
+    ring.className = 'pfx-ring'; ring.innerHTML = '<i></i>'; glow.className = 'pfx-glow';
+    function place() { var r = box(); [ring, glow].forEach(function (x) { x.style.cssText += ';left:' + (r.l - 1) + 'px;top:' + (r.t - 1) + 'px;width:' + (r.w + 2) + 'px;height:' + (r.h + 2) + 'px'; }); }
+    place(); document.body.appendChild(glow); document.body.appendChild(ring);
+    addEventListener('resize', place);
+    setTimeout(burst, 350);
+    setTimeout(function () { ring.classList.add('pfx-out'); glow.classList.add('pfx-out'); }, 4200);
+    setTimeout(function () { ring.remove(); glow.remove(); removeEventListener('resize', place); }, 5000);
+  }
+  function burst() {
+    var c = document.createElement('canvas'), x = c.getContext('2d'), d = Math.min(devicePixelRatio || 1, 2), W = innerWidth, H = innerHeight, r = box(), P = [], t0 = 0;
+    if (!x) return;
+    c.className = 'pfx-confetti'; c.width = W * d; c.height = H * d; x.scale(d, d); document.body.appendChild(c);
+    var C = ['#4a6bff', '#7b5cff', '#18a88a', '#f0a91e', '#ff6b8a', '#2440c8', '#ffd25e'], n = W < 700 ? 70 : 120;
+    [[r.vl + 24, r.vt + 20, -1], [r.vl + r.w - 24, r.vt + 20, 1]].forEach(function (o) {
+      for (var i = 0; i < n; i++) {
+        var ang = (-90 - o[2] * (18 + Math.random() * 42)) * Math.PI / 180, sp = 7 + Math.random() * 9;
+        P.push({ x: o[0], y: o[1], vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp, s: 5 + Math.random() * 6, rot: Math.random() * 6.28, vr: (Math.random() - .5) * .35,
+          c: C[i % C.length], k: Math.random() < .3 ? 1 : 0, wob: Math.random() * 6.28 });
+      }
+    });
+    function f(ts) {
+      if (!t0) t0 = ts; var e = ts - t0, alive = 0;
+      x.clearRect(0, 0, W, H);
+      P.forEach(function (p) {
+        p.vx *= .985; p.vy = p.vy * .985 + .32; p.x += p.vx + Math.sin(p.wob += .1) * .6; p.y += p.vy; p.rot += p.vr;
+        if (p.y > H + 20) return; alive++;
+        x.save(); x.globalAlpha = e > 2600 ? Math.max(0, 1 - (e - 2600) / 900) : 1; x.translate(p.x, p.y); x.rotate(p.rot); x.fillStyle = p.c;
+        if (p.k) { x.beginPath(); x.arc(0, 0, p.s / 2.4, 0, 6.28); x.fill(); } else { x.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2 * (0.4 + Math.abs(Math.cos(p.rot)))); }
+        x.restore();
+      });
+      if (alive && e < 3500) requestAnimationFrame(f); else c.remove();
+    }
+    requestAnimationFrame(f);
+  }
+})();

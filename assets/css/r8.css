@@ -765,3 +765,20 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
 @media (max-width: 640px) { .proj-row2 { grid-template-columns: minmax(0, 1fr); } .proj-side { grid-column: 1; } .proj-span, .proj-yrs { max-width: none; } }
 /* 12-11: 연도 표기 네 자리 통일 — 짧은 칸도 "2025"가 들어가게 막대 칸·연도 칸에 같은 최소 폭 */
 .proj-span b, .proj-yrs em { min-width: 34px; }
+
+/* 12-11: 홈 공지 4줄 첫 방문 강조 — 도는 빛 테두리 + 바깥 빛(효과 요소는 r8.js 가 붙였다 뗌) */
+.pfx-ring, .pfx-glow { position: absolute; pointer-events: none; z-index: 5; border-radius: 17px; }
+.pfx-ring { padding: 2px; overflow: hidden; opacity: 0; animation: pfxIn .5s ease forwards;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+.pfx-ring > i { position: absolute; left: 50%; top: 50%; width: 200vmax; height: 200vmax; margin: -100vmax 0 0 -100vmax;
+  background: conic-gradient(from 0deg, transparent 0 52%, #6f8cff 62%, #b38bff 70%, #3cc8aa 78%, #f0b43c 86%, #fff 90%, transparent 96%);
+  animation: pfxSpin 1.9s linear infinite; }
+.pfx-glow { animation: pfxGlow 1.3s ease-in-out 3 alternate; }
+.pfx-out { transition: opacity .7s ease; opacity: 0 !important; }
+@keyframes pfxIn { to { opacity: 1; } }
+@keyframes pfxSpin { to { transform: rotate(360deg); } }
+@keyframes pfxGlow { from { box-shadow: 0 0 0 0 rgba(80,110,255,0); } to { box-shadow: 0 0 28px 4px rgba(80,110,255,.28), 0 0 0 1px rgba(80,110,255,.25); } }
+[data-theme="dark"] .pfx-glow { animation-name: pfxGlowD; }
+@keyframes pfxGlowD { from { box-shadow: 0 0 0 0 rgba(140,160,255,0); } to { box-shadow: 0 0 30px 5px rgba(140,160,255,.32), 0 0 0 1px rgba(140,160,255,.35); } }
+.pfx-confetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 60; }
