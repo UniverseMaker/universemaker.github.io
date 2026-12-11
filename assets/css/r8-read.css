@@ -355,3 +355,50 @@ a.rd-pg:hover .rd-pg-t { color: var(--accent-ink); }
 .bk-empty { margin: 0; color: var(--muted); font-size: 14.5px; }
 .bk-list li.bk-empty { padding: 22px 4px; border-bottom: 1px solid var(--line); }
 @media (max-width: 640px) { .bk-preface { padding: 22px 18px; } }
+
+/* 12-11: 논문 초상세 해설 문서(fp-doc). 전문 번역 + 단락별 해설 + 그림 읽는 법 + 용어 풀이 */
+.rd-doc .fp-doc .fp-how { margin-top: 1.6em; margin-bottom: 0; padding: .9em 1.15em; border-radius: 12px; background: var(--surface); font: 500 .88em/1.7 var(--sans); color: var(--ink-soft); }
+.rd-doc .fp-doc .fp-h2 { scroll-margin-top: 90px; padding-top: .9em; border-top: 1px solid var(--line); }
+.rd-doc .fp-doc .fp-h2.fp-front { border-top: 0; padding-top: 0; }
+.rd-doc .fp-doc .fp-chap { margin-right: .15em; color: var(--accent-ink); font-family: var(--sans); font-weight: 800; }
+.rd-doc .fp-doc .fp-h3 { margin-top: 2em; margin-bottom: .6em; font: 700 1.12em/1.45 var(--rd-font); color: var(--ink); scroll-margin-top: 90px; }
+.rd-doc .fp-doc .fp-h4, .rd-doc .fp-doc .fp-h5 { margin-top: 1.6em; margin-bottom: .5em; font: 700 1em/1.5 var(--rd-font); color: var(--ink); }
+.rd-doc .fp-doc .fp-h5 { font-size: .95em; color: var(--ink-soft); }
+.rd-doc .fp-doc .fp-p, .rd-doc .fp-doc .fp-ul { margin-top: 0; margin-bottom: 1.15em; font-family: var(--rd-font); font-size: 1em; line-height: var(--rd-lh); color: var(--ink); }
+.rd-doc .fp-doc .fp-ul { padding-left: 1.3em; }
+.rd-doc .fp-doc .fp-ul li { margin: 0 0 .55em; }
+.rd-doc .fp-doc .fp-ul li > .fp-note { margin: .6em 0 .2em; }
+.rd-doc .fp-doc .fp-glance .fp-ul { padding: 1em 1.2em 1em 2.3em; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); }
+.rd-doc .fp-doc .fp-glance .fp-ul li:last-child { margin-bottom: 0; }
+.rd-doc .fp-doc .fp-note { margin-top: -.35em; margin-bottom: 1.5em; padding: .75em 1em .8em 1.05em; border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; background: var(--accent-soft); font: 400 .9em/1.72 var(--sans); color: var(--ink); }
+.rd-doc .fp-doc .fp-k { display: inline-block; margin-right: .6em; font: 800 .78em/1 var(--sans); letter-spacing: .04em; color: var(--accent-ink); vertical-align: .08em; }
+.rd-doc .fp-doc .fp-part { display: flex; align-items: center; gap: 14px; margin-top: 3.2em; margin-bottom: .4em; font: 800 .8em/1 var(--sans); letter-spacing: .12em; color: var(--muted); }
+.rd-doc .fp-doc .fp-part::before, .rd-doc .fp-doc .fp-part::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.rd-doc .wd-wrap.fp-doc > .fp-fig { max-width: min(var(--rd-wpx), 100%); margin-top: 1.8em; margin-bottom: 1.9em; }
+.rd-doc .fp-doc .fp-figbox { display: block; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; text-align: center; cursor: zoom-in; }
+.rd-doc .fp-doc .fp-figbox img { max-width: 100%; height: auto; }
+.rd-doc .fp-doc .fp-fig figcaption { margin-top: .7em; font: 600 .86em/1.6 var(--sans); color: var(--ink-soft); text-align: left; }
+.rd-doc .fp-doc .fp-read { margin: .55em 0 0; padding: .65em .95em; border-radius: 10px; background: var(--surface); font: 400 .86em/1.7 var(--sans); color: var(--ink); }
+.rd-doc .fp-doc .fp-eq { display: flex; align-items: center; gap: 1em; margin-top: 1.2em; margin-bottom: 1.3em; padding: .9em 1.1em; border-radius: 10px; background: var(--surface); font: 500 1.05em/1.6 "Cambria Math", "STIX Two Math", Georgia, serif; color: var(--ink); overflow-x: auto; }
+.rd-doc .fp-doc .fp-eq-b { flex: 1; text-align: center; white-space: nowrap; }
+.rd-doc .fp-doc .fp-eq-n { color: var(--muted); font-family: var(--sans); font-size: .85em; }
+.rd-doc .fp-doc .fp-alg { margin-top: 1.4em; margin-bottom: 1.5em; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.rd-doc .fp-doc .fp-alg-h { margin: 0; padding: .7em 1em; background: var(--surface); font: 700 .9em/1.5 var(--sans); color: var(--ink); }
+.rd-doc .fp-doc .fp-alg-l { margin: 0; padding: .7em 1em .8em 3em; font: 400 .88em/1.75 ui-monospace, "Cascadia Code", Consolas, monospace; color: var(--ink); counter-reset: alg; list-style: none; overflow-x: auto; }
+.rd-doc .fp-doc .fp-alg-l li { position: relative; white-space: nowrap; }
+.rd-doc .fp-doc .fp-alg-l li:not(.nn) { counter-increment: alg; }
+.rd-doc .fp-doc .fp-alg-l li:not(.nn)::before { content: counter(alg); position: absolute; left: -2.2em; width: 1.6em; text-align: right; color: var(--muted); }
+.rd-doc .fp-doc .fp-alg-l li.nn { margin-left: -2em; color: var(--ink-soft); }
+.rd-doc .fp-doc details.fp-qa, .rd-doc .fp-doc details.fp-orig { margin-top: 0; margin-bottom: .7em; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); font: 400 .93em/1.7 var(--sans); }
+.rd-doc .fp-doc details summary { padding: .75em 1em; cursor: pointer; font-weight: 600; color: var(--ink); }
+.rd-doc .fp-doc details p { margin: 0; padding: 0 1em .9em; color: var(--ink-soft); }
+.rd-doc .fp-doc .fp-terms { margin-top: 0; margin-bottom: 1.4em; font: 400 .92em/1.7 var(--sans); }
+.rd-doc .fp-doc .fp-terms > div { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 4px 18px; padding: .7em 0; border-bottom: 1px solid var(--line); }
+.rd-doc .fp-doc .fp-terms dt { font-weight: 700; color: var(--ink); }
+.rd-doc .fp-doc .fp-terms dd { margin: 0; color: var(--ink-soft); }
+.rd-doc .fp-doc .fp-refs { margin-top: 0; padding-left: 2em; font: 400 .84em/1.65 var(--sans); color: var(--ink-soft); }
+.rd-doc .fp-doc .fp-refs li { margin-bottom: .45em; overflow-wrap: anywhere; }
+.rd-doc .fp-doc .fp-src { margin-top: 0; padding: .9em 1.1em; border-radius: 12px; background: var(--surface); font: 400 .86em/1.7 var(--sans); color: var(--ink-soft); }
+.rd-doc .fp-doc code { padding: .08em .35em; border-radius: 5px; background: var(--surface-2, var(--surface)); font: 500 .88em ui-monospace, Consolas, monospace; }
+@media (max-width: 640px) { .rd-doc .fp-doc .fp-terms > div { grid-template-columns: 1fr; } .rd-doc .fp-doc .fp-figbox { padding: 8px; } }
+@media print { .rd-doc .fp-doc .fp-note, .rd-doc .fp-doc .fp-fig, .rd-doc .fp-doc .fp-alg { break-inside: avoid; } .rd-doc .fp-doc details > * { display: block; } }
