@@ -164,16 +164,15 @@
   });
 })();
 
-/* 12-11: 홈 공지 4줄 첫 방문 강조 — 방문(세션)당 한 번, 박스가 보일 때 테두리 빛 + 양쪽 폭죽. 움직임 줄이기 설정이면 생략 */
+/* 12-11: 홈 공지 4줄 강조. 홈을 열 때마다(새로고침·홈 이동 포함) 박스가 보이면 도는 빛 테두리와 양쪽 폭죽,
+   약 4초 뒤 서서히 사라지고 이어서 무지개 테두리가 희미하게 심장박동처럼 계속 뜀. 움직임 줄이기 설정이면 생략 */
 (function () {
   var first = document.querySelector('#homePromo .paper-promo'), last = document.querySelector('#homePromo4 .paper-promo');
   if (!first || !last || !window.IntersectionObserver) return;
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  try { if (sessionStorage.getItem('pfx.done')) return; } catch (e) {}
   var io = new IntersectionObserver(function (es) {
     if (!es.some(function (e) { return e.isIntersecting; })) return;
-    io.disconnect(); try { sessionStorage.setItem('pfx.done', '1'); } catch (e) {}
-    setTimeout(play, 650);
+    io.disconnect(); setTimeout(play, 650);
   }, { threshold: 0.9 });
   io.observe(last);
 
@@ -184,12 +183,14 @@
   function play() {
     var ring = document.createElement('div'), glow = document.createElement('div');
     ring.className = 'pfx-ring'; ring.innerHTML = '<i></i>'; glow.className = 'pfx-glow';
-    function place() { var r = box(); [ring, glow].forEach(function (x) { x.style.cssText += ';left:' + (r.l - 1) + 'px;top:' + (r.t - 1) + 'px;width:' + (r.w + 2) + 'px;height:' + (r.h + 2) + 'px'; }); }
+    function place() { var r = box(); [ring, glow].forEach(function (x) { x.style.left = (r.l - 1) + 'px'; x.style.top = (r.t - 1) + 'px'; x.style.width = (r.w + 2) + 'px'; x.style.height = (r.h + 2) + 'px'; }); }
     place(); document.body.appendChild(glow); document.body.appendChild(ring);
     addEventListener('resize', place);
+    if (window.ResizeObserver) new ResizeObserver(place).observe(document.body);   /* 이미지·글꼴이 늦게 와서 위치가 밀려도 따라감 */
+    requestAnimationFrame(function () { requestAnimationFrame(function () { ring.classList.add('on'); glow.classList.add('on'); }); });
     setTimeout(burst, 350);
-    setTimeout(function () { ring.classList.add('pfx-out'); glow.classList.add('pfx-out'); }, 4200);
-    setTimeout(function () { ring.remove(); glow.remove(); removeEventListener('resize', place); }, 5000);
+    setTimeout(function () { ring.classList.remove('on'); glow.classList.remove('on'); }, 4200);   /* 1.2초 동안 서서히 사라짐 */
+    setTimeout(function () { ring.classList.add('beat'); glow.classList.add('beat'); }, 5500);   /* 이후 심장박동 */
   }
   function burst() {
     var c = document.createElement('canvas'), x = c.getContext('2d'), d = Math.min(devicePixelRatio || 1, 2), W = innerWidth, H = innerHeight, r = box(), P = [], t0 = 0;
