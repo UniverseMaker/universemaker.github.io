@@ -137,11 +137,29 @@
   });
 })();
 
-/* 2026-12-11 연구 과제: 끝난 달이 이번 달 이후면 '진행 중' 표시 */
+/* 2026-12-11 연구 과제: 오늘 날짜로 진행 중/진행 완료, 연차 칸 채움, 진행 중(남은 기간 긴 순) → 완료(원래 순) 정렬 */
 (function () {
-  var d = new Date(), now = d.getFullYear() * 100 + d.getMonth() + 1;
-  document.querySelectorAll('.proj-row2[data-end]').forEach(function (r) {
-    var p = r.getAttribute('data-end').split('.');
-    if (+p[0] * 100 + +p[1] >= now) r.classList.add('is-ongoing');
+  var d = new Date(), now = d.getFullYear() * 12 + d.getMonth() + (d.getDate() - 1) / 31;
+  var lists = [];
+  document.querySelectorAll('.proj-row2[data-start][data-end]').forEach(function (r) {
+    var s = r.getAttribute('data-start').split('.'), e = r.getAttribute('data-end').split('.');
+    var a = +s[0] * 12 + (+s[1] - 1), end = +e[0] * 12 + +e[1], done = now >= end;
+    r.classList.toggle('is-done', done); r.classList.toggle('is-ongoing', !done);
+    r._end = end; r._done = done; r._i = +r.getAttribute('data-i') || 0;
+    r.querySelectorAll('.proj-span b').forEach(function (b) {
+      var n = parseFloat(b.style.flexGrow || b.style.flex) || 12, f = Math.max(0, Math.min(1, (now - a) / n));
+      var i = b.querySelector('i'); if (i) i.style.width = (f * 100).toFixed(1) + '%'; a += n;
+    });
+    if (lists.indexOf(r.parentNode) < 0) lists.push(r.parentNode);
+  });
+  lists.forEach(function (box) {
+    var rows = [].slice.call(box.children).filter(function (x) { return x._end; });
+    var sorted = rows.slice().sort(function (x, y) {
+      if (x._done !== y._done) return x._done ? 1 : -1;
+      if (!x._done && x._end !== y._end) return y._end - x._end;
+      return x._i - y._i;
+    });
+    var after = rows[rows.length - 1].nextSibling;
+    if (sorted.some(function (r, k) { return r !== rows[k]; })) sorted.forEach(function (r) { box.insertBefore(r, after); });
   });
 })();
