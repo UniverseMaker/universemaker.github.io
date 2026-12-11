@@ -753,8 +753,8 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
 .proj-span b { position: relative; overflow: hidden; border-radius: 3px; background: color-mix(in srgb, var(--line) 80%, transparent); }
 .proj-span i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); }
 .proj-row2.is-done .proj-span i { background: color-mix(in srgb, var(--accent) 45%, var(--line)); }
-.proj-yrs { display: flex; justify-content: space-between; width: 100%; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; line-height: 1.2; }
-.proj-yrs em { font-style: normal; }
+.proj-yrs { display: flex; gap: 3px; width: 100%; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.proj-yrs em { min-width: 0; font-style: normal; text-align: left; white-space: nowrap; }
 @media (max-width: 1120px) { .proj-row2 { grid-template-columns: 150px minmax(0, 1fr) 230px; column-gap: 24px; } }
 @media (max-width: 960px) {
   .proj-row2 { grid-template-columns: 140px minmax(0, 1fr); }
