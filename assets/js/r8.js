@@ -136,3 +136,12 @@
     e.preventDefault(); open(el);
   });
 })();
+
+/* 2026-12-11 연구 과제: 끝난 달이 이번 달 이후면 '진행 중' 표시 */
+(function () {
+  var d = new Date(), now = d.getFullYear() * 100 + d.getMonth() + 1;
+  document.querySelectorAll('.proj-row2[data-end]').forEach(function (r) {
+    var p = r.getAttribute('data-end').split('.');
+    if (+p[0] * 100 + +p[1] >= now) r.classList.add('is-ongoing');
+  });
+})();
