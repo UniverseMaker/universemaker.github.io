@@ -305,7 +305,8 @@
   }
   function bind(box) { [].forEach.call(box.querySelectorAll("[data-i]"), function (x) { x._a = MK[+x.getAttribute("data-i")]; }); }
   function inl(s) {
-    var o = "", re = /`([^`\n]{1,300})`|\[([^\]\n]{1,120})\]\((action:[^)\n]{1,300})\)|\[([^\]\n]{1,200})\]\(([^)\s]{1,400})\)|(https?:\/\/[^\s<>()"']+[^\s<>()"'.,;:!?])/g, i = 0, m;
+    s = s.replace(/\[(https?:\/\/[^\s\[\]()]{1,400})\](?!\()/g, "$1");   /* [https://…] 는 대괄호 떼고 링크로 */
+    var o = "", re = /`([^`\n]{1,300})`|\[([^\]\n]{1,120})\]\((action:[^)\n]{1,300})\)|\[([^\]\n]{1,200})\]\(([^)\s]{1,400})\)|(https?:\/\/[^\s<>()"'\[\]]+[^\s<>()"'\[\].,;:!?])/g, i = 0, m;
     while ((m = re.exec(s))) {
       o += em(s.slice(i, m.index)); i = re.lastIndex;
       o += m[1] != null ? "<code>" + esc(m[1]) + "</code>" : m[2] != null ? mark(m[2], m[3]) : link(m[4] != null ? m[4] : m[6], m[4] != null ? m[5] : m[6]);
@@ -374,10 +375,10 @@
     var u, v, p = [], t;
     switch (n) {
       case "navigate":
-        /* 메뉴 페이지와 상세만(PAGE). landing 은 메뉴 밖 페이지라 이동 대상에서 제외 */
+        /* 공개 페이지(PAGE)만. landing 도 사이트맵에 있는 공개 페이지라 허용 */
         v = String(a.path || a.url || a.href || a.page || "").trim().replace(/^["']+|["']+$/g, "");
         if (EN && v && !/^(\/|[a-z][a-z0-9+.\-]*:|en\/)/i.test(v)) v = "en/" + v;   /* 영문 쪽에서 상대 경로는 영문 페이지로 */
-        return (u = site(v)) && !/(^|\/)landing\.html$/.test(u.pathname) && { d: decodeURI(u.pathname.slice(ROOT_PATH.length)) || "/", run: chk(u) };
+        return (u = site(v)) && { d: decodeURI(u.pathname.slice(ROOT_PATH.length)) || "/", run: chk(u) };
       case "open_graph":   /* _GRAPH_NOTES.md 6절: #node=<id>&view=graph|list, #q=<검색어> */
         if (a.node != null && !ID.test(a.node)) return null;
         if (a.node != null && (!GF.test(a.node) || !gid(a.node))) return glist();
