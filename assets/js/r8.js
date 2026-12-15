@@ -195,11 +195,11 @@
     setTimeout(function () { ring.classList.remove('on'); glow.classList.remove('on'); }, 4200);   /* 1.2초 동안 서서히 사라짐 */
     setTimeout(function () { ring.classList.add('beat'); glow.classList.add('beat'); }, 5500);   /* 이후 심장박동 */
   }
-  /* 12-15: 축포 5종. 0 양쪽 축포, 1 불꽃놀이, 2 꽃가루 비, 3 별빛, 4 대축제(전부 합친 화려한 판). 테마 메뉴에서 고르고 기본은 랜덤(localStorage dpark-fx, 5 또는 없음) */
+  /* 12-15: 축포 6종. 0 양쪽 축포, 1 불꽃놀이, 2 꽃가루 비, 3 별빛, 4 대축제, 6 피날레(가장 화려함). 5 는 랜덤. 테마 메뉴에서 고르고(localStorage dpark-fx) 기본은 4 대축제 */
   var FXC = ['#4a6bff', '#7b5cff', '#18a88a', '#f0a91e', '#ff6b8a', '#2440c8', '#ffd25e', '#ff5d5d', '#3fb6f0', '#c35cf0'], fxCanvas = null;
-  function fxKind() { var v = null; try { v = localStorage.getItem('dpark-fx'); } catch (e) {} v = v === null || v === '' || isNaN(+v) ? 5 : +v; return v >= 0 && v <= 4 ? v : Math.floor(Math.random() * 5); }
+  function fxKind() { var v = null; try { v = localStorage.getItem('dpark-fx'); } catch (e) {} v = v === null || v === '' || isNaN(+v) ? 4 : +v; return v === 5 ? [0, 1, 2, 3, 4, 6][Math.floor(Math.random() * 6)] : (v >= 0 && v <= 6 ? v : 4); }
   function burst(kind) {
-    if (kind === undefined || kind === null || kind > 4) kind = fxKind();
+    if (kind === undefined || kind === null || kind === 5) kind = fxKind();
     if (fxCanvas) { fxCanvas.remove(); fxCanvas = null; }
     var c = document.createElement('canvas'), x = c.getContext('2d'), d = Math.min(devicePixelRatio || 1, 2), W = innerWidth, H = innerHeight, r = box(), P = [], Q = [], t0 = 0, small = W < 700, m = small ? .55 : 1;
     if (!x) return;
@@ -215,17 +215,46 @@
       for (var i = 0; i < n; i++) { var a = 6.28 * i / n + rnd(-.05, .05), sp = rnd(2.2, 6.4) * (small ? .8 : 1); P.push({ x: px, y: py, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, g: .045, dr: .972, s: rnd(2.2, 3.8), c: Math.random() < .5 ? c1 : c2, k: 3, age: 0, life: rnd(1100, 1700), px: px, py: py }); }
       P.push({ x: px, y: py, vx: 0, vy: 0, g: 0, dr: 1, s: 46, c: c1, k: 5, age: 0, life: 260 });
     }
-    function rocket(px, ty, n) { var c1 = col(); P.push({ x: px, y: H + 10, vx: rnd(-.4, .4), vy: -(H + 10 - ty) / 34, g: 0, dr: 1, s: 3, c: c1, k: 6, age: 0, life: 560, done: function (p) { shell(p.x, p.y, n, c1); } }); }
+    /* 모양 불꽃: ring 고리, heart 하트, star 별, willow 금빛 버들, crackle 터진 자리마다 한 번 더 터짐 */
+    function shape(px, py, type, n, c1) {
+      var gold = ['#ffd25e', '#f0a91e', '#ffb13d', '#ffe9a8'], q = small ? .75 : 1;
+      for (var i = 0; i < n; i++) {
+        var t = 6.2832 * i / n, vx, vy, o = { x: px, y: py, g: .03, dr: .97, s: rnd(2.6, 4), c: c1, k: 3, age: 0, life: rnd(1500, 1900) };
+        if (type === 'heart') { vx = Math.pow(Math.sin(t), 3) * 6.4; vy = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) / 16 * 6.4; }
+        else if (type === 'star') { var u = i / n * 10, a0 = Math.floor(u), fr = u - a0, r0 = a0 % 2 ? 2.8 : 6.8, r1 = a0 % 2 ? 6.8 : 2.8, g0 = -1.5708 + a0 * .62832, g1 = g0 + .62832; vx = Math.cos(g0) * r0 * (1 - fr) + Math.cos(g1) * r1 * fr; vy = Math.sin(g0) * r0 * (1 - fr) + Math.sin(g1) * r1 * fr; }
+        else if (type === 'ring') { var out = i % 2 ? 6.6 : 4; vx = Math.cos(t) * out; vy = Math.sin(t) * out; if (i % 2) o.c = '#ffd25e'; }
+        else if (type === 'willow') { var sw = rnd(1.5, 7.2); vx = Math.cos(t) * sw; vy = Math.sin(t) * sw - 1; o.c = gold[i % 4]; o.g = .06; o.dr = .976; o.s = rnd(2, 3.2); o.life = rnd(2300, 3300); }
+        else { var sc = rnd(3, 7); vx = Math.cos(t) * sc; vy = Math.sin(t) * sc; if (i % 6 === 0) { o.life = rnd(700, 950); o.done = function (p) { if (P.length < CAP) shell(p.x, p.y, small ? 8 : 14, col()); }; } }
+        o.vx = vx * q; o.vy = vy * q; P.push(o);
+      }
+      P.push({ x: px, y: py, vx: 0, vy: 0, g: 0, dr: 1, s: 64, c: c1, k: 5, age: 0, life: 320 });
+    }
+    function rocket(px, ty, n, type) { var c1 = col(); P.push({ x: px, y: H + 10, vx: rnd(-.4, .4), vy: -(H + 10 - ty) / 34, g: 0, dr: 1, s: 3, c: c1, k: 6, age: 0, life: 560, done: function (p) { if (type) shape(p.x, p.y, type, n, c1); else shell(p.x, p.y, n, c1); } }); }
     function rain(n, span) { for (var i = 0; i < n; i++) (function (i) { at(rnd(0, span), function () { P.push({ x: rnd(0, W), y: -14, vx: rnd(-.6, .6), vy: rnd(2.2, 5), g: .03, dr: .995, s: rnd(6, 12), rot: rnd(0, 6.28), vr: rnd(-.16, .16), c: col(), k: Math.random() < .25 ? 1 : (Math.random() < .2 ? 4 : 0), wob: rnd(0, 6.28), w: 1.5, age: 0, life: 5200 }); }); })(i); }
     function stars(n) {                                               /* 공지 상자 둘레에서 바깥으로 흩어지는 별 */
       for (var i = 0; i < n; i++) { var e = Math.random(), sx = r.vl + (e < .5 ? rnd(0, r.w) : (Math.random() < .5 ? 0 : r.w)), sy = r.vt + (e < .5 ? (Math.random() < .5 ? 0 : r.h) : rnd(0, r.h)), a = Math.atan2(sy - (r.vt + r.h / 2), sx - (r.vl + r.w / 2)) + rnd(-.5, .5), sp = rnd(1.2, 6);
         P.push({ x: sx, y: sy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 1.2, g: .018, dr: .978, s: rnd(5, 13), rot: rnd(0, 6.28), vr: rnd(-.08, .08), c: ['#ffd25e', '#f0a91e', '#ffb13d', '#7b5cff', '#3fb6f0', '#ff6b8a'][i % 6], k: 2, tw: rnd(0, 6.28), age: 0, life: rnd(1700, 3000) }); }
     }
-    var L = r.vl + 24, R = r.vl + r.w - 24, T = r.vt + 20, n = Math.round(120 * m);
+    var L = r.vl + 24, R = r.vl + r.w - 24, T = r.vt + 20, n = Math.round(120 * m), CAP = small ? 1100 : 2400, END = kind === 6 ? 15000 : 9000;
     if (kind === 0) { cannon(L, T, -1, n); cannon(R, T, 1, n); }
     else if (kind === 1) { for (var i = 0; i < 7; i++) (function (i) { at(i * 330 + rnd(0, 120), function () { rocket(rnd(W * .12, W * .88), rnd(H * .12, H * .5), Math.round(rnd(54, 84) * m)); }); })(i); }
     else if (kind === 2) { rain(Math.round(260 * m), 2200); }
     else if (kind === 3) { stars(Math.round(130 * m)); at(700, function () { stars(Math.round(90 * m)); }); at(1400, function () { stars(Math.round(60 * m)); }); }
+    else if (kind === 6) {                                            /* 피날레: 개막 축포, 모양 불꽃 행진, 부채꼴 일제 발사, 금빛 버들로 마무리(약 11초) */
+      var N = function (v) { return Math.round(v * m); };
+      cannon(L, T, -1, N(170), 1.2); cannon(R, T, 1, N(170), 1.2); stars(N(110));
+      at(400, function () { cannon(0, H, 1, N(150), 1.8); cannon(W, H, -1, N(150), 1.8); });
+      [['heart', .5, .3], ['ring', .2, .24], ['ring', .8, .24], ['star', .35, .18], ['star', .65, .18], ['crackle', .14, .4], ['crackle', .86, .4], ['heart', .28, .3], ['heart', .72, .3], ['crackle', .5, .2]].forEach(function (o, i) {
+        at(800 + i * 380, function () { rocket(W * o[1] + rnd(-20, 20), H * o[2] + rnd(-15, 15), N(o[0] === 'crackle' ? 72 : 88), o[0]); });
+      });
+      for (var v = 0; v < 12; v++) (function (v) { at(1100 + v * 330, function () { rocket(rnd(W * .06, W * .94), rnd(H * .1, H * .5), N(rnd(50, 76))); }); })(v);
+      at(1600, function () { rain(N(340), 5200); });
+      at(3000, function () { cannon(L, T, -1, N(130), 1.15); cannon(R, T, 1, N(130), 1.15); stars(N(90)); });
+      for (var w = 0; w < 9; w++) (function (w) { at(5300 + Math.abs(w - 4) * 110, function () { rocket(W * (.08 + w * .105), H * (.16 + Math.abs(w - 4) * .05), N(58), w % 2 ? undefined : 'ring'); }); })(w);
+      at(6300, function () { cannon(0, H, 1, N(170), 1.9); cannon(W, H, -1, N(170), 1.9); cannon(W * .5, H, 1, N(80), 1.8); cannon(W * .5, H, -1, N(80), 1.8); });
+      [.5, .22, .78, .36, .64].forEach(function (p, i) { at(7000 + i * 160, function () { rocket(W * p, H * (i ? .24 : .14), N(i ? 110 : 170), 'willow'); }); });
+      at(7700, function () { rocket(W * .5, H * .32, N(120), 'heart'); stars(N(120)); });
+    }
     else {                                                            /* 대축제: 축포 두 번, 아래 모서리 대포, 불꽃 열두 발, 꽃가루 비, 별 */
       cannon(L, T, -1, Math.round(n * 1.4), 1.15); cannon(R, T, 1, Math.round(n * 1.4), 1.15);
       at(350, function () { cannon(0, H, 1, Math.round(n * 1.1), 1.7); cannon(W, H, -1, Math.round(n * 1.1), 1.7); });
@@ -257,7 +286,7 @@
           else { x.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2 * (0.4 + Math.abs(Math.cos(p.rot)))); } }
         x.restore();
       }
-      if ((P.length || Q.length) && e < 9000) requestAnimationFrame(f); else { c.remove(); if (fxCanvas === c) fxCanvas = null; }
+      if ((P.length || Q.length) && e < END) requestAnimationFrame(f); else { c.remove(); if (fxCanvas === c) fxCanvas = null; }
     }
     requestAnimationFrame(f);
   }

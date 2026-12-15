@@ -94,7 +94,11 @@ a:hover { color: var(--accent-ink); }
 .ticker .items a:hover { color: var(--accent-ink); }
 .mobile-nav { background: var(--bg); }
 .mobile-nav a { font-family: var(--serif-ko); font-size: 1.3rem; font-weight: 600; }
-.mobile-nav .m-sep { height: 10px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+/* 12-15: 선 두 줄 대신 묶음 이름으로 구분 */
+.mobile-nav > * { flex-shrink: 0; }
+.mobile-nav .m-sep { display: block; padding: 26px 0 2px; }
+.mobile-nav .m-sep::before { content: "더 둘러보기"; color: var(--accent-ink, var(--accent)); font: 800 12.5px/1 Pretendard, sans-serif; letter-spacing: .04em; }
+html[lang^="en"] .mobile-nav .m-sep::before { content: "Explore more"; }
 
 /* ---------- 3. 섹션 머리 · 여백 체계 ---------- */
 .section { padding: 56px 0; }
