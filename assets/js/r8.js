@@ -177,8 +177,10 @@
   io.observe(last);
 
   function box() {
-    var a = first.getBoundingClientRect(), b = last.getBoundingClientRect();
-    return { l: a.left + scrollX, t: a.top + scrollY, w: a.width, h: b.bottom - a.top, vl: a.left, vt: a.top, vb: b.bottom };
+    /* 12-15: 등장 효과(transform)로 잠깐 내려가 있는 동안 재면 테두리가 어긋나므로, 변형과 무관한 offset 값으로 문서 좌표를 구함 */
+    function off(el) { var x = 0, y = 0; for (var e = el; e; e = e.offsetParent) { x += e.offsetLeft + (e !== el ? e.clientLeft : 0); y += e.offsetTop + (e !== el ? e.clientTop : 0); } return { x: x, y: y }; }
+    var a = off(first), b = off(last), w = first.offsetWidth, h = b.y + last.offsetHeight - a.y;
+    return { l: a.x, t: a.y, w: w, h: h, vl: a.x - scrollX, vt: a.y - scrollY, vb: a.y + h - scrollY };
   }
   function play() {
     var ring = document.createElement('div'), glow = document.createElement('div');
@@ -186,7 +188,8 @@
     function place() { var r = box(); [ring, glow].forEach(function (x) { x.style.left = (r.l - 1) + 'px'; x.style.top = (r.t - 1) + 'px'; x.style.width = (r.w + 2) + 'px'; x.style.height = (r.h + 2) + 'px'; }); }
     place(); document.body.appendChild(glow); document.body.appendChild(ring);
     addEventListener('resize', place);
-    if (window.ResizeObserver) new ResizeObserver(place).observe(document.body);   /* 이미지·글꼴이 늦게 와서 위치가 밀려도 따라감 */
+    if (window.ResizeObserver) { var ro = new ResizeObserver(place); ro.observe(document.body); ro.observe(first); ro.observe(last); }
+    addEventListener('load', place); document.addEventListener('transitionend', place, true); setInterval(place, 1500);   /* 이미지·글꼴이 늦게 와서 위치가 밀려도 따라감 */
     requestAnimationFrame(function () { requestAnimationFrame(function () { ring.classList.add('on'); glow.classList.add('on'); }); });
     setTimeout(burst, 350);
     setTimeout(function () { ring.classList.remove('on'); glow.classList.remove('on'); }, 4200);   /* 1.2초 동안 서서히 사라짐 */

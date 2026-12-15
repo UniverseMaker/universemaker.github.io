@@ -1,18 +1,17 @@
-/* 색 테마 선택(2026-12-15): 고른 테마는 localStorage 에 저장해 계속 쓰고, 고른 적이 없으면 방문마다 무작위 */
+/* 색 테마 선택(2026-12-15): 기본은 무작위(쪽을 열 때마다 새로 뽑음). 테마를 고르면 localStorage 에 저장해 그것만 씀 */
 (function () {
-  var K = 'dpark-tint', R = 'dpark-tint-rand', H = document.documentElement;
+  var K = 'dpark-tint', H = document.documentElement;
   var EN = (H.getAttribute('lang') || '').toLowerCase().indexOf('en') === 0;
-  var N = EN ? ['Original', 'Section colours', 'Gradient', 'Warm paper', 'Colour bands', 'Navy header']
-             : ['원래', '구역 색', '그라데이션', '따뜻한 종이', '색 띠', '남색 머리'];
-  var T = EN ? { btn: 'Theme', aria: 'Choose a colour theme', tip: 'Colour themes apply in light mode. Your choice is saved.' }
-             : { btn: '테마', aria: '색 테마 고르기', tip: '색 테마는 밝은 화면에 적용됩니다. 고른 테마는 저장됩니다.' };
-  function get(s, k) { try { var v = s.getItem(k); return v === null || v === '' || isNaN(+v) ? null : Math.max(0, Math.min(5, +v)); } catch (e) { return null; } }
+  var N = EN ? ['Original', 'Section colours', 'Gradient', 'Warm paper', 'Colour bands', 'Navy header', 'Random']
+             : ['원래', '구역 색', '그라데이션', '따뜻한 종이', '색 띠', '남색 머리', '랜덤'];
+  var T = EN ? { btn: 'Theme', aria: 'Choose a colour theme', tip: 'Random picks a new theme on every page load. Colour themes apply in light mode.' }
+             : { btn: '테마', aria: '색 테마 고르기', tip: '랜덤은 열 때마다 테마가 바뀝니다. 색 테마는 밝은 화면에 적용됩니다.' };
+  function get(s, k) { try { var v = s.getItem(k); return v === null || v === '' || isNaN(+v) ? null : Math.max(0, Math.min(6, +v)); } catch (e) { return null; } }
   function apply(v) { if (v > 0) H.setAttribute('data-tint', v); else H.removeAttribute('data-tint'); }
-  var cur = get(localStorage, K);
-  if (cur === null) {
-    cur = get(sessionStorage, R);
-    if (cur === null) { cur = Math.floor(Math.random() * 6); try { sessionStorage.setItem(R, cur); } catch (e) {} }
-  }
+  function roll(not) { var v; do { v = Math.floor(Math.random() * 6); } while (v === not); return v; }
+  var sel = get(localStorage, K), cur;          /* sel: 0~5 고정, 6 또는 없음은 랜덤 */
+  if (sel === null) sel = 6;
+  cur = sel === 6 ? roll(-1) : sel;
   apply(cur);
   function build() {
     var tg = document.getElementById('themeToggle');
@@ -23,11 +22,11 @@
     b.innerHTML = '<i class="tint-dot" data-t="' + cur + '"></i><span class="tint-lb">' + T.btn + '</span>';
     var m = document.createElement('div'); m.className = 'tint-menu'; m.setAttribute('role', 'menu');
     N.forEach(function (n, i) {
-      var x = document.createElement('button'); x.type = 'button'; x.setAttribute('role', 'menuitemradio'); x.setAttribute('aria-checked', String(i === cur));
+      var x = document.createElement('button'); x.type = 'button'; x.setAttribute('role', 'menuitemradio'); x.setAttribute('aria-checked', String(i === sel));
       x.innerHTML = '<i class="tint-dot" data-t="' + i + '"></i><span>' + n + '</span>';
       x.onclick = function () {
-        cur = i; apply(i); try { localStorage.setItem(K, i); } catch (e) {}
-        b.firstChild.setAttribute('data-t', i);
+        sel = i; cur = i === 6 ? roll(cur) : i; apply(cur); try { localStorage.setItem(K, i); } catch (e) {}
+        b.firstChild.setAttribute('data-t', cur);
         [].forEach.call(m.querySelectorAll('button'), function (y, k) { y.setAttribute('aria-checked', String(k === i)); });
         shut();
       };
