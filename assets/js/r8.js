@@ -203,7 +203,14 @@
     if (fxCanvas) { fxCanvas.remove(); fxCanvas = null; }
     var c = document.createElement('canvas'), x = c.getContext('2d'), d = Math.min(devicePixelRatio || 1, 2), W = innerWidth, H = innerHeight, r = box(), P = [], Q = [], t0 = 0, small = W < 700, m = small ? .55 : 1;
     if (!x) return;
-    c.className = 'pfx-confetti'; c.width = W * d; c.height = H * d; x.scale(d, d); document.body.appendChild(c); fxCanvas = c;
+    c.className = 'pfx-confetti'; size(); document.body.appendChild(c); fxCanvas = c;
+    function size() { c.width = Math.round(W * d); c.height = Math.round(H * d); c.style.width = W + 'px'; c.style.height = H + 'px'; x.setTransform(d, 0, 0, d, 0, 0); }
+    /* 12-15: 축포가 도는 중에 창 크기가 바뀌면 그림판을 새 크기로 다시 맞추고, 떠 있는 조각은 같은 비율 자리로 옮김(늘어나거나 잘리지 않게) */
+    function refit() {
+      var nd = Math.min(devicePixelRatio || 1, 2); if (innerWidth === W && innerHeight === H && nd === d) return;
+      var kx = innerWidth / W; W = innerWidth; H = innerHeight; d = nd; size(); r = box(); L = r.vl + 24; R = r.vl + r.w - 24; T = r.vt + 20;
+      P.forEach(function (p) { p.x *= kx; });
+    }
     function rnd(a, b) { return a + Math.random() * (b - a); }
     function col() { return FXC[Math.floor(Math.random() * FXC.length)]; }
     function at(t, fn) { Q.push({ t: t, fn: fn }); }
@@ -266,7 +273,7 @@
     function star(s) { x.beginPath(); for (var i = 0; i < 10; i++) { var rr = i % 2 ? s * .42 : s, a = -1.5708 + i * .6283; x.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } x.closePath(); x.fill(); }
     var last = 0;
     function f(ts) {
-      if (!t0) { t0 = ts; last = ts; } var e = ts - t0, dt = Math.min(40, ts - last), k = dt / 16.7; last = ts;
+      if (!t0) { t0 = ts; last = ts; } var e = ts - t0, dt = Math.min(40, ts - last), k = dt / 16.7; last = ts; refit();
       for (var i = Q.length - 1; i >= 0; i--) if (Q[i].t <= e) { var q = Q.splice(i, 1)[0]; q.fn(); }
       x.clearRect(0, 0, W, H);
       for (var j = P.length - 1; j >= 0; j--) {

@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="../assets/css/style.css?v=723f4fcc">
 <link rel="stylesheet" href="../assets/css/r8.css?v=54af4255">
 <link rel="stylesheet" href="../assets/css/tint.css?v=cf59afe2">
+<link rel="stylesheet" href="../assets/css/hero-slide.css?v=315163f5">
 <script src="../assets/js/tint.js?v=9aeb2550"></script>
 </head>
 <body data-base="" data-hero="photo" id="top">
@@ -85,17 +86,15 @@
         </div>
       </a>
 
-      <!-- MEDIUM -->
-      <a href="profile.html#research-projects" class="feat-card feat-medium fade-up">
-        <div class="bg bg-grad-1"></div>
-        <div class="inner">
-          <span class="cat-pill">Research Focus</span>
-          <h3>LLM · Time-Series Forecasting · Conversational AI</h3>
-          <p>Prompt engineering, Seq2Seq time-series models, lightweight language models, and emotion-aware chatbots.</p>
-          <span class="cta">Explore research areas <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-          </span>
-        </div>
-      </a>
+      <!-- MEDIUM: 최근 활동 사진 슬라이드 -->
+      <div class="feat-card feat-shots fade-up" data-sec="4" role="group" aria-label="Recent activity photos">
+        <div class="hs-view"><div class="hs-track">
+          <a class="hs-slide" href="activity.html"><img src="../assets/img/home/shot-iceccme-talk.jpg" alt="Presenting a paper at the podium" style="object-position:50% 60%">
+            <div class="inner"><span class="cat-pill">Recent Activity</span><h3>Paper Talk at ICECCME 2026</h3><p>Conference · 2026.10 · Bali</p></div></a>
+          <a class="hs-slide" href="activity.html"><img src="../assets/img/home/shot-iceccme-banner.jpg" alt="Standing beside the conference banner" style="object-position:50% 47%" loading="lazy">
+            <div class="inner"><span class="cat-pill">Recent Activity</span><h3>At ICECCME 2026</h3><p>Conference · 2026.10 · Bali</p></div></a>
+        </div></div>
+      </div>
 
       <!-- SMALL ROW -->
       <div class="feat-small-row">
@@ -107,14 +106,12 @@
             <p>2023 ~ Present</p>
           </div>
         </a>
-        <a href="profile.html#publications" class="feat-card feat-small fade-up">
+        <div class="feat-card feat-small feat-swap fade-up" data-sec="5">
           <div class="bg bg-grad-2"></div>
-          <div class="inner">
-            <span class="cat-pill">Highlights</span>
-            <h3>Papers · Patents · SW</h3>
-            <p>6 SCIE · 2 KCI papers, 4 patents, 6 registered software</p>
-          </div>
-        </a>
+          <span class="sw-mark" aria-hidden="true"><i class="on"></i><i></i></span>
+          <a class="sw-face on" href="profile.html#publications"><div class="inner"><span class="cat-pill">Highlights</span><h3>Papers · Patents · SW</h3><p>6 SCIE · 2 KCI papers, 4 patents, 6 registered software</p></div></a>
+          <a class="sw-face" href="profile.html#research-projects"><div class="inner"><span class="cat-pill">Research Focus</span><h3>LLM · Time Series · Chatbots</h3><p>Prompting, Seq2Seq, light LMs, emotion-aware chat</p></div></a>
+        </div>
       </div>
 
     </div>
@@ -256,7 +253,8 @@
 
 
 <script src="../assets/js/main.js?v=50578064"></script>
-<script src="../assets/js/r8.js?v=6c0159f8" defer></script>
+<script src="../assets/js/r8.js?v=a222e063" defer></script>
+<script src="../assets/js/hero-slide.js?v=830c012d" defer></script>
 <script src="../assets/js/ai-assist.js?v=fd1cd739" data-css="../assets/css/ai-assist.css?v=e4cfb969" defer></script>
 
 
