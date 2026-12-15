@@ -125,10 +125,18 @@
   function close() {
     if (!lb || lb.hidden) return;
     lb.classList.remove('is-on'); root.classList.remove('r8lb-lock');
+    if (/^#photo=/.test(location.hash)) history.replaceState(history.state, '', location.pathname + location.search);
     setTimeout(function () { lb.hidden = true; $('.r8lb-img', lb).removeAttribute('src'); if (opener && opener.focus) opener.focus(); }, reduce ? 0 : 180);
   }
   function go(s) { if (items.length > 1) show(idx + s); }
   window.R8Lightbox = { open: open, close: close };
+  /* 12-15: 홈 캐로셀에서 activity.html#photo=파일이름 으로 들어오면 그 사진을 바로 크게 띄움. 닫으면 그 사진 자리에서 이어 봄 */
+  (function () {
+    var m = /^#photo=([\w-]+)$/.exec(location.hash); if (!m) return;
+    var c = $$('#galleryGrid .gal-card').filter(function (x) { return (x.getAttribute('data-fig') || '').split('/').pop().split('.')[0] === m[1]; })[0];
+    if (!c) return;
+    c.classList.add('in'); c.scrollIntoView({ block: 'center', behavior: 'instant' }); open(c);
+  })();
   doc.addEventListener('click', function (e) {
     var el = e.target.closest && e.target.closest('[data-fig]');
     if (!el || (lb && lb.contains(el))) return;
