@@ -288,3 +288,7 @@ html[data-tint="4"] #articles.section[id] { padding-top: 44px !important; }
 .tint-g2 button:nth-child(7) { margin-top: 0; padding-top: 9px; border-top: 0; border-radius: 9px; }
 .tint-menu .tint-g button { padding: 8px 9px; white-space: nowrap; }
 @media (max-width: 640px) { .tint-wrap { position: static; } .tint-menu { left: 12px; right: 12px; top: calc(100% + 6px); width: auto; } .tint-wrap .tint-btn { position: relative; } .site-header { position: sticky; } }
+
+/* 12-15: 머리 버튼 글씨를 흰색으로 바꾸는 테마(5 남색 머리 등)가 메뉴 안 글씨까지 희게 만들던 것. 메뉴 안은 늘 메뉴 바탕에 맞는 색 */
+.tint-wrap .tint-menu .tint-g button { color: var(--ink) !important; border-color: transparent !important; background: transparent !important; }
+.tint-wrap .tint-menu .tint-g button:hover, .tint-wrap .tint-menu .tint-g button[aria-checked="true"] { background: var(--surface-2) !important; }
