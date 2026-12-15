@@ -183,6 +183,11 @@ html[data-tint="5"][data-theme="dark"] .section[id] .pf-tags span, html[data-tin
 html[data-tint="5"][data-theme="dark"] .r8-map-in { background: linear-gradient(110deg, #0a1230, #17306b) !important; border-color: transparent; }
 html[data-tint="5"][data-theme="dark"] .site-footer { background: #0a1230; }
 
+/* 12-15: 색 띠 테마에서 「최신 기고」 바탕이 알림상자 아래 테두리에 붙던 것. 경계가 상자와 제목 사이에 오도록 상자 아래를 띄움 */
+html[data-tint="4"] #homePromo4.section.paper-promo-wrap { padding-bottom: 36px; }
+html[data-tint="4"] #articles.section[id] { padding-top: 44px !important; }
+@media (max-width: 640px) { html[data-tint="4"] #homePromo4.section.paper-promo-wrap { padding-bottom: 28px; } html[data-tint="4"] #articles.section[id] { padding-top: 36px !important; } }
+
 /* 메뉴 안 묶음 제목과 축포 아이콘 */
 .tint-h { margin: 8px 10px 4px; color: var(--muted); font: 800 10.5px/1 Pretendard, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
 .tint-g + .tint-tip + .tint-h, .tint-g + .tint-h { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
