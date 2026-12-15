@@ -9,23 +9,23 @@ html[data-tint] #homePortfolioSec { --sec: #b97a08; --sec-soft: #fbf1da; }
 html[data-tint] #homeProjectsSec { --sec: #0c8aa8; --sec-soft: #e3f4f8; }
 
 /* ───────── 1. 구역마다 다른 색 ───────── */
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .section-head { border-bottom: 2px solid var(--sec, var(--line)); }
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .section-head h2 { display: flex; align-items: center; gap: 12px; }
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .section-head h2::before { content: ""; width: 12px; height: 12px; border-radius: 4px; background: var(--sec, var(--accent)); flex: 0 0 auto; }
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .section-head .r8-links a { background: var(--sec-soft); border-color: transparent; color: var(--sec); }
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .section-head .r8-links a:hover { background: var(--sec); color: #fff; }
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .post-card .cat, html[data-tint="1"]:not([data-theme="dark"]) .section[id] .pf-cat, html[data-tint="1"]:not([data-theme="dark"]) .section[id] .feature-badge, html[data-tint="1"]:not([data-theme="dark"]) .section[id] .proj-org { color: var(--sec); }
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .post-card:hover h3, html[data-tint="1"]:not([data-theme="dark"]) .section[id] .feature-card:hover h3, html[data-tint="1"]:not([data-theme="dark"]) .section[id] .pf-card:hover h3 { color: var(--sec); }
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .feature-card, html[data-tint="1"]:not([data-theme="dark"]) .section[id] .pf-card, html[data-tint="1"]:not([data-theme="dark"]) .section[id] .ha-card { border-top: 3px solid var(--sec); }
-html[data-tint="1"]:not([data-theme="dark"]) .section[id] .pf-tags span, html[data-tint="1"]:not([data-theme="dark"]) .section[id] .pf-tags li { background: var(--sec-soft); color: var(--sec); border-color: transparent; }
-html[data-tint="1"]:not([data-theme="dark"]) .feat-medium .bg { background: linear-gradient(135deg, #eef0fc, #f3ecfd) !important; }
-html[data-tint="1"]:not([data-theme="dark"]) .feat-small-row .feat-card:nth-child(2) .bg { background: linear-gradient(135deg, #fbf1da, #fdece6) !important; }
-html[data-tint="1"]:not([data-theme="dark"]) .topic-list a:nth-child(6n+1) { background: #eef0fc; color: #2636b4; border-color: transparent; }
-html[data-tint="1"]:not([data-theme="dark"]) .topic-list a:nth-child(6n+2) { background: #f3ecfd; color: #6a32c9; border-color: transparent; }
-html[data-tint="1"]:not([data-theme="dark"]) .topic-list a:nth-child(6n+3) { background: #e6f6f0; color: #0b7355; border-color: transparent; }
-html[data-tint="1"]:not([data-theme="dark"]) .topic-list a:nth-child(6n+4) { background: #fdece6; color: #c24322; border-color: transparent; }
-html[data-tint="1"]:not([data-theme="dark"]) .topic-list a:nth-child(6n+5) { background: #fbf1da; color: #946204; border-color: transparent; }
-html[data-tint="1"]:not([data-theme="dark"]) .topic-list a:nth-child(6n) { background: #e3f4f8; color: #08748e; border-color: transparent; }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .section-head { border-bottom: 2px solid var(--sec, var(--line)); }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .section-head h2 { display: flex; align-items: center; gap: 12px; }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .section-head h2::before { content: ""; width: 12px; height: 12px; border-radius: 4px; background: var(--sec, var(--accent)); flex: 0 0 auto; }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .section-head .r8-links a { background: var(--sec-soft); border-color: transparent; color: var(--sec); }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .section-head .r8-links a:hover { background: var(--sec); color: #fff; }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .post-card .cat, html[data-tintsec]:not([data-theme="dark"]) .section[id] .pf-cat, html[data-tintsec]:not([data-theme="dark"]) .section[id] .feature-badge, html[data-tintsec]:not([data-theme="dark"]) .section[id] .proj-org { color: var(--sec); }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .post-card:hover h3, html[data-tintsec]:not([data-theme="dark"]) .section[id] .feature-card:hover h3, html[data-tintsec]:not([data-theme="dark"]) .section[id] .pf-card:hover h3 { color: var(--sec); }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .feature-card, html[data-tintsec]:not([data-theme="dark"]) .section[id] .pf-card, html[data-tintsec]:not([data-theme="dark"]) .section[id] .ha-card { border-top: 3px solid var(--sec); }
+html[data-tintsec]:not([data-theme="dark"]) .section[id] .pf-tags span, html[data-tintsec]:not([data-theme="dark"]) .section[id] .pf-tags li { background: var(--sec-soft); color: var(--sec); border-color: transparent; }
+html[data-tintsec]:not([data-theme="dark"]) .feat-medium .bg { background: linear-gradient(135deg, #eef0fc, #f3ecfd) !important; }
+html[data-tintsec]:not([data-theme="dark"]) .feat-small-row .feat-card:nth-child(2) .bg { background: linear-gradient(135deg, #fbf1da, #fdece6) !important; }
+html[data-tintsec]:not([data-theme="dark"]) .topic-list a:nth-child(6n+1) { background: #eef0fc; color: #2636b4; border-color: transparent; }
+html[data-tintsec]:not([data-theme="dark"]) .topic-list a:nth-child(6n+2) { background: #f3ecfd; color: #6a32c9; border-color: transparent; }
+html[data-tintsec]:not([data-theme="dark"]) .topic-list a:nth-child(6n+3) { background: #e6f6f0; color: #0b7355; border-color: transparent; }
+html[data-tintsec]:not([data-theme="dark"]) .topic-list a:nth-child(6n+4) { background: #fdece6; color: #c24322; border-color: transparent; }
+html[data-tintsec]:not([data-theme="dark"]) .topic-list a:nth-child(6n+5) { background: #fbf1da; color: #946204; border-color: transparent; }
+html[data-tintsec]:not([data-theme="dark"]) .topic-list a:nth-child(6n) { background: #e3f4f8; color: #08748e; border-color: transparent; }
 
 /* ───────── 2. 그라데이션 포인트 ───────── */
 html[data-tint="2"]:not([data-theme="dark"]) { --accent: #4b3ff0; --accent-ink: #3a2fd0; --accent-soft: #efeefe; }
@@ -114,21 +114,21 @@ html[data-tint][data-theme="dark"] #homeActivitySec { --sec: #ff9478; --sec-soft
 html[data-tint][data-theme="dark"] #homePortfolioSec { --sec: #f0c465; --sec-soft: rgba(240,180,60,.15); }
 html[data-tint][data-theme="dark"] #homeProjectsSec { --sec: #5fcbe6; --sec-soft: rgba(60,190,230,.15); }
 /* 1 구역 색 */
-html[data-tint="1"][data-theme="dark"] .section[id] .section-head { border-bottom: 2px solid var(--sec, var(--line)); }
-html[data-tint="1"][data-theme="dark"] .section[id] .section-head h2 { display: flex; align-items: center; gap: 12px; }
-html[data-tint="1"][data-theme="dark"] .section[id] .section-head h2::before { content: ""; width: 12px; height: 12px; border-radius: 4px; background: var(--sec, var(--accent)); flex: 0 0 auto; }
-html[data-tint="1"][data-theme="dark"] .section[id] .section-head .r8-links a { background: var(--sec-soft); border-color: transparent; color: var(--sec); }
-html[data-tint="1"][data-theme="dark"] .section[id] .post-card .cat, html[data-tint="1"][data-theme="dark"] .section[id] .pf-cat, html[data-tint="1"][data-theme="dark"] .section[id] .proj-org, html[data-tint="1"][data-theme="dark"] .section[id] .feature-badge { color: var(--sec); }
-html[data-tint="1"][data-theme="dark"] .section[id] .feature-card, html[data-tint="1"][data-theme="dark"] .section[id] .pf-card, html[data-tint="1"][data-theme="dark"] .section[id] .ha-card { border-top: 3px solid var(--sec); }
-html[data-tint="1"][data-theme="dark"] .section[id] .pf-tags span, html[data-tint="1"][data-theme="dark"] .section[id] .pf-tags li { background: var(--sec-soft); color: var(--sec); border-color: transparent; }
-html[data-tint="1"][data-theme="dark"] .feat-medium .bg { background: linear-gradient(135deg, #1c2150, #2a1d4d) !important; }
-html[data-tint="1"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .bg { background: linear-gradient(135deg, #3a2c12, #3d1f1a) !important; }
-html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+1) { background: rgba(110,130,255,.16); color: #a9b6ff; border-color: transparent; }
-html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+2) { background: rgba(160,120,255,.16); color: #cdb8ff; border-color: transparent; }
-html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+3) { background: rgba(60,200,160,.15); color: #86e0cb; border-color: transparent; }
-html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+4) { background: rgba(255,120,90,.15); color: #ffad96; border-color: transparent; }
-html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+5) { background: rgba(240,180,60,.15); color: #f2c66d; border-color: transparent; }
-html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n) { background: rgba(60,190,230,.15); color: #8adcf0; border-color: transparent; }
+html[data-tintsec][data-theme="dark"] .section[id] .section-head { border-bottom: 2px solid var(--sec, var(--line)); }
+html[data-tintsec][data-theme="dark"] .section[id] .section-head h2 { display: flex; align-items: center; gap: 12px; }
+html[data-tintsec][data-theme="dark"] .section[id] .section-head h2::before { content: ""; width: 12px; height: 12px; border-radius: 4px; background: var(--sec, var(--accent)); flex: 0 0 auto; }
+html[data-tintsec][data-theme="dark"] .section[id] .section-head .r8-links a { background: var(--sec-soft); border-color: transparent; color: var(--sec); }
+html[data-tintsec][data-theme="dark"] .section[id] .post-card .cat, html[data-tintsec][data-theme="dark"] .section[id] .pf-cat, html[data-tintsec][data-theme="dark"] .section[id] .proj-org, html[data-tintsec][data-theme="dark"] .section[id] .feature-badge { color: var(--sec); }
+html[data-tintsec][data-theme="dark"] .section[id] .feature-card, html[data-tintsec][data-theme="dark"] .section[id] .pf-card, html[data-tintsec][data-theme="dark"] .section[id] .ha-card { border-top: 3px solid var(--sec); }
+html[data-tintsec][data-theme="dark"] .section[id] .pf-tags span, html[data-tintsec][data-theme="dark"] .section[id] .pf-tags li { background: var(--sec-soft); color: var(--sec); border-color: transparent; }
+html[data-tintsec][data-theme="dark"] .feat-medium .bg { background: linear-gradient(135deg, #1c2150, #2a1d4d) !important; }
+html[data-tintsec][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .bg { background: linear-gradient(135deg, #3a2c12, #3d1f1a) !important; }
+html[data-tintsec][data-theme="dark"] .topic-list a:nth-child(6n+1) { background: rgba(110,130,255,.16); color: #a9b6ff; border-color: transparent; }
+html[data-tintsec][data-theme="dark"] .topic-list a:nth-child(6n+2) { background: rgba(160,120,255,.16); color: #cdb8ff; border-color: transparent; }
+html[data-tintsec][data-theme="dark"] .topic-list a:nth-child(6n+3) { background: rgba(60,200,160,.15); color: #86e0cb; border-color: transparent; }
+html[data-tintsec][data-theme="dark"] .topic-list a:nth-child(6n+4) { background: rgba(255,120,90,.15); color: #ffad96; border-color: transparent; }
+html[data-tintsec][data-theme="dark"] .topic-list a:nth-child(6n+5) { background: rgba(240,180,60,.15); color: #f2c66d; border-color: transparent; }
+html[data-tintsec][data-theme="dark"] .topic-list a:nth-child(6n) { background: rgba(60,190,230,.15); color: #8adcf0; border-color: transparent; }
 /* 2 그라데이션 */
 html[data-tint="2"][data-theme="dark"] { --accent: #8f7bff; --accent-ink: #b3a4ff; --accent-soft: rgba(140,120,255,.18); }
 html[data-tint="2"][data-theme="dark"] .feat-medium .bg { background: linear-gradient(135deg, #3b49e0, #7a3fe0) !important; }
@@ -318,3 +318,10 @@ html[data-tint="14"] .feat-shots, html[data-tint="15"] .feat-shots { background:
   html[data-tint="14"] body[data-hero="photo"] .feat-large .bg-photo-hero, html[data-tint="15"] body[data-hero="photo"] .feat-large .bg-photo-hero { background-color: #16214a; }
   html[data-tint="14"] body[data-hero="photo"] .feat-large .bg::after, html[data-tint="14"] body[data-hero="photo"] .feat-large:hover .bg::after, html[data-tint="15"] body[data-hero="photo"] .feat-large .bg::after, html[data-tint="15"] body[data-hero="photo"] .feat-large:hover .bg::after { background: linear-gradient(90deg, #16214a 0%, #16214a 43%, rgba(22,33,74,.6) 52%, rgba(22,33,74,0) 67%), linear-gradient(180deg, rgba(22,33,74,0) 60%, rgba(22,33,74,.5) 100%) !important; }
 }
+
+/* 16 구역 노을, 17 구역 오로라: 1 구역 색 바탕(html[data-tintsec] 공용 규칙)에 노을식 머리(html[data-tinthead]) */
+html[data-tint="16"] { --hd-bar: #1b2360; --hd-bg: linear-gradient(100deg, #2a37ad 0%, #7a35b8 52%, #c2412a 100%); --hd-act: #7a35b8; --hd-lb: #ffc27a; }
+html[data-tint="17"] { --hd-bar: #0b2547; --hd-bg: linear-gradient(100deg, #123a7a 0%, #0b6a86 52%, #0a7050 100%); --hd-act: #0b5f7a; --hd-lb: #8ff0c8; }
+html[data-tint="17"] .topbar a, html[data-tint="17"] .topbar span, html[data-tint="17"] .topbar, html[data-tint="17"] .ticker a, html[data-tint="17"] .main-nav a:not(.active) { color: #e2f6f4; }
+.tint-dot[data-t="16"] { background: linear-gradient(135deg, #3446d6 34%, #8a3fd0 34% 67%, #e0603a 67%); }
+.tint-dot[data-t="17"] { background: linear-gradient(135deg, #1d4fa0 34%, #0f86a8 34% 67%, #12a077 67%); }

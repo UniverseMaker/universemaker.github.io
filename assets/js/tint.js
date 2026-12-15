@@ -7,27 +7,27 @@
   var me = document.currentScript, src = me ? me.getAttribute('src') || '' : '', depth = (src.match(/\.\.\//g) || []).length;
   var file = location.pathname.split('/').pop();
   var HOME = (file === '' || file === 'index.html') && depth === (EN ? 1 : 0);
-  var N = EN ? ['Random', 'Original', 'Section colours', 'Gradient', 'Warm paper', 'Colour bands', 'Navy header', 'Forest', 'Blossom', 'Ocean', 'Lavender', 'Newsprint', 'Sunset', 'Paper sunset', 'All navy', 'Navy sunset']
-             : ['랜덤', '원래', '구역 색', '그라데이션', '따뜻한 종이', '색 띠', '남색 머리', '숲', '벚꽃', '바다', '라벤더', '신문', '노을', '종이 노을', '남색 원톤', '남색 노을'];
+  var N = EN ? ['Random', 'Original', 'Section colours', 'Gradient', 'Warm paper', 'Colour bands', 'Navy header', 'Forest', 'Blossom', 'Ocean', 'Lavender', 'Newsprint', 'Sunset', 'Paper sunset', 'All navy', 'Navy sunset', 'Section sunset', 'Section aurora']
+             : ['랜덤', '원래', '구역 색', '그라데이션', '따뜻한 종이', '색 띠', '남색 머리', '숲', '벚꽃', '바다', '라벤더', '신문', '노을', '종이 노을', '남색 원톤', '남색 노을', '구역 노을', '구역 오로라'];
   var X = EN ? ['Random', 'Side cannons', 'Fireworks', 'Confetti rain', 'Starlight', 'Grand festival', 'Finale']
              : ['랜덤', '양쪽 축포', '불꽃놀이', '꽃가루 비', '별빛', '대축제', '피날레'];
   var XI = ['🎲', '🎉', '🎆', '🎊', '✨', '🎇', '👑'], XV = [5, 0, 1, 2, 3, 4, 6];   /* 메뉴 순서 → 저장값 */
-  var NV = [6, 0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15];   /* 테마 메뉴 순서 → 저장값. 6 은 랜덤, 7 부터는 12-15 추가분 */
+  var NV = [6, 0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17];   /* 테마 메뉴 순서 → 저장값. 6 은 랜덤, 7 부터는 12-15 추가분 */
   var T = EN ? { btn: 'Theme', aria: 'Choose a colour theme and celebration effect', h1: 'Colour theme', h2: 'Celebration on the home page', tip: 'Random picks a new theme each time the home page loads.' }
              : { btn: '테마', aria: '색 테마와 축포 고르기', h1: '색 테마', h2: '홈 축포', tip: '랜덤은 홈을 열 때마다 테마가 바뀝니다.' };
   function get(s, k, max) { try { var v = s.getItem(k); return v === null || v === '' || isNaN(+v) ? null : Math.max(0, Math.min(max, +v)); } catch (e) { return null; } }
   function put(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
-  function apply(v) { if (v > 0) H.setAttribute('data-tint', v); else H.removeAttribute('data-tint'); if (v > 6) H.setAttribute('data-tintx', ''); else H.removeAttribute('data-tintx'); if (v === 12 || v === 13 || v === 15) H.setAttribute('data-tinthead', ''); else H.removeAttribute('data-tinthead'); }
+  function apply(v) { if (v > 0) H.setAttribute('data-tint', v); else H.removeAttribute('data-tint'); if (v > 6 && v < 16) H.setAttribute('data-tintx', ''); else H.removeAttribute('data-tintx'); if (v === 1 || v === 16 || v === 17) H.setAttribute('data-tintsec', ''); else H.removeAttribute('data-tintsec'); if (v === 12 || v === 13 || v >= 15) H.setAttribute('data-tinthead', ''); else H.removeAttribute('data-tinthead'); }
   /* 밝게·어둡게: 14·15(남색)는 어두운 화면이 기본. 남색을 직접 골랐으면 그때의 밝게·어둡게를 따로 기억해서 다른 테마의 설정을 건드리지 않음 */
   function navy(v) { return v === 14 || v === 15; }
   function modeKey() { return navy(sel) ? 'dpark-theme-navy' : 'dpark-theme'; }
   function mode() { var m = null; try { m = localStorage.getItem(modeKey()); } catch (e) {} return m === 'dark' || m === 'light' ? m : (navy(cur) ? 'dark' : null); }
   window.dparkMode = { key: modeKey, get: mode };
   function roll(not) { var v; do { v = NV[1 + Math.floor(Math.random() * (NV.length - 1))]; } while (v === not); return v; }
-  var sel = get(localStorage, K, 15), cur, fx = get(localStorage, F, 6);   /* sel: 0~5, 7~15 고정. 6 또는 없음은 랜덤 */
+  var sel = get(localStorage, K, 17), cur, fx = get(localStorage, F, 6);   /* sel: 0~5, 7~17 고정. 6 또는 없음은 랜덤 */
   if (sel === null) sel = 6;
   if (fx === null) fx = 4;
-  if (sel === 6) { cur = get(localStorage, C, 15); if (HOME || cur === null || cur === 6) { cur = roll(HOME ? cur : -1); put(C, cur); } }
+  if (sel === 6) { cur = get(localStorage, C, 17); if (HOME || cur === null || cur === 6) { cur = roll(HOME ? cur : -1); put(C, cur); } }
   else cur = sel;
   apply(cur);
   if (mode()) H.setAttribute('data-theme', mode());   /* 머리에서 미리 정해 흰 화면이 번쩍이지 않게 */
