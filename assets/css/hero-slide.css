@@ -36,3 +36,6 @@
   .feat-shots .hs-slide h3 { font-size: 1.25rem; }
 }
 @media (prefers-reduced-motion: reduce) { .feat-shots .hs-track, .feat-swap .sw-face, .feat-swap .sw-face.on { transition: none; } }
+
+/* 12-15: 어두운 화면에서 사진 위 분류 이름이 검게 묻히던 것 */
+[data-theme="dark"] .feat-large .cat-pill, [data-theme="dark"] .feat-shots .cat-pill, [data-theme="dark"] .feat-small-row .feat-card:nth-child(1) .cat-pill { color: rgba(255,255,255,.86) !important; background: none !important; }

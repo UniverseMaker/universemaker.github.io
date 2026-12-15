@@ -90,13 +90,14 @@
     var ic = document.querySelector("#themeIcon");
     if (ic) ic.textContent = t === "dark" ? "☀" : "☾";
   }
-  var saved = localStorage.getItem(KEY);
+  window.dparkSetMode = applyTheme;   /* 테마 메뉴(tint.js)에서 남색을 고르거나 벗어날 때 씀 */
+  var saved = window.dparkMode ? window.dparkMode.get() : localStorage.getItem(KEY);
   var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
   applyTheme(saved || (root.hasAttribute("data-r8") ? "light" : (prefersDark ? "dark" : "light"))); /* R8: KO 흰 바탕 기본 */
   document.addEventListener("click", function (e) {
     if (e.target.closest("#themeToggle")) {
       var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      applyTheme(next); localStorage.setItem(KEY, next);
+      applyTheme(next); localStorage.setItem(window.dparkMode ? window.dparkMode.key() : KEY, next);
     }
     if (e.target.closest("#navToggle")) setMobileNav(true);
     if (e.target.closest("#navClose")) setMobileNav(false);
