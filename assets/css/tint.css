@@ -1,4 +1,4 @@
-/* 색 테마(2026-12-15): 밝은 화면에서만 적용. html[data-tint="1"~"5"], 0 은 원래 */
+/* 색 테마(2026-12-15): html[data-tint="1"~"5"], 0 은 원래. 밝은 화면 규칙이 먼저, 어두운 화면 규칙은 아래 「어두운 화면」 묶음 */
 
 /* 공통: 구역별 색 변수(1·4·5 에서 사용) */
 html[data-tint] #articles { --sec: #3446d6; --sec-soft: #eef0fc; }
@@ -106,6 +106,89 @@ html[data-tint="5"]:not([data-theme="dark"]) .site-footer { background: #0d1530;
 html[data-tint="5"]:not([data-theme="dark"]) .site-footer h6, html[data-tint="5"]:not([data-theme="dark"]) .site-footer a, html[data-tint="5"]:not([data-theme="dark"]) .site-footer .brand { color: #fff; }
 html[data-tint="5"]:not([data-theme="dark"]) .site-footer li, html[data-tint="5"]:not([data-theme="dark"]) .site-footer p, html[data-tint="5"]:not([data-theme="dark"]) .site-footer span, html[data-tint="5"]:not([data-theme="dark"]) .site-footer .footer-bottom { color: #9fabd0; border-color: rgba(255,255,255,.14); }
 
+/* ───────── 어두운 화면 ───────── */
+html[data-tint][data-theme="dark"] #articles { --sec: #8c9bff; --sec-soft: rgba(110,130,255,.16); }
+html[data-tint][data-theme="dark"] #feature { --sec: #b998ff; --sec-soft: rgba(160,120,255,.16); }
+html[data-tint][data-theme="dark"] #blog { --sec: #5fd3ab; --sec-soft: rgba(60,200,160,.15); }
+html[data-tint][data-theme="dark"] #homeActivitySec { --sec: #ff9478; --sec-soft: rgba(255,120,90,.15); }
+html[data-tint][data-theme="dark"] #homePortfolioSec { --sec: #f0c465; --sec-soft: rgba(240,180,60,.15); }
+html[data-tint][data-theme="dark"] #homeProjectsSec { --sec: #5fcbe6; --sec-soft: rgba(60,190,230,.15); }
+/* 1 구역 색 */
+html[data-tint="1"][data-theme="dark"] .section[id] .section-head { border-bottom: 2px solid var(--sec, var(--line)); }
+html[data-tint="1"][data-theme="dark"] .section[id] .section-head h2 { display: flex; align-items: center; gap: 12px; }
+html[data-tint="1"][data-theme="dark"] .section[id] .section-head h2::before { content: ""; width: 12px; height: 12px; border-radius: 4px; background: var(--sec, var(--accent)); flex: 0 0 auto; }
+html[data-tint="1"][data-theme="dark"] .section[id] .section-head .r8-links a { background: var(--sec-soft); border-color: transparent; color: var(--sec); }
+html[data-tint="1"][data-theme="dark"] .section[id] .post-card .cat, html[data-tint="1"][data-theme="dark"] .section[id] .pf-cat, html[data-tint="1"][data-theme="dark"] .section[id] .proj-org, html[data-tint="1"][data-theme="dark"] .section[id] .feature-badge { color: var(--sec); }
+html[data-tint="1"][data-theme="dark"] .section[id] .feature-card, html[data-tint="1"][data-theme="dark"] .section[id] .pf-card, html[data-tint="1"][data-theme="dark"] .section[id] .ha-card { border-top: 3px solid var(--sec); }
+html[data-tint="1"][data-theme="dark"] .section[id] .pf-tags span, html[data-tint="1"][data-theme="dark"] .section[id] .pf-tags li { background: var(--sec-soft); color: var(--sec); border-color: transparent; }
+html[data-tint="1"][data-theme="dark"] .feat-medium .bg { background: linear-gradient(135deg, #1c2150, #2a1d4d) !important; }
+html[data-tint="1"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .bg { background: linear-gradient(135deg, #3a2c12, #3d1f1a) !important; }
+html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+1) { background: rgba(110,130,255,.16); color: #a9b6ff; border-color: transparent; }
+html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+2) { background: rgba(160,120,255,.16); color: #cdb8ff; border-color: transparent; }
+html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+3) { background: rgba(60,200,160,.15); color: #86e0cb; border-color: transparent; }
+html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+4) { background: rgba(255,120,90,.15); color: #ffad96; border-color: transparent; }
+html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n+5) { background: rgba(240,180,60,.15); color: #f2c66d; border-color: transparent; }
+html[data-tint="1"][data-theme="dark"] .topic-list a:nth-child(6n) { background: rgba(60,190,230,.15); color: #8adcf0; border-color: transparent; }
+/* 2 그라데이션 */
+html[data-tint="2"][data-theme="dark"] { --accent: #8f7bff; --accent-ink: #b3a4ff; --accent-soft: rgba(140,120,255,.18); }
+html[data-tint="2"][data-theme="dark"] .feat-medium .bg { background: linear-gradient(135deg, #3b49e0, #7a3fe0) !important; }
+html[data-tint="2"][data-theme="dark"] .feat-medium, html[data-tint="2"][data-theme="dark"] .feat-medium h3, html[data-tint="2"][data-theme="dark"] .feat-medium p, html[data-tint="2"][data-theme="dark"] .feat-medium .cta, html[data-tint="2"][data-theme="dark"] .feat-medium .cat-pill { color: #fff !important; }
+html[data-tint="2"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .bg { background: linear-gradient(135deg, #c9781a, #d2416b) !important; }
+html[data-tint="2"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2), html[data-tint="2"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) h3, html[data-tint="2"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) p, html[data-tint="2"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .cat-pill { color: #fff !important; }
+html[data-tint="2"][data-theme="dark"] .section-head { border-bottom: 0; position: relative; }
+html[data-tint="2"][data-theme="dark"] .section-head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #6f7dff, #a877ff 35%, #ff6f98 70%, #ffb347); opacity: .8; }
+html[data-tint="2"][data-theme="dark"] .section-head h2 { background: linear-gradient(90deg, #9aa6ff, #c79bff); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; }
+html[data-tint="2"][data-theme="dark"] .main-nav a.active, html[data-tint="2"][data-theme="dark"] .btn-x:not(.btn-ghost), html[data-tint="2"][data-theme="dark"] .intro-fab { background: linear-gradient(120deg, #4a58ee, #8a4ff0); border-color: transparent; color: #fff; }
+html[data-tint="2"][data-theme="dark"] .r8-map-in { background: linear-gradient(110deg, #1a1d42, #2a1b4a 50%, #3a1f33) !important; border-color: transparent; }
+html[data-tint="2"][data-theme="dark"] .site-footer { background: linear-gradient(135deg, #10122c, #1f1640 60%, #35173a); }
+/* 3 따뜻한 종이 */
+html[data-tint="3"][data-theme="dark"] { --bg: #1b1713; --surface: #25201a; --surface-2: #2f2921; --fig: #2a241d; --line: #3a3228; --line-soft: #2f2921; --line2: #4a4033; --ink: #f1e9dc; --ink-soft: #d3c7b4; --muted: #a39683; --accent: #e07a52; --accent-ink: #f09a76; --accent-soft: rgba(224,122,82,.18); }
+html[data-tint="3"][data-theme="dark"] body, html[data-tint="3"][data-theme="dark"] .site-header, html[data-tint="3"][data-theme="dark"] .ticker, html[data-tint="3"][data-theme="dark"] .topbar { background: var(--bg); }
+html[data-tint="3"][data-theme="dark"] .feat-medium .bg { background: linear-gradient(135deg, #4a2a1b, #3b3218) !important; }
+html[data-tint="3"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .bg { background: linear-gradient(135deg, #24332c, #1d3533) !important; }
+html[data-tint="3"][data-theme="dark"] .section-head { border-bottom: 2px solid #f1e9dc; }
+html[data-tint="3"][data-theme="dark"] .main-nav a.active, html[data-tint="3"][data-theme="dark"] .btn-x:not(.btn-ghost) { background: #3f7d75; border-color: #3f7d75; color: #fff; }
+html[data-tint="3"][data-theme="dark"] .post-card .cat, html[data-tint="3"][data-theme="dark"] .pf-cat, html[data-tint="3"][data-theme="dark"] .proj-org, html[data-tint="3"][data-theme="dark"] .ticker .label { color: var(--accent-ink); }
+html[data-tint="3"][data-theme="dark"] .site-footer { background: #120f0c; }
+/* 4 색 띠 */
+html[data-tint="4"][data-theme="dark"] { --accent: #6f8cff; --accent-ink: #9db1ff; --accent-soft: rgba(110,140,255,.18); }
+html[data-tint="4"][data-theme="dark"] #articles { background: #141a33; }
+html[data-tint="4"][data-theme="dark"] #feature { background: #1d1633; }
+html[data-tint="4"][data-theme="dark"] #blog { background: #11241f; }
+html[data-tint="4"][data-theme="dark"] #homeActivitySec { background: #2a1814; }
+html[data-tint="4"][data-theme="dark"] #homePortfolioSec { background: #272012; }
+html[data-tint="4"][data-theme="dark"] #homeProjectsSec { background: #10232a; }
+html[data-tint="4"][data-theme="dark"] .section[id]:not(.paper-promo-wrap):not(.r8-map):not(.about-bottom) { padding-top: 56px; padding-bottom: 56px; margin: 0; }
+html[data-tint="4"][data-theme="dark"] .section[id] .section-head h2 { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--sec, #6f8cff) 38%, transparent) 62%); width: fit-content; padding: 0 4px; margin-left: -4px; }
+html[data-tint="4"][data-theme="dark"] .section[id] .section-head .r8-links a { background: var(--sec); border-color: var(--sec); color: #111; }
+html[data-tint="4"][data-theme="dark"] .section[id] .post-card .cat, html[data-tint="4"][data-theme="dark"] .section[id] .pf-cat, html[data-tint="4"][data-theme="dark"] .section[id] .proj-org { color: var(--sec); }
+html[data-tint="4"][data-theme="dark"] .feat-medium .bg { background: #2f5bff !important; }
+html[data-tint="4"][data-theme="dark"] .feat-medium, html[data-tint="4"][data-theme="dark"] .feat-medium h3, html[data-tint="4"][data-theme="dark"] .feat-medium p, html[data-tint="4"][data-theme="dark"] .feat-medium .cta, html[data-tint="4"][data-theme="dark"] .feat-medium .cat-pill { color: #fff !important; }
+html[data-tint="4"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .bg { background: #ffd84d !important; }
+html[data-tint="4"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2), html[data-tint="4"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) h3, html[data-tint="4"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) p, html[data-tint="4"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .cat-pill { color: #1b1a12 !important; }
+html[data-tint="4"][data-theme="dark"] .main-nav a.active { background: #2f5bff; color: #fff; }
+/* 5 남색 머리 */
+html[data-tint="5"][data-theme="dark"] { --accent: #4d9bff; --accent-ink: #7db6ff; --accent-soft: rgba(60,140,255,.18); }
+html[data-tint="5"][data-theme="dark"] .topbar, html[data-tint="5"][data-theme="dark"] .site-header, html[data-tint="5"][data-theme="dark"] .ticker { background: #0a1230; border-color: rgba(255,255,255,.1); }
+html[data-tint="5"][data-theme="dark"] .main-nav a.active { background: linear-gradient(120deg, #1677ff, #19c2d8); color: #fff; }
+html[data-tint="5"][data-theme="dark"] .ticker .label { color: #5fd3e6; }
+html[data-tint="5"][data-theme="dark"] .hero { background: linear-gradient(180deg, #0a1230 0%, #0a1230 46%, var(--bg) 46%); padding-top: 26px; }
+html[data-tint="5"][data-theme="dark"] .feat-medium .bg { background: linear-gradient(140deg, #1677ff, #19c2d8) !important; }
+html[data-tint="5"][data-theme="dark"] .feat-medium, html[data-tint="5"][data-theme="dark"] .feat-medium h3, html[data-tint="5"][data-theme="dark"] .feat-medium p, html[data-tint="5"][data-theme="dark"] .feat-medium .cta, html[data-tint="5"][data-theme="dark"] .feat-medium .cat-pill { color: #fff !important; }
+html[data-tint="5"][data-theme="dark"] .feat-small-row .feat-card:nth-child(2) .bg { background: linear-gradient(140deg, #5a4410, #6b3d12) !important; }
+html[data-tint="5"][data-theme="dark"] .section[id] .section-head h2 { display: flex; align-items: center; gap: 12px; }
+html[data-tint="5"][data-theme="dark"] .section[id] .section-head h2::before { content: ""; width: 6px; height: 26px; border-radius: 3px; background: linear-gradient(180deg, #1677ff, #19c2d8); }
+html[data-tint="5"][data-theme="dark"] .section[id] .post-card .cat, html[data-tint="5"][data-theme="dark"] .section[id] .pf-cat, html[data-tint="5"][data-theme="dark"] .section[id] .proj-org { color: var(--sec); }
+html[data-tint="5"][data-theme="dark"] .section[id] .pf-tags span, html[data-tint="5"][data-theme="dark"] .section[id] .pf-tags li { background: var(--sec-soft); color: var(--sec); border-color: transparent; }
+html[data-tint="5"][data-theme="dark"] .r8-map-in { background: linear-gradient(110deg, #0a1230, #17306b) !important; border-color: transparent; }
+html[data-tint="5"][data-theme="dark"] .site-footer { background: #0a1230; }
+
+/* 메뉴 안 묶음 제목과 축포 아이콘 */
+.tint-h { margin: 8px 10px 4px; color: var(--muted); font: 800 10.5px/1 Pretendard, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.tint-g + .tint-tip + .tint-h, .tint-g + .tint-h { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.tint-ic { width: 16px; font-style: normal; font-size: 14px; line-height: 1; text-align: center; flex: 0 0 auto; }
+[data-theme="dark"] .tint-dot { box-shadow: inset 0 0 0 1px rgba(255,255,255,.22); }
+
 /* ───────── 테마 선택 배지(머리 오른쪽, 어둡게 버튼 왼쪽) ───────── */
 .tint-wrap { position: relative; display: inline-flex; }
 .tint-btn { position: relative; display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 13px 0 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: 700 12.5px/1 Pretendard, sans-serif; cursor: pointer; white-space: nowrap; }
@@ -121,8 +204,8 @@ html[data-tint="5"]:not([data-theme="dark"]) .site-footer li, html[data-tint="5"
 .tint-dot[data-t="4"] { background: linear-gradient(135deg, #cfe0ff 33%, #ffe27a 33% 66%, #c9f0dd 66%); }
 .tint-dot[data-t="5"] { background: linear-gradient(135deg, #0d1530 55%, #22b8d8 55%); }
 .tint-dot[data-t="6"] { background: conic-gradient(#ff5d5d, #ffb13d, #f4e04a, #4fd08a, #3fb6f0, #6a6cf6, #c35cf0, #ff5d5d); }
-.tint-menu button:nth-child(7) { margin-top: 4px; border-top: 1px solid var(--line); border-radius: 0 0 9px 9px; padding-top: 11px; }
-.tint-menu { position: absolute; right: 0; top: calc(100% + 10px); z-index: 80; min-width: 190px; padding: 6px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); box-shadow: 0 14px 36px rgba(0,0,0,.16); display: none; }
+.tint-g1 button:nth-child(7), .tint-g2 button:nth-child(6) { margin-top: 4px; border-top: 1px solid var(--line); border-radius: 0 0 9px 9px; padding-top: 11px; }
+.tint-menu { position: absolute; right: 0; top: calc(100% + 10px); z-index: 80; min-width: 210px; max-height: calc(100vh - 110px); overflow-y: auto; padding: 6px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); box-shadow: 0 14px 36px rgba(0,0,0,.16); display: none; }
 .tint-wrap.open .tint-menu { display: block; }
 .tint-menu button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 9px 10px; border: 0; border-radius: 9px; background: transparent; color: var(--ink); font: 600 13px/1.2 Pretendard, sans-serif; text-align: left; cursor: pointer; }
 .tint-menu button:hover { background: var(--surface-2); }
