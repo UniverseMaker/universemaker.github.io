@@ -79,7 +79,7 @@ html[data-rd-paper="paper"]:not([data-theme="dark"]) { --bg: #f6f1e6; --surface:
 .rd-doc .who b { color: var(--ink); font-size: 14px; }
 .rd-doc .who span { display: block; color: var(--muted); }
 /* 표지 · 1분 요약 */
-.rd-doc .art-cover { position: relative; max-width: min(var(--rd-wpx), 100%); aspect-ratio: 21 / 9; margin: 0 auto 2.4em; border-radius: 14px; overflow: hidden; background: var(--fig); border: 1px solid var(--line); box-shadow: none; }
+.rd-doc .art-cover { position: relative; max-width: min(var(--rd-mpx), 100%); aspect-ratio: 21 / 9; margin: 0 auto 2.4em; border-radius: 14px; overflow: hidden; background: var(--fig); border: 1px solid var(--line); box-shadow: none; }
 .rd-doc .art-cover:has(img) { aspect-ratio: auto; height: auto; }
 .rd-doc .art-cover img { position: static !important; inset: auto !important; display: block; width: 100% !important; height: auto !important; object-fit: contain !important; }
 .rd-doc .art-cover .ph { position: absolute; inset: 0; }
@@ -103,14 +103,14 @@ html[data-rd-paper="paper"]:not([data-theme="dark"]) { --bg: #f6f1e6; --surface:
 .rd-doc .prose li { margin: .35em 0; }
 .rd-doc .prose ul > li::marker { color: var(--accent); }
 .rd-doc .prose hr { border: 0; height: 1px; background: var(--line); margin-top: 2.6em; margin-bottom: 2.6em; }
-.rd-doc .pullquote { position: relative; max-width: min(var(--rd-wpx), 100%) !important; margin-top: 2.4em; margin-bottom: 2.4em; padding: 1.1em 1.2em; border: 0; border-top: 1px solid var(--line2); border-bottom: 1px solid var(--line2); background: none; font-family: var(--rd-font); font-style: normal; font-size: 1.36em; font-weight: 600; line-height: 1.62; letter-spacing: -.015em; text-align: center; color: var(--ink); }
+.rd-doc .pullquote { position: relative; max-width: min(var(--rd-mpx), 100%) !important; margin-top: 2.4em; margin-bottom: 2.4em; padding: 1.1em 1.2em; border: 0; border-top: 1px solid var(--line2); border-bottom: 1px solid var(--line2); background: none; font-family: var(--rd-font); font-style: normal; font-size: 1.36em; font-weight: 600; line-height: 1.62; letter-spacing: -.015em; text-align: center; color: var(--ink); }
 .rd-doc .pullquote::before { content: "“"; display: block; margin-bottom: .1em; font-size: 2.2em; line-height: .7; color: var(--accent); font-family: Georgia, serif; }
 .rd-doc .callout { margin-top: 2em; margin-bottom: 2em; padding: 1.05em 1.3em; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); font-family: var(--sans); font-size: .86em; line-height: 1.8; color: var(--ink-soft); }
 .rd-doc .callout b { display: inline; color: var(--ink); }
 .rd-doc .prose blockquote, .rd-doc .blog-quote { margin-top: 1.8em; margin-bottom: 1.8em; padding: .4em 0 .4em 1.2em; border-left: 3px solid var(--accent); background: none; font-size: 1em; font-weight: 400; color: var(--ink-soft); }
 .rd-doc .blog-quote cite { display: block; margin-top: .4em; font-family: var(--sans); font-style: normal; font-size: .78em; color: var(--muted); }
-/* 그림 · 표 · 코드: 본문보다 양옆 1.5자 넓게 */
-.rd-doc .prose > figure, .rd-doc .prose > .tbl, .rd-doc .prose > pre, .rd-doc .prose > .blog-fig, .rd-doc .prose > .blog-svg, .rd-doc .prose > div.blog-svg { max-width: min(var(--rd-wpx), 100%) !important; }
+/* 그림 · 표 · 코드: 12-15 부터 본문 글줄과 같은 폭(튀어나오지 않게) */
+.rd-doc .prose > figure, .rd-doc .prose > .tbl, .rd-doc .prose > pre, .rd-doc .prose > .blog-fig, .rd-doc .prose > .blog-svg, .rd-doc .prose > div.blog-svg { max-width: min(var(--rd-mpx), 100%) !important; }
 .rd-doc .prose figure { margin-top: 2.4em; margin-bottom: 2.4em; }
 .rd-doc .prose figure .fig-box { position: relative; aspect-ratio: auto !important; height: auto; border-radius: 12px; overflow: hidden; background: var(--fig); border: 1px solid var(--line); box-shadow: none; }
 .rd-doc .prose figure .fig-box > img { position: static !important; inset: auto !important; display: block; width: 100% !important; height: auto !important; object-fit: contain !important; }
@@ -123,9 +123,9 @@ html[data-rd-paper="paper"]:not([data-theme="dark"]) { --bg: #f6f1e6; --surface:
 .rd-doc .prose table { width: 100%; margin: 0; border-collapse: collapse; font-family: var(--sans); font-size: .82em; line-height: 1.6; }
 .rd-doc .prose th, .rd-doc .prose td { padding: .7em .9em; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .rd-doc .prose thead th { border-bottom: 2px solid var(--ink); font-weight: 800; color: var(--ink); background: none; }
-.rd-doc .prose pre, .rd-doc .prose pre.blog-code { margin-top: 1.5em; margin-bottom: 1.6em; padding: 1em 1.2em; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .76em; line-height: 1.7; color: var(--ink); white-space: pre-wrap; word-break: break-all; overflow-x: auto; }
+.rd-doc .prose pre, .rd-doc .prose pre.blog-code { margin-top: 1.5em; margin-bottom: 1.6em; padding: 1em 1.2em; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "D2Coding", Pretendard, "Malgun Gothic", monospace; font-size: .72em; line-height: 1.7; color: var(--ink); white-space: pre-wrap; word-break: normal; overflow-wrap: anywhere; overflow-x: auto; }
 .rd-doc .prose pre code { font: inherit; background: none; border: 0; padding: 0; color: inherit; }
-.rd-doc .prose :not(pre) > code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .84em; padding: .05em .35em; border-radius: 4px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); }
+.rd-doc .prose :not(pre) > code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "D2Coding", Pretendard, "Malgun Gothic", monospace; font-size: .84em; padding: .05em .35em; border-radius: 4px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); }
 .rd-doc .references { max-width: min(var(--rd-mpx), 100%) !important; margin-top: 3em !important; padding-top: 1.3em; border-top: 1px solid var(--line); font-family: var(--sans); font-size: .8em; line-height: 1.75; color: var(--ink-soft); }
 .rd-doc .references h4 { margin: 0 0 .7em; font-family: var(--sans); font-size: 1em; font-weight: 800; color: var(--ink); }
 .rd-doc .references ol { padding-left: 1.3em; }
@@ -165,7 +165,7 @@ html[data-rd-paper="paper"]:not([data-theme="dark"]) { --bg: #f6f1e6; --surface:
 
 /* ---------- 포트폴리오 · 논문 · 특허 · SW 문서 ---------- */
 .rd-doc .wd-wrap > * { max-width: min(var(--rd-mpx), 100%); margin-left: auto; margin-right: auto; }
-.rd-doc .wd-wrap > .wd-cover, .rd-doc .wd-wrap > .wd-figs { max-width: min(var(--rd-wpx), 100%); }
+.rd-doc .wd-wrap > .wd-cover, .rd-doc .wd-wrap > .wd-figs { max-width: min(var(--rd-mpx), 100%); }
 .rd-doc .crumb { margin-bottom: 1em; font: 12.5px/1.5 var(--sans); color: var(--muted); text-align: left; }
 .rd-doc .crumb a { color: var(--accent-ink); }
 .rd-doc .wd-wrap > .work-badge { display: block; width: fit-content; margin-left: max(0px, calc((100% - var(--rd-mpx)) / 2)) !important; margin-right: 0 !important; }
@@ -218,7 +218,7 @@ html[data-rd-paper="paper"]:not([data-theme="dark"]) { --bg: #f6f1e6; --surface:
 .rd-doc .nt-doc #noticeDetail > p { max-width: min(var(--rd-mpx), 100%); margin-left: auto !important; margin-right: auto !important; font: 14px/1.6 var(--sans); }
 
 /* ---------- 장 이동 ---------- */
-.rd-pager { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px; align-items: stretch; max-width: min(var(--rd-wpx), 100%); margin: 3.6em auto 0; font: 14px/1.5 var(--sans); }
+.rd-pager { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px; align-items: stretch; max-width: min(var(--rd-mpx), 100%); margin: 3.6em auto 0; font: 14px/1.5 var(--sans); }
 .rd-pg { display: grid; gap: 4px; align-content: start; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg); min-width: 0; transition: border-color .15s; }
 .rd-pg.next { text-align: right; }
 a.rd-pg:hover { border-color: var(--accent); }
@@ -374,7 +374,7 @@ a.rd-pg:hover .rd-pg-t { color: var(--accent-ink); }
 .rd-doc .fp-doc .fp-k { display: inline-block; margin-right: .6em; font: 800 .78em/1 var(--sans); letter-spacing: .04em; color: var(--accent-ink); vertical-align: .08em; }
 .rd-doc .fp-doc .fp-part { display: flex; align-items: center; gap: 14px; margin-top: 3.2em; margin-bottom: .4em; font: 800 .8em/1 var(--sans); letter-spacing: .12em; color: var(--muted); }
 .rd-doc .fp-doc .fp-part::before, .rd-doc .fp-doc .fp-part::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-.rd-doc .wd-wrap.fp-doc > .fp-fig { max-width: min(var(--rd-wpx), 100%); margin-top: 1.8em; margin-bottom: 1.9em; }
+.rd-doc .wd-wrap.fp-doc > .fp-fig { max-width: min(var(--rd-mpx), 100%); margin-top: 1.8em; margin-bottom: 1.9em; }
 .rd-doc .fp-doc .fp-figbox { display: block; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; text-align: center; cursor: zoom-in; }
 .rd-doc .fp-doc .fp-figbox img { max-width: 100%; height: auto; }
 .rd-doc .fp-doc .fp-fig figcaption { margin-top: .7em; font: 600 .86em/1.6 var(--sans); color: var(--ink-soft); text-align: left; }
@@ -408,3 +408,13 @@ a.rd-pg:hover .rd-pg-t { color: var(--accent-ink); }
 .rd-doc .prose.fp-art > h2.fp-add { padding-top: .8em; border-top: 1px solid var(--line); }
 .rd-doc .prose.fp-art > .fp-glance + h2.fp-add, .rd-doc .prose.fp-art > h2.fp-add:first-of-type { border-top: 0; padding-top: 0; }
 .rd-doc .prose.fp-art > .fp-note { margin-top: 1.4em; margin-bottom: 1.6em; }
+
+/* 12-15: 코드 상자. 위 막대 오른쪽에 복사 버튼(reader.js 가 pre 를 감쌈) */
+.rd-doc .code-box { margin-top: 1.5em; margin-bottom: 1.6em; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; }
+.rd-doc .code-bar { display: flex; align-items: center; justify-content: space-between; height: 38px; padding: 0 6px 0 1.1em; border-bottom: 1px solid var(--line); font: 700 12px/1 var(--sans); color: var(--muted); }
+.rd-doc .code-copy { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 11px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--ink); font: 700 12px/1 var(--sans); cursor: pointer; }
+.rd-doc .code-copy:hover { border-color: var(--accent); color: var(--accent-ink); }
+.rd-doc .code-copy.ok { border-color: var(--accent); background: var(--accent); color: var(--bg); }
+.rd-doc .code-copy svg { width: 13px; height: 13px; }
+.rd-doc .prose .code-box pre, .rd-doc .prose .code-box pre.blog-code { margin: 0; border: 0; border-radius: 0; background: none; }
+@media print { .rd-doc .code-bar { display: none; } }

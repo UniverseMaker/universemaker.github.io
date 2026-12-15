@@ -46,6 +46,26 @@
     sv.addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target === sv) { e.preventDefault(); sv.dispatchEvent(new MouseEvent('click', { bubbles: true })); } });
   });
 
+  /* ---------- 코드 상자: 위 막대 오른쪽 복사 버튼 ---------- */
+  $$('.rd-doc pre').forEach(function (pre) {
+    if (pre.closest('.code-box')) return;
+    var T = EN ? ['Code', 'Copy', 'Copied', 'Copy failed'] : ['코드', '복사', '복사됨', '복사 안 됨'];
+    var IC = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+    var A = IC + '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>', B = IC + '<path d="M4 12.5l5 5L20 6.5"/></svg>';
+    var box = doc.createElement('div'), bar = doc.createElement('div'), b = doc.createElement('button'), tm;
+    box.className = 'code-box'; bar.className = 'code-bar'; bar.innerHTML = '<span>' + T[0] + '</span>';
+    b.type = 'button'; b.className = 'code-copy'; b.setAttribute('aria-live', 'polite');
+    function face(ic, t) { b.innerHTML = ic + '<span>' + t + '</span>'; }
+    function done(ok) { face(ok ? B : A, ok ? T[2] : T[3]); b.classList.toggle('ok', ok); clearTimeout(tm); tm = setTimeout(function () { face(A, T[1]); b.classList.remove('ok'); }, 1800); }
+    function old(t) { var a = doc.createElement('textarea'), ok = false; a.value = t; a.style.cssText = 'position:fixed;top:0;opacity:0'; doc.body.appendChild(a); a.select(); try { ok = doc.execCommand('copy'); } catch (e) {} a.remove(); b.focus({ preventScroll: true }); done(ok); }
+    face(A, T[1]);
+    b.addEventListener('click', function () {
+      var t = pre.textContent.replace(/\n+$/, '');
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(function () { done(true); }, function () { old(t); }); else old(t);
+    });
+    bar.appendChild(b); pre.parentNode.insertBefore(box, pre); box.appendChild(bar); box.appendChild(pre);
+  });
+
   /* ---------- 읽기 설정 ---------- */
   var KEYS = ['size', 'lh', 'font', 'paper', 'width'], DEF = { size: '3', lh: 'normal', font: 'serif', paper: 'white', width: 'normal' };
   var st = load('r8-reader', {});

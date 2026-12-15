@@ -7,21 +7,22 @@
   var me = document.currentScript, src = me ? me.getAttribute('src') || '' : '', depth = (src.match(/\.\.\//g) || []).length;
   var file = location.pathname.split('/').pop();
   var HOME = (file === '' || file === 'index.html') && depth === (EN ? 1 : 0);
-  var N = EN ? ['Original', 'Section colours', 'Gradient', 'Warm paper', 'Colour bands', 'Navy header', 'Random']
-             : ['원래', '구역 색', '그라데이션', '따뜻한 종이', '색 띠', '남색 머리', '랜덤'];
-  var X = EN ? ['Side cannons', 'Fireworks', 'Confetti rain', 'Starlight', 'Grand festival', 'Finale', 'Random']
-             : ['양쪽 축포', '불꽃놀이', '꽃가루 비', '별빛', '대축제', '피날레', '랜덤'];
-  var XI = ['🎉', '🎆', '🎊', '✨', '🎇', '👑', '🎲'], XV = [0, 1, 2, 3, 4, 6, 5];   /* 메뉴 순서 → 저장값 */
+  var N = EN ? ['Random', 'Original', 'Section colours', 'Gradient', 'Warm paper', 'Colour bands', 'Navy header', 'Forest', 'Blossom', 'Ocean', 'Lavender', 'Newsprint', 'Sunset']
+             : ['랜덤', '원래', '구역 색', '그라데이션', '따뜻한 종이', '색 띠', '남색 머리', '숲', '벚꽃', '바다', '라벤더', '신문', '노을'];
+  var X = EN ? ['Random', 'Side cannons', 'Fireworks', 'Confetti rain', 'Starlight', 'Grand festival', 'Finale']
+             : ['랜덤', '양쪽 축포', '불꽃놀이', '꽃가루 비', '별빛', '대축제', '피날레'];
+  var XI = ['🎲', '🎉', '🎆', '🎊', '✨', '🎇', '👑'], XV = [5, 0, 1, 2, 3, 4, 6];   /* 메뉴 순서 → 저장값 */
+  var NV = [6, 0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12];   /* 테마 메뉴 순서 → 저장값. 6 은 랜덤, 7 부터는 12-15 추가분 */
   var T = EN ? { btn: 'Theme', aria: 'Choose a colour theme and celebration effect', h1: 'Colour theme', h2: 'Celebration on the home page', tip: 'Random picks a new theme each time the home page loads.' }
              : { btn: '테마', aria: '색 테마와 축포 고르기', h1: '색 테마', h2: '홈 축포', tip: '랜덤은 홈을 열 때마다 테마가 바뀝니다.' };
   function get(s, k, max) { try { var v = s.getItem(k); return v === null || v === '' || isNaN(+v) ? null : Math.max(0, Math.min(max, +v)); } catch (e) { return null; } }
   function put(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
-  function apply(v) { if (v > 0) H.setAttribute('data-tint', v); else H.removeAttribute('data-tint'); }
-  function roll(not) { var v; do { v = Math.floor(Math.random() * 6); } while (v === not); return v; }
-  var sel = get(localStorage, K, 6), cur, fx = get(localStorage, F, 6);   /* sel: 0~5 고정, 6 또는 없음은 랜덤 */
+  function apply(v) { if (v > 0) H.setAttribute('data-tint', v); else H.removeAttribute('data-tint'); if (v > 6) H.setAttribute('data-tintx', ''); else H.removeAttribute('data-tintx'); }
+  function roll(not) { var v; do { v = NV[1 + Math.floor(Math.random() * (NV.length - 1))]; } while (v === not); return v; }
+  var sel = get(localStorage, K, 12), cur, fx = get(localStorage, F, 6);   /* sel: 0~5, 7~12 고정. 6 또는 없음은 랜덤 */
   if (sel === null) sel = 6;
   if (fx === null) fx = 4;
-  if (sel === 6) { cur = get(localStorage, C, 5); if (HOME || cur === null) { cur = roll(HOME ? cur : -1); put(C, cur); } }
+  if (sel === 6) { cur = get(localStorage, C, 12); if (HOME || cur === null || cur === 6) { cur = roll(HOME ? cur : -1); put(C, cur); } }
   else cur = sel;
   apply(cur);
   function build() {
@@ -44,8 +45,8 @@
       m.appendChild(g);
     }
     head(T.h1);
-    group(N, 'tint-g tint-g1', sel, function (i) { return '<i class="tint-dot" data-t="' + i + '"></i>'; }, function (i) {
-      sel = i; cur = i === 6 ? roll(cur) : i; apply(cur); put(K, i); if (i === 6) put(C, cur);
+    group(N, 'tint-g tint-g1', NV.indexOf(sel), function (i) { return '<i class="tint-dot" data-t="' + NV[i] + '"></i>'; }, function (i) {
+      i = NV[i]; sel = i; cur = i === 6 ? roll(cur) : i; apply(cur); put(K, i); if (i === 6) put(C, cur);
       b.firstChild.setAttribute('data-t', cur);
     });
     var tip = document.createElement('p'); tip.className = 'tint-tip'; tip.textContent = T.tip; m.appendChild(tip);
