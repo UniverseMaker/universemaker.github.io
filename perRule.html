@@ -22,13 +22,13 @@
 <body>
 <main>
   <h1>미니의 추첨기 개인정보처리방침</h1>
-  <p class="meta">앱: 미니의 추첨기 (com.dspark.lottery), 시행일: 2026년 12월 14일, 적용 버전: 2.3.0 이상</p>
+  <p class="meta">앱: 미니의 추첨기 (com.dspark.lottery), 시행일: 2026년 12월 15일, 적용 버전: 2.3.1 이상</p>
 
   <h2>1. 요약</h2>
   <p>앱에 입력한 <strong>명단·경품·추첨 기록은 사용자의 기기 안에만 저장되며 외부로 보내지 않습니다.</strong>
   앱을 개선하기 위해 Google Analytics for Firebase로 <strong>이름·연락처가 없는 사용 통계</strong>만 수집합니다(5항).
-  이용 횟수를 충전하려고 광고 보기를 고르면 Google AdMob 광고가 나오며, 이때 광고에 필요한 기기 정보가 Google로 전송됩니다(6항).
-  광고 ID는 수집하지 않으며, 로그인 기능은 없습니다.</p>
+  이용 횟수를 충전하려고 광고 보기를 고르면 Google AdMob 광고가 나오며, 이때 광고 ID를 비롯해 광고에 필요한 기기 정보가 Google로 전송됩니다(6항).
+  로그인 기능은 없습니다.</p>
 
   <h2>2. 기기에 저장되는 정보</h2>
   <table>
@@ -46,8 +46,9 @@
     <tr><th>권한</th><th>용도</th></tr>
     <tr><td>진동 (VIBRATE)</td><td>추첨 연출 중 진동 효과. 설정에서 끌 수 있습니다.</td></tr>
     <tr><td>인터넷·네트워크 상태 (INTERNET, ACCESS_NETWORK_STATE)</td><td>사용 통계 전송(5항)과 광고 불러오기(6항). 추첨은 인터넷 없이도 할 수 있습니다.</td></tr>
+    <tr><td>광고 ID (AD_ID)</td><td>맞춤 광고 제공, 광고 성과 측정, 부정 이용 방지(6항). 사용 통계에는 쓰지 않습니다.</td></tr>
   </table>
-  <p>위치, 연락처, 카메라, 마이크, 저장소 접근 권한과 광고 ID 권한은 쓰지 않습니다.</p>
+  <p>위치, 연락처, 카메라, 마이크, 저장소 접근 권한은 쓰지 않습니다.</p>
 
   <h2>4. 공유 기능</h2>
   <p>추첨 결과의 "공유"를 누르면 결과가 글자로 만들어져 사용자가 고른 앱(메신저 등)으로 넘어갑니다.
@@ -66,7 +67,7 @@
     <li>처리자: Google LLC(Firebase). 통계는 Google 서버에 암호화되어 전송·보관되며, Google 데이터 보관 설정에 따라 기간이 지나면 삭제됩니다.
       Google의 처리 방식: <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>,
       <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a>.</li>
-    <li>광고 ID 수집, 광고 개인화 신호는 꺼 두었습니다. 사용 통계를 판매하거나 광고에 쓰지 않습니다.</li>
+    <li>사용 통계에서는 광고 ID 수집과 광고 개인화 신호를 꺼 두었습니다. 사용 통계를 판매하거나 광고에 쓰지 않습니다.</li>
     <li>앱을 삭제하면 더 이상 수집되지 않습니다.</li>
   </ul>
 
@@ -78,13 +79,14 @@
     <tr><td>IP 주소</td><td>대략적인 지역을 추정하는 데 쓰일 수 있음</td></tr>
     <tr><td>광고 이용 기록</td><td>광고를 보거나 누른 기록</td></tr>
     <tr><td>진단 정보</td><td>광고 동작과 오류에 관한 성능 정보</td></tr>
-    <tr><td>기기 식별자</td><td>앱 세트 ID 등. 광고 ID는 권한을 빼 두어 수집하지 않음</td></tr>
+    <tr><td>기기 식별자</td><td>광고 ID, 앱 세트 ID 등</td></tr>
   </table>
   <ul>
     <li>목적: 광고 제공, 광고 성과 측정, 부정 이용 방지입니다.</li>
     <li>제공받는 곳: Google LLC와 Google이 거래하는 광고 사업자입니다.
       <a href="https://policies.google.com/technologies/partner-sites">Google의 파트너 데이터 이용 방식</a>에서 자세한 내용을 볼 수 있습니다.</li>
     <li>유럽 등 동의가 필요한 지역에서는 첫 광고 전에 동의 창이 나오고, 앱 설정의 「광고 개인정보 선택」에서 바꿀 수 있습니다.</li>
+    <li>광고 ID는 휴대전화 설정의 「Google」, 「광고」 메뉴에서 재설정하거나 삭제할 수 있습니다. 삭제해도 앱의 모든 기능을 그대로 쓸 수 있습니다.</li>
     <li>명단, 경품, 추첨 기록은 광고에 쓰이거나 전송되지 않습니다.</li>
   </ul>
 
@@ -102,13 +104,13 @@
   are never sent anywhere, and are deleted when you uninstall the app.
   To improve the app, it uses Google Analytics for Firebase to collect anonymous usage statistics: app usage events (first open, sessions, screen views),
   an app-instance ID, device model, OS and app version, language, and approximate region derived from the IP address.
-  The Advertising ID is not collected. There is no sign-in.
+  Analytics does not collect the Advertising ID. There is no sign-in.
   If you choose to watch a rewarded ad for a credit, Google AdMob loads the ad and collects your IP address, ad interactions, diagnostic information
-  and device identifiers (such as the app set ID) for advertising, measurement and fraud prevention, and may share them with its advertising partners.
-  No ad request is sent unless you tap the ad button. Your lists and draw results are never used for ads.
-  Permissions: VIBRATE (draw effects), INTERNET and ACCESS_NETWORK_STATE (usage statistics and ads). Draws work offline.
+  and device identifiers (including the Advertising ID and the app set ID) for personalized advertising, measurement and fraud prevention, and may share them with its advertising partners.
+  No ad request is sent unless you tap the ad button. You can reset or delete the Advertising ID in your phone's Google ads settings. Your lists and draw results are never used for ads.
+  Permissions: VIBRATE (draw effects), INTERNET and ACCESS_NETWORK_STATE (usage statistics and ads), AD_ID (ads). Draws work offline.
   When you tap "Share", the result text is handed to the app you choose; Mini Lottery does not keep or send it.
-  For questions, use the developer contact on the app's Google Play page. Effective December 14, 2026.</p>
+  For questions, use the developer contact on the app's Google Play page. Effective December 15, 2026.</p>
 </main>
 </body>
 </html>
