@@ -1,5 +1,5 @@
 /* 색 테마와 축포 선택(2026-12-15)
-   색 테마: 기본은 랜덤. 랜덤일 때는 홈을 열 때만 새로 뽑고, 다른 쪽으로 옮겨 가면 홈에서 뽑힌 테마를 그대로 씀. 테마를 고르면 그것만 씀.
+   색 테마: 고른 적이 없으면 기본 잉크(20). 랜덤(6)을 고르면 홈을 열 때만 새로 뽑고, 다른 쪽으로 옮겨 가면 홈에서 뽑힌 테마를 그대로 씀. 테마를 고르면 그것만 씀.
    축포: 홈 공지 상자에서 터지는 효과 6종과 랜덤. 기본은 대축제. 저장값 0~4 와 6(피날레)은 효과 번호, 5 는 랜덤(r8.js burst 와 같은 번호) */
 (function () {
   var K = 'dpark-tint', C = 'dpark-tint-cur', F = 'dpark-fx', H = document.documentElement;
@@ -25,8 +25,8 @@
   function mode() { var m = null; try { m = localStorage.getItem(modeKey()); } catch (e) {} return m === 'dark' || m === 'light' ? m : (navy(cur) ? 'dark' : null); }
   window.dparkMode = { key: modeKey, get: mode };
   function roll(not) { var v; do { v = NV[1 + Math.floor(Math.random() * (NV.length - 1))]; } while (v === not); return v; }
-  var sel = get(localStorage, K, 24), cur, fx = get(localStorage, F, 6);   /* sel: 0~5, 7~24 고정. 6 또는 없음은 랜덤 */
-  if (sel === null) sel = 6;
+  var sel = get(localStorage, K, 24), cur, fx = get(localStorage, F, 6);   /* sel: 0~5, 7~24 고정. 6 은 랜덤, 없음은 20 기본 잉크 */
+  if (sel === null) sel = 20;   /* 고른 적이 없으면 기본 잉크 */
   if (fx === null) fx = 4;
   if (sel === 6) { cur = get(localStorage, C, 24); if (HOME || cur === null || cur === 6) { cur = roll(HOME ? cur : -1); put(C, cur); } }
   else cur = sel;
