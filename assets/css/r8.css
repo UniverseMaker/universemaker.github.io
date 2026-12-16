@@ -828,3 +828,7 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
 @media (min-width: 861px) { html[lang^="en"] .mobile-nav .close { order: -2; } html[lang^="en"] .mobile-nav .m-sep, html[lang^="en"] .mobile-nav .m-sep ~ a { order: -1; } html[lang^="en"] .mobile-nav .m-sep { padding-top: 0; } }
 @media (min-width: 761px) { html:not([lang^="en"]) .mobile-nav a:last-child { margin-bottom: 26px; } }
 @media (min-width: 861px) { html[lang^="en"] .mobile-nav a:last-child { margin-bottom: 26px; } }
+/* 12-16: 8년짜리 과제 막대가 칸을 넘지 않게 */
+.proj-span b, .proj-yrs em { min-width: 0; }
+.proj-yrs:has(em:nth-child(7)) { font-size: 10px; letter-spacing: -.03em; }
+.proj-side:has(.proj-yrs em:nth-child(7)) .proj-span b, .proj-side:has(.proj-yrs em:nth-child(7)) .proj-yrs em { flex: 1 1 0 !important; }

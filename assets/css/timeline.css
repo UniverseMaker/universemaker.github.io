@@ -50,7 +50,7 @@
   position: relative;
   border-top: 1px solid var(--line);
   background-color: color-mix(in srgb, var(--lc) 6%, transparent);
-  background-image: repeating-linear-gradient(90deg, var(--line) 0, var(--line) 1px, transparent 1px, transparent 11.1111%);
+  background-image: repeating-linear-gradient(90deg, var(--line) 0, var(--line) 1px, transparent 1px, transparent 8.3333%);
 }
 .tl-row:last-child .tl-track { border-bottom: 1px solid var(--line); }
 .tl-bar { position: absolute; height: 4px; min-width: 3px; border-radius: 2px; background: var(--lc); transition: opacity .2s, transform .2s; }
@@ -65,7 +65,7 @@
 .tl-now { position: absolute; top: -6px; bottom: 0; border-left: 1.5px dashed var(--red); }
 
 .tl-years { display: grid; grid-template-columns: var(--tl-label) minmax(0, 1fr); margin-top: 4px; }
-.tl-years-in { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); }
+.tl-years-in { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); }
 .tl-years a, .tl-ynolink { display: block; padding: 6px 0 2px 3px; min-height: 30px; font-size: .78rem; font-variant-numeric: tabular-nums; color: var(--muted); text-decoration: none; }
 .tl-years a { color: var(--ink-soft); font-weight: 600; border-radius: 4px; }
 .tl-years a:hover { color: var(--accent-ink); text-decoration: underline; }
