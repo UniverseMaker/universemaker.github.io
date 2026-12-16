@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/profile.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/profile.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/profile.html"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -24,7 +24,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles.html"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -33,7 +33,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/portfolio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/portfolio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/portfolio.html"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -42,7 +42,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works.html"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -51,7 +51,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/research.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/research.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/research.html"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -60,7 +60,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/activity.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/activity.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/activity.html"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -69,25 +69,16 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices.html"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://daeseungpark.com/landing.html</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/landing.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/landing.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/landing.html"/>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://daeseungpark.com/graph.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/graph.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/graph.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/graph.html"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -96,7 +87,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/timeline.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/timeline.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/timeline.html"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -294,7 +285,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/apcc2024-mmwave-pointcloud/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/apcc2024-mmwave-pointcloud/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/apcc2024-mmwave-pointcloud/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -303,7 +294,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/cmes-bert-health/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/cmes-bert-health/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/cmes-bert-health/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -312,7 +303,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/dcs2026-indoor-network-tool/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/dcs2026-indoor-network-tool/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/dcs2026-indoor-network-tool/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -321,7 +312,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/dom-dialogflow-healthcare/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/dom-dialogflow-healthcare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/dom-dialogflow-healthcare/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -330,7 +321,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/dom-elu-activation/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/dom-elu-activation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/dom-elu-activation/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -339,7 +330,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/dom-opensource-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/dom-opensource-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/dom-opensource-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -348,7 +339,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-contactless-mirror/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-contactless-mirror/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-contactless-mirror/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -357,7 +348,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-dvi-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-dvi-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-dvi-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -366,7 +357,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-emotion-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-emotion-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-emotion-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -375,7 +366,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-indoor-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-indoor-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-indoor-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -384,7 +375,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-ml-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-ml-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-ml-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -393,7 +384,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-multimodel-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-multimodel-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-multimodel-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -402,7 +393,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-multiturn-weather/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-multiturn-weather/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-multiturn-weather/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -411,7 +402,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-proxy-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-proxy-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-proxy-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -420,7 +411,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-webdb-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-webdb-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-webdb-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -429,7 +420,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iceccme2026-predictive-load-balancing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iceccme2026-predictive-load-balancing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iceccme2026-predictive-load-balancing/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -438,7 +429,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ictc2023-electricity-demand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ictc2023-electricity-demand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ictc2023-electricity-demand/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -447,7 +438,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ictc2023-seq2seq-temp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ictc2023-seq2seq-temp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ictc2023-seq2seq-temp/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -456,7 +447,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ieee-access-distributed-mmwave/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ieee-access-distributed-mmwave/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ieee-access-distributed-mmwave/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -465,7 +456,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ieee-access-geo-kg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ieee-access-geo-kg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ieee-access-geo-kg/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -474,7 +465,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ieee-access-gnlm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ieee-access-gnlm/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ieee-access-gnlm/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -483,7 +474,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ieee-access-spatial-repr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ieee-access-spatial-repr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ieee-access-spatial-repr/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -492,7 +483,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/jwe-prompt-engineering/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/jwe-prompt-engineering/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/jwe-prompt-engineering/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -501,7 +492,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/kci-interactive-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/kci-interactive-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/kci-interactive-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -510,7 +501,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/kci-wordgroup-rnn/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/kci-wordgroup-rnn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/kci-wordgroup-rnn/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -519,7 +510,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pat-dualscreen-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pat-dualscreen-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pat-dualscreen-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -528,7 +519,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pat-hierarchical-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pat-hierarchical-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pat-hierarchical-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -537,7 +528,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pat-mmwave-pointcloud-geopositioning/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pat-mmwave-pointcloud-geopositioning/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pat-mmwave-pointcloud-geopositioning/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -546,7 +537,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pat-multimodel-healthcare/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pat-multimodel-healthcare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pat-multimodel-healthcare/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -555,7 +546,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-3d-audio-ip/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-3d-audio-ip/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-3d-audio-ip/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -564,7 +555,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-addresskg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-addresskg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-addresskg/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -573,7 +564,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-archive-its/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-archive-its/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-archive-its/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -582,7 +573,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-brokenprice/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-brokenprice/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-brokenprice/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -591,7 +582,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-chatbot-platform/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-chatbot-platform/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-chatbot-platform/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -600,7 +591,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-citysafety-ai-api/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-citysafety-ai-api/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-citysafety-ai-api/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -609,7 +600,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-coding-textutil/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-coding-textutil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-coding-textutil/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -618,7 +609,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-conference-payment/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-conference-payment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-conference-payment/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -627,7 +618,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-digital-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-digital-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-digital-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -636,7 +627,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-drone-cv-damage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-drone-cv-damage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-drone-cv-damage/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -645,7 +636,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-eyedrive/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-eyedrive/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-eyedrive/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -654,7 +645,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-firefighter-sim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-firefighter-sim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-firefighter-sim/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -663,7 +654,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-flowboard/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-flowboard/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-flowboard/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -672,7 +663,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-geojson-nodenet/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-geojson-nodenet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-geojson-nodenet/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -681,7 +672,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-geollm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-geollm/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-geollm/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -690,7 +681,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-incheon-parking-nav/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-incheon-parking-nav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-incheon-parking-nav/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -699,7 +690,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-indoor-nav-frontend/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-indoor-nav-frontend/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-indoor-nav-frontend/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -708,7 +699,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-indoor-route-php/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-indoor-route-php/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-indoor-route-php/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -717,7 +708,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-khnp-forecast/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-khnp-forecast/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-khnp-forecast/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -726,7 +717,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-medical-compress-fw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-medical-compress-fw/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-medical-compress-fw/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -735,7 +726,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-minis-lottery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-minis-lottery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-minis-lottery/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -744,7 +735,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-mmwave-monitoring/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-mmwave-monitoring/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-mmwave-monitoring/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -753,7 +744,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-paper-submission/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-paper-submission/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-paper-submission/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -762,7 +753,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-redeye-engine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-redeye-engine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-redeye-engine/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -771,7 +762,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-resswitch/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-resswitch/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-resswitch/"/>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -780,7 +771,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-rfid-erp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-rfid-erp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-rfid-erp/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -789,7 +780,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-rtsp-viewer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-rtsp-viewer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-rtsp-viewer/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -798,7 +789,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-seq2seq-watertemp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-seq2seq-watertemp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-seq2seq-watertemp/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -807,7 +798,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-site-crc/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-site-crc/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-site-crc/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -816,7 +807,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-site-ctkorea/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-site-ctkorea/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-site-ctkorea/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -825,7 +816,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-site-daeseungpark/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-site-daeseungpark/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-site-daeseungpark/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -834,7 +825,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-site-eeecs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-site-eeecs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-site-eeecs/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -843,7 +834,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-smart-mirror/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-smart-mirror/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-smart-mirror/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -852,7 +843,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-sms-assistance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-sms-assistance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-sms-assistance/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -861,7 +852,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-universal-login/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-universal-login/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-universal-login/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -870,7 +861,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-waterpipe/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-waterpipe/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-waterpipe/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -879,7 +870,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-winter-veg-remote-sensing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-winter-veg-remote-sensing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-winter-veg-remote-sensing/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -888,7 +879,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-2024-analysis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-2024-analysis/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-2024-analysis/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -897,7 +888,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-dialogflow-tool/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-dialogflow-tool/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-dialogflow-tool/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -906,7 +897,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-health-qa-bigdata/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-health-qa-bigdata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-health-qa-bigdata/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -915,7 +906,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-portal-health-qa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-portal-health-qa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-portal-health-qa/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -924,7 +915,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-rasa-tool/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-rasa-tool/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-rasa-tool/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -933,7 +924,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-signage-template/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-signage-template/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-signage-template/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -942,7 +933,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices/1/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices/1/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices/1/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -951,7 +942,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices/2/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices/2/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices/2/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -960,7 +951,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices/3/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices/3/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices/3/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -969,7 +960,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices/4/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices/4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices/4/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -978,7 +969,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/abliterated-ai-safety/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/abliterated-ai-safety/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/abliterated-ai-safety/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -987,7 +978,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/address-graph-disaster-perception-stack/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/address-graph-disaster-perception-stack/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/address-graph-disaster-perception-stack/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -996,7 +987,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ai-agent-reliability-evals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ai-agent-reliability-evals/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ai-agent-reliability-evals/"/>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1005,7 +996,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ai-circular-financing-bubble/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ai-circular-financing-bubble/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ai-circular-financing-bubble/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1014,7 +1005,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ai-datacenter-power-crunch/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ai-datacenter-power-crunch/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ai-datacenter-power-crunch/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1023,7 +1014,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ai-last-invention-humanity-fate/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ai-last-invention-humanity-fate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ai-last-invention-humanity-fate/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1032,7 +1023,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/bert-medical-classification/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/bert-medical-classification/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/bert-medical-classification/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1041,7 +1032,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/claude-session-switcher/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/claude-session-switcher/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/claude-session-switcher/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1050,7 +1041,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/contactless-biosignals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/contactless-biosignals/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/contactless-biosignals/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1059,7 +1050,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/cpp-runtime-error-unable-to-open-xml/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/cpp-runtime-error-unable-to-open-xml/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/cpp-runtime-error-unable-to-open-xml/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1068,7 +1059,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/data-augmentation-activation/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/data-augmentation-activation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/data-augmentation-activation/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1077,7 +1068,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/docker-mattermost-connection-refused/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/docker-mattermost-connection-refused/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/docker-mattermost-connection-refused/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1086,7 +1077,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/edge-llm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/edge-llm/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/edge-llm/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1095,7 +1086,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/empathetic-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/empathetic-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/empathetic-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1104,7 +1095,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/genai-copyright-data-licensing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/genai-copyright-data-licensing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/genai-copyright-data-licensing/"/>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1113,7 +1104,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/geollm-knowledge-graph/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/geollm-knowledge-graph/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/geollm-knowledge-graph/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1122,7 +1113,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/git-submodule-branch-not-applied/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/git-submodule-branch-not-applied/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/git-submodule-branch-not-applied/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1131,7 +1122,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/infection-curve/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/infection-curve/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/infection-curve/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1140,7 +1131,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/llm-spatial-reasoning/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/llm-spatial-reasoning/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/llm-spatial-reasoning/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1149,7 +1140,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/mcp-agent-interop-standard/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/mcp-agent-interop-standard/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/mcp-agent-interop-standard/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1158,7 +1149,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/mmwave-georeferencing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/mmwave-georeferencing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/mmwave-georeferencing/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1167,7 +1158,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ontology-schema-first-knowledge-graph/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ontology-schema-first-knowledge-graph/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ontology-schema-first-knowledge-graph/"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1176,7 +1167,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/openai-fine-tuning-data-format/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/openai-fine-tuning-data-format/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/openai-fine-tuning-data-format/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1185,7 +1176,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/parallel-simulation-ape/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/parallel-simulation-ape/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/parallel-simulation-ape/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1194,7 +1185,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/prompt-engineering/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/prompt-engineering/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/prompt-engineering/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1203,7 +1194,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/rag-architectures-hallucination/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/rag-architectures-hallucination/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/rag-architectures-hallucination/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1212,7 +1203,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/reasoning-models-test-time-compute/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/reasoning-models-test-time-compute/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/reasoning-models-test-time-compute/"/>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1221,7 +1212,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/seq2seq-forecasting/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/seq2seq-forecasting/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/seq2seq-forecasting/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1230,7 +1221,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ubuntu-apm-quick-install/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ubuntu-apm-quick-install/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ubuntu-apm-quick-install/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1239,7 +1230,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ubuntu-server-cli-4k-font-size/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ubuntu-server-cli-4k-font-size/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ubuntu-server-cli-4k-font-size/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1248,7 +1239,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/waterpipe-prediction/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/waterpipe-prediction/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/waterpipe-prediction/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1257,7 +1248,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/windows11-classic-context-menu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/windows11-classic-context-menu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/windows11-classic-context-menu/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1266,7 +1257,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/wordpress-cloudflare-too-many-redirects/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/wordpress-cloudflare-too-many-redirects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/wordpress-cloudflare-too-many-redirects/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1275,7 +1266,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/wordpress-multi-domain-single-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/wordpress-multi-domain-single-site/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/wordpress-multi-domain-single-site/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1284,7 +1275,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1293,7 +1284,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/profile.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/profile.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/profile.html"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1302,7 +1293,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles.html"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1311,7 +1302,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/portfolio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/portfolio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/portfolio.html"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1320,7 +1311,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works.html"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1329,7 +1320,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/research.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/research.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/research.html"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1338,7 +1329,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/activity.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/activity.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/activity.html"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1347,25 +1338,16 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices.html"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://daeseungpark.com/en/landing.html</loc>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/landing.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/landing.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/landing.html"/>
-    <lastmod>2026-09-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://daeseungpark.com/en/graph.html</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/graph.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/graph.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/graph.html"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1374,7 +1356,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/timeline.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/timeline.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/timeline.html"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1572,7 +1554,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/apcc2024-mmwave-pointcloud/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/apcc2024-mmwave-pointcloud/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/apcc2024-mmwave-pointcloud/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1581,7 +1563,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/cmes-bert-health/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/cmes-bert-health/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/cmes-bert-health/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1590,7 +1572,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/dcs2026-indoor-network-tool/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/dcs2026-indoor-network-tool/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/dcs2026-indoor-network-tool/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1599,7 +1581,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/dom-dialogflow-healthcare/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/dom-dialogflow-healthcare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/dom-dialogflow-healthcare/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1608,7 +1590,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/dom-elu-activation/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/dom-elu-activation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/dom-elu-activation/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1617,7 +1599,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/dom-opensource-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/dom-opensource-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/dom-opensource-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1626,7 +1608,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-contactless-mirror/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-contactless-mirror/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-contactless-mirror/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1635,7 +1617,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-dvi-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-dvi-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-dvi-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1644,7 +1626,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-emotion-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-emotion-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-emotion-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1653,7 +1635,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-indoor-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-indoor-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-indoor-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1662,7 +1644,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-ml-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-ml-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-ml-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1671,7 +1653,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-multimodel-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-multimodel-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-multimodel-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1680,7 +1662,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-multiturn-weather/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-multiturn-weather/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-multiturn-weather/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1689,7 +1671,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-proxy-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-proxy-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-proxy-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1698,7 +1680,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iaser-webdb-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iaser-webdb-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iaser-webdb-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1707,7 +1689,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/iceccme2026-predictive-load-balancing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/iceccme2026-predictive-load-balancing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/iceccme2026-predictive-load-balancing/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1716,7 +1698,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ictc2023-electricity-demand/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ictc2023-electricity-demand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ictc2023-electricity-demand/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1725,7 +1707,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ictc2023-seq2seq-temp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ictc2023-seq2seq-temp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ictc2023-seq2seq-temp/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1734,7 +1716,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ieee-access-distributed-mmwave/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ieee-access-distributed-mmwave/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ieee-access-distributed-mmwave/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1743,7 +1725,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ieee-access-geo-kg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ieee-access-geo-kg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ieee-access-geo-kg/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1752,7 +1734,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ieee-access-gnlm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ieee-access-gnlm/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ieee-access-gnlm/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1761,7 +1743,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/ieee-access-spatial-repr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/ieee-access-spatial-repr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/ieee-access-spatial-repr/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1770,7 +1752,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/jwe-prompt-engineering/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/jwe-prompt-engineering/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/jwe-prompt-engineering/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1779,7 +1761,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/kci-interactive-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/kci-interactive-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/kci-interactive-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1788,7 +1770,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/kci-wordgroup-rnn/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/kci-wordgroup-rnn/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/kci-wordgroup-rnn/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1797,7 +1779,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pat-dualscreen-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pat-dualscreen-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pat-dualscreen-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1806,7 +1788,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pat-hierarchical-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pat-hierarchical-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pat-hierarchical-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1815,7 +1797,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pat-mmwave-pointcloud-geopositioning/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pat-mmwave-pointcloud-geopositioning/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pat-mmwave-pointcloud-geopositioning/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1824,7 +1806,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pat-multimodel-healthcare/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pat-multimodel-healthcare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pat-multimodel-healthcare/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1833,7 +1815,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-3d-audio-ip/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-3d-audio-ip/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-3d-audio-ip/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1842,7 +1824,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-addresskg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-addresskg/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-addresskg/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1851,7 +1833,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-archive-its/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-archive-its/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-archive-its/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1860,7 +1842,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-brokenprice/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-brokenprice/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-brokenprice/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1869,7 +1851,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-chatbot-platform/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-chatbot-platform/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-chatbot-platform/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1878,7 +1860,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-citysafety-ai-api/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-citysafety-ai-api/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-citysafety-ai-api/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1887,7 +1869,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-coding-textutil/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-coding-textutil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-coding-textutil/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1896,7 +1878,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-conference-payment/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-conference-payment/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-conference-payment/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1905,7 +1887,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-digital-signage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-digital-signage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-digital-signage/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1914,7 +1896,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-drone-cv-damage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-drone-cv-damage/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-drone-cv-damage/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1923,7 +1905,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-eyedrive/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-eyedrive/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-eyedrive/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1932,7 +1914,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-firefighter-sim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-firefighter-sim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-firefighter-sim/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1941,7 +1923,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-flowboard/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-flowboard/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-flowboard/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1950,7 +1932,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-geojson-nodenet/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-geojson-nodenet/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-geojson-nodenet/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1959,7 +1941,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-geollm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-geollm/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-geollm/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1968,7 +1950,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-incheon-parking-nav/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-incheon-parking-nav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-incheon-parking-nav/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1977,7 +1959,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-indoor-nav-frontend/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-indoor-nav-frontend/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-indoor-nav-frontend/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1986,7 +1968,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-indoor-route-php/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-indoor-route-php/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-indoor-route-php/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1995,7 +1977,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-khnp-forecast/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-khnp-forecast/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-khnp-forecast/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2004,7 +1986,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-medical-compress-fw/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-medical-compress-fw/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-medical-compress-fw/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2013,7 +1995,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-minis-lottery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-minis-lottery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-minis-lottery/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2022,7 +2004,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-mmwave-monitoring/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-mmwave-monitoring/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-mmwave-monitoring/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2031,7 +2013,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-paper-submission/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-paper-submission/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-paper-submission/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2040,7 +2022,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-redeye-engine/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-redeye-engine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-redeye-engine/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2049,7 +2031,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-resswitch/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-resswitch/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-resswitch/"/>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2058,7 +2040,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-rfid-erp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-rfid-erp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-rfid-erp/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2067,7 +2049,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-rtsp-viewer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-rtsp-viewer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-rtsp-viewer/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2076,7 +2058,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-seq2seq-watertemp/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-seq2seq-watertemp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-seq2seq-watertemp/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2085,7 +2067,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-site-crc/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-site-crc/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-site-crc/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2094,7 +2076,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-site-ctkorea/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-site-ctkorea/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-site-ctkorea/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2103,7 +2085,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-site-daeseungpark/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-site-daeseungpark/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-site-daeseungpark/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2112,7 +2094,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-site-eeecs/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-site-eeecs/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-site-eeecs/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2121,7 +2103,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-smart-mirror/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-smart-mirror/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-smart-mirror/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2130,7 +2112,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-sms-assistance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-sms-assistance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-sms-assistance/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2139,7 +2121,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-universal-login/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-universal-login/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-universal-login/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2148,7 +2130,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-waterpipe/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-waterpipe/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-waterpipe/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2157,7 +2139,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/pf-winter-veg-remote-sensing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/pf-winter-veg-remote-sensing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/pf-winter-veg-remote-sensing/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2166,7 +2148,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-2024-analysis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-2024-analysis/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-2024-analysis/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2175,7 +2157,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-dialogflow-tool/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-dialogflow-tool/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-dialogflow-tool/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2184,7 +2166,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-health-qa-bigdata/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-health-qa-bigdata/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-health-qa-bigdata/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2193,7 +2175,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-portal-health-qa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-portal-health-qa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-portal-health-qa/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2202,7 +2184,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-rasa-tool/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-rasa-tool/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-rasa-tool/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2211,7 +2193,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/works/sw-signage-template/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/works/sw-signage-template/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/works/sw-signage-template/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2220,7 +2202,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices/1/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices/1/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices/1/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2229,7 +2211,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices/2/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices/2/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices/2/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2238,7 +2220,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices/3/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices/3/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices/3/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2247,7 +2229,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/notices/4/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/notices/4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/notices/4/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2256,7 +2238,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/abliterated-ai-safety/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/abliterated-ai-safety/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/abliterated-ai-safety/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2265,7 +2247,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/address-graph-disaster-perception-stack/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/address-graph-disaster-perception-stack/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/address-graph-disaster-perception-stack/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2274,7 +2256,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ai-agent-reliability-evals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ai-agent-reliability-evals/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ai-agent-reliability-evals/"/>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2283,7 +2265,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ai-circular-financing-bubble/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ai-circular-financing-bubble/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ai-circular-financing-bubble/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2292,7 +2274,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ai-datacenter-power-crunch/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ai-datacenter-power-crunch/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ai-datacenter-power-crunch/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2301,7 +2283,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ai-last-invention-humanity-fate/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ai-last-invention-humanity-fate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ai-last-invention-humanity-fate/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2310,7 +2292,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/bert-medical-classification/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/bert-medical-classification/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/bert-medical-classification/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2319,7 +2301,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/claude-session-switcher/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/claude-session-switcher/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/claude-session-switcher/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2328,7 +2310,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/contactless-biosignals/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/contactless-biosignals/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/contactless-biosignals/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2337,7 +2319,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/cpp-runtime-error-unable-to-open-xml/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/cpp-runtime-error-unable-to-open-xml/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/cpp-runtime-error-unable-to-open-xml/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2346,7 +2328,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/data-augmentation-activation/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/data-augmentation-activation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/data-augmentation-activation/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2355,7 +2337,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/docker-mattermost-connection-refused/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/docker-mattermost-connection-refused/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/docker-mattermost-connection-refused/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2364,7 +2346,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/edge-llm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/edge-llm/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/edge-llm/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2373,7 +2355,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/empathetic-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/empathetic-chatbot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/empathetic-chatbot/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2382,7 +2364,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/genai-copyright-data-licensing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/genai-copyright-data-licensing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/genai-copyright-data-licensing/"/>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2391,7 +2373,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/geollm-knowledge-graph/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/geollm-knowledge-graph/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/geollm-knowledge-graph/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2400,7 +2382,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/git-submodule-branch-not-applied/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/git-submodule-branch-not-applied/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/git-submodule-branch-not-applied/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2409,7 +2391,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/infection-curve/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/infection-curve/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/infection-curve/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2418,7 +2400,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/llm-spatial-reasoning/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/llm-spatial-reasoning/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/llm-spatial-reasoning/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2427,7 +2409,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/mcp-agent-interop-standard/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/mcp-agent-interop-standard/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/mcp-agent-interop-standard/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2436,7 +2418,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/mmwave-georeferencing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/mmwave-georeferencing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/mmwave-georeferencing/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2445,7 +2427,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ontology-schema-first-knowledge-graph/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ontology-schema-first-knowledge-graph/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ontology-schema-first-knowledge-graph/"/>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2454,7 +2436,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/openai-fine-tuning-data-format/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/openai-fine-tuning-data-format/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/openai-fine-tuning-data-format/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2463,7 +2445,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/parallel-simulation-ape/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/parallel-simulation-ape/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/parallel-simulation-ape/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2472,7 +2454,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/prompt-engineering/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/prompt-engineering/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/prompt-engineering/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2481,7 +2463,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/rag-architectures-hallucination/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/rag-architectures-hallucination/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/rag-architectures-hallucination/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2490,7 +2472,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/reasoning-models-test-time-compute/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/reasoning-models-test-time-compute/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/reasoning-models-test-time-compute/"/>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2499,7 +2481,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/seq2seq-forecasting/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/seq2seq-forecasting/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/seq2seq-forecasting/"/>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2508,7 +2490,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ubuntu-apm-quick-install/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ubuntu-apm-quick-install/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ubuntu-apm-quick-install/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2517,7 +2499,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/ubuntu-server-cli-4k-font-size/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/ubuntu-server-cli-4k-font-size/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/ubuntu-server-cli-4k-font-size/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2526,7 +2508,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/waterpipe-prediction/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/waterpipe-prediction/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/waterpipe-prediction/"/>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2535,7 +2517,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/windows11-classic-context-menu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/windows11-classic-context-menu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/windows11-classic-context-menu/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2544,7 +2526,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/wordpress-cloudflare-too-many-redirects/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/wordpress-cloudflare-too-many-redirects/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/wordpress-cloudflare-too-many-redirects/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2553,7 +2535,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://daeseungpark.com/articles/wordpress-multi-domain-single-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://daeseungpark.com/en/articles/wordpress-multi-domain-single-site/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://daeseungpark.com/articles/wordpress-multi-domain-single-site/"/>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
