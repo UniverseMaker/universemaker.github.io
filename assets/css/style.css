@@ -335,7 +335,8 @@ body[data-theme="light"][data-hero="photo"] .feat-large:hover .bg::after {
 }
 @media (max-width: 1120px) {
   /* (v108: 메뉴 10개 — 간격은 위 .main-nav clamp 참고) 전체 메뉴(8개)는 한 줄에 ~1097px 이상 필요 → 그 이하 태블릿·소형 노트북에선 햄버거로 전환(상단 메뉴 가로 오버플로 방지). 데스크톱(>1120px)은 기존 가로 메뉴 유지 */
-  .main-nav, .topbar .tb-links { display: none; }
+  /* 12-16: 1120px 이하에서는 뒤쪽 세 메뉴(연구 지도·타임라인·인공지능)만 먼저 접음. 기본 8개와 퀵메뉴를 함께 접는 폭은 r8.css 끝 */
+  .main-nav .nav-sep, .main-nav .nav-sep ~ a { display: none; }
   .nav-toggle { display: grid; }
 }
 @media (max-width: 768px) {

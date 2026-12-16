@@ -804,3 +804,27 @@ html[lang="en"] .proj-row2.is-done .proj-when::before { content: "Completed"; }
 @media print { .intro-fab { display: none; } }
 /* 12-11: 푸터의 이전 사이트 링크 */
 .footer-bottom .ft-legacy { margin-left: auto; text-decoration: underline; text-underline-offset: 3px; }
+
+/* 12-16: 머리 메뉴를 두 단계로 접음
+   1단계(1120px 이하): 연구 지도·타임라인·인공지능만 접고 ≡ 버튼을 보임(style.css). 기본 8개와 맨 위 퀵메뉴는 유지
+   2단계(국문 760px, 영문 860px 이하): 기본 8개와 퀵메뉴를 함께 접음. 그 전까지는 덜 중요한 것(Journal, 테마 글자, 날짜)과 간격부터 줄임 */
+@media (min-width: 961px) and (max-width: 1120px) { .main-nav a { padding: 7px 10px; } }
+@media (max-width: 1060px) { html[lang^="en"] .main-nav a { padding: 7px 7px; } }
+@media (max-width: 1000px) { html[lang^="en"] .site-header .brand small, html[lang^="en"] .tint-btn .tint-lb { display: none; } html[lang^="en"] .tint-btn { padding: 0 11px; } html[lang^="en"] .main-nav a { padding: 7px 6px; } }
+@media (max-width: 900px) {
+  .site-header .brand small, .tint-btn .tint-lb { display: none; }
+  .tint-btn { padding: 0 11px; }
+  .main-nav a { padding: 7px 6px; }
+  html[lang^="en"] .main-nav a { padding: 7px 5px; }
+  .topbar .tb-links { gap: 2px 11px; flex-wrap: nowrap; }
+}
+@media (max-width: 820px) { .topbar .tb-date { display: none; } .topbar .tb-links { margin: 0 auto; } .main-nav a { padding: 7px 5px; } }
+@media (max-width: 860px) { html[lang^="en"] .main-nav, html[lang^="en"] .topbar .tb-links { display: none; } html[lang^="en"] .site-header .brand small { display: inline; } html[lang^="en"] .topbar .tb-date { display: inline; } }
+@media (max-width: 760px) { .main-nav, .topbar .tb-links { display: none; } .site-header .brand small { display: inline; } .topbar .tb-date { display: inline; } }
+/* 영문은 메뉴 글자가 길어 11개가 1340px 아래에서 넘침. 뒤쪽 세 개를 더 일찍 접음 */
+@media (max-width: 1340px) { html[lang^="en"] .main-nav .nav-sep, html[lang^="en"] .main-nav .nav-sep ~ a { display: none; } html[lang^="en"] .nav-toggle { display: grid; } }
+/* 1단계에서 ≡ 를 열면 접힌 세 메뉴가 먼저 보이게 위로 올림(기본 8개는 머리에 이미 보임) */
+@media (min-width: 761px) { html:not([lang^="en"]) .mobile-nav .close { order: -2; } html:not([lang^="en"]) .mobile-nav .m-sep, html:not([lang^="en"]) .mobile-nav .m-sep ~ a { order: -1; } html:not([lang^="en"]) .mobile-nav .m-sep { padding-top: 0; } }
+@media (min-width: 861px) { html[lang^="en"] .mobile-nav .close { order: -2; } html[lang^="en"] .mobile-nav .m-sep, html[lang^="en"] .mobile-nav .m-sep ~ a { order: -1; } html[lang^="en"] .mobile-nav .m-sep { padding-top: 0; } }
+@media (min-width: 761px) { html:not([lang^="en"]) .mobile-nav a:last-child { margin-bottom: 26px; } }
+@media (min-width: 861px) { html[lang^="en"] .mobile-nav a:last-child { margin-bottom: 26px; } }
