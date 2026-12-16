@@ -145,17 +145,18 @@
   });
 })();
 
-/* 2026-12-11 연구 과제: 오늘 날짜로 진행 중/진행 완료, 연차 칸 채움, 진행 중(남은 기간 긴 순) → 완료(원래 순) 정렬 */
+/* 2026-12-11 연구 과제: 오늘 날짜로 진행 중/참여 종료/진행 완료, 연차 칸 채움, 진행 중(남은 기간 긴 순) → 완료(원래 순) 정렬 */
 (function () {
   var d = new Date(), now = d.getFullYear() * 12 + d.getMonth() + (d.getDate() - 1) / 31;
   var lists = [];
   document.querySelectorAll('.proj-row2[data-start][data-end]').forEach(function (r) {
-    var s = r.getAttribute('data-start').split('.'), e = r.getAttribute('data-end').split('.');
-    var a = +s[0] * 12 + (+s[1] - 1), end = +e[0] * 12 + +e[1], done = now >= end;
-    r.classList.toggle('is-done', done); r.classList.toggle('is-ongoing', !done);
-    r._end = end; r._done = done; r._i = +r.getAttribute('data-i') || 0;
+    var s = r.getAttribute('data-start').split('.'), e = r.getAttribute('data-end').split('.'), lv = r.getAttribute('data-left');
+    var a = +s[0] * 12 + (+s[1] - 1), end = +e[0] * 12 + +e[1], done = now >= end, left = 0;
+    if (lv && !done) { lv = lv.split('.'); lv = +lv[0] * 12 + +lv[1]; if (now >= lv) left = lv; }   /* 과제는 진행 중인데 참여가 끝난 과제: 「참여 종료」, 막대는 참여한 달까지만 */
+    r.classList.toggle('is-done', done); r.classList.toggle('is-ongoing', !done && !left); r.classList.toggle('is-left', !!left);
+    r._end = end; r._done = done ? 2 : (left ? 1 : 0); r._i = +r.getAttribute('data-i') || 0;
     r.querySelectorAll('.proj-span b').forEach(function (b) {
-      var n = parseFloat(b.style.flexGrow || b.style.flex) || 12, f = Math.max(0, Math.min(1, (now - a) / n));
+      var n = parseFloat(b.style.flexGrow || b.style.flex) || 12, f = Math.max(0, Math.min(1, ((left || now) - a) / n));
       var i = b.querySelector('i'); if (i) i.style.width = (f * 100).toFixed(1) + '%'; a += n;
     });
     if (lists.indexOf(r.parentNode) < 0) lists.push(r.parentNode);
@@ -163,7 +164,7 @@
   lists.forEach(function (box) {
     var rows = [].slice.call(box.children).filter(function (x) { return x._end; });
     var sorted = rows.slice().sort(function (x, y) {
-      if (x._done !== y._done) return x._done ? 1 : -1;
+      if (x._done !== y._done) return x._done - y._done;
       if (!x._done && x._end !== y._end) return y._end - x._end;
       return x._i - y._i;
     });
