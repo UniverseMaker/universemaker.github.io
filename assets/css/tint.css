@@ -358,3 +358,17 @@ html[data-tinthead] .nav-actions > button:hover, html[data-tinthead] .tint-btn:h
 @media (min-width: 760px) { .tint-menu { width: 470px; } .tint-g { grid-template-columns: repeat(3, 1fr); } }
 /* 12-16: 짙은 머리에서 테마 동그라미가 바탕에 묻히지 않게 밝은 테두리 */
 html[data-tinthead] .tint-btn > .tint-dot { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--hd-hi) 62%, transparent); }
+
+/* 12-18: 25 샴페인 골드(흰 머리), 26 샴페인 골드 머리. staresc.net 의 팔레트. 밝은 화면은 흰 바탕+골드, 어두운 화면은 검정+골드 */
+html[data-tint="25"]:not([data-theme="dark"]), html[data-tint="26"]:not([data-theme="dark"]) { --bg: #ffffff; --surface: #f8f6f3; --surface-2: #f1ece4; --fig: #f6f4f1; --line: #e4ded5; --line-soft: #eee9e1; --line2: #c9bda9; --ink: #211b13; --ink-soft: #4b4236; --muted: #6f6455; --accent: #805c24; --accent-ink: #6e4f1d; --accent-soft: #f3e8d2; --tx-card: linear-gradient(135deg, #fbf5e8, #efdfbd); --tx-foot: #1c1813; --tx-on: #fff; }
+html[data-tint="25"][data-theme="dark"], html[data-tint="26"][data-theme="dark"] { --bg: #0f0d0a; --surface: #1d1914; --surface-2: #25201a; --fig: #1a1612; --line: #332c23; --line-soft: #25201a; --line2: #4a3f30; --ink: #f5efe6; --ink-soft: #d4c9b9; --muted: #a89b88; --accent: #d9b57c; --accent-ink: #e6c896; --accent-soft: #3d301c; --tx-card: linear-gradient(135deg, #2a2216, #3d301c); --tx-foot: #0a0806; --tx-on: #1d1509; }
+html[data-tint="25"] .main-nav a.active, html[data-tint="25"] .btn-x:not(.btn-ghost), html[data-tint="26"] .btn-x:not(.btn-ghost) { background: linear-gradient(180deg, #f6e5bf, #d8b26c); border-color: transparent; color: #2a1f0e; }
+html[data-tint="25"][data-theme="dark"] .main-nav a.active, html[data-tint="25"][data-theme="dark"] .btn-x:not(.btn-ghost), html[data-tint="26"][data-theme="dark"] .btn-x:not(.btn-ghost) { background: linear-gradient(180deg, #e6c896, #c9a066); color: #1d1509; }
+html[data-tint="25"] .section-head, html[data-tint="26"] .section-head { border-bottom: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); }
+html[data-tint="25"] .site-footer h6, html[data-tint="26"] .site-footer h6 { color: #d9b57c; }
+html[data-tint="25"] .topbar, html[data-tint="25"] .ticker { background: var(--surface); }
+html[data-tint="26"] { --hd-bar: #f3e8d2; --hd-bg: linear-gradient(100deg, #f6ecd6 0%, #efdcb2 55%, #e2c58c 100%); --hd-fg: #4b3a1c; --hd-lb: #805c24; --hd-hi: #211b13; --hd-ln: rgba(110,79,29,.16); --hd-bd: rgba(110,79,29,.28); --hd-hv: rgba(110,79,29,.1); --hd-ab: rgba(110,79,29,.16); }
+html[data-tint="26"][data-theme="dark"] { --hd-bar: #0a0806; --hd-bg: linear-gradient(100deg, #1c1813 0%, #2a2216 55%, #3d301c 100%); --hd-fg: #e6dccb; --hd-lb: #d9b57c; --hd-hi: #f5efe6; --hd-ln: rgba(217,181,124,.16); --hd-bd: rgba(217,181,124,.32); --hd-hv: rgba(217,181,124,.12); --hd-ab: rgba(217,181,124,.2); }
+html[data-tint="26"] .main-nav a.active { color: var(--hd-hi); }
+.tint-dot[data-t="25"] { background: linear-gradient(135deg, #ffffff 50%, #c9a066 50%); }
+.tint-dot[data-t="26"] { background: linear-gradient(135deg, #f6e5bf 45%, #c9a066 45% 70%, #805c24 70%); }
