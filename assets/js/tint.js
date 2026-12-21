@@ -7,13 +7,13 @@
   var me = document.currentScript, src = me ? me.getAttribute('src') || '' : '', depth = (src.match(/\.\.\//g) || []).length;
   var file = location.pathname.split('/').pop();
   var HOME = (file === '' || file === 'index.html') && depth === (EN ? 1 : 0);
-  var N = EN ? ['Random', 'Default', 'Default sunset', 'Default ink', 'Default pine', 'Default mist', 'Default apricot', 'Champagne gold', 'Champagne header', 'Section colours', 'Section sunset', 'Section aurora', 'Soft sunset', 'Soft aurora', 'Gradient', 'Colour bands', 'Warm paper', 'Paper sunset', 'Navy header', 'All navy', 'Navy sunset', 'Forest', 'Blossom', 'Ocean', 'Lavender', 'Newsprint', 'Sunset']
-             : ['랜덤', '기본', '기본 노을', '기본 잉크', '기본 솔빛', '기본 안개', '기본 살구', '샴페인 골드', '샴페인 골드 머리', '구역 색', '구역 노을', '구역 오로라', '연한 노을', '연한 오로라', '그라데이션', '색 띠', '따뜻한 종이', '종이 노을', '남색 머리', '남색 원톤', '남색 노을', '숲', '벚꽃', '바다', '라벤더', '신문', '노을'];
+  var N = EN ? ['Random', 'Default', 'Default sunset', 'Default ink', 'Default pine', 'Default mist', 'Default apricot', 'Champagne gold', 'Champagne gold v2', 'Champagne header', 'Section colours', 'Section sunset', 'Section aurora', 'Soft sunset', 'Soft aurora', 'Gradient', 'Colour bands', 'Warm paper', 'Paper sunset', 'Navy header', 'All navy', 'Navy sunset', 'Forest', 'Blossom', 'Ocean', 'Lavender', 'Newsprint', 'Sunset']
+             : ['랜덤', '기본', '기본 노을', '기본 잉크', '기본 솔빛', '기본 안개', '기본 살구', '샴페인 골드', '샴페인 골드 v2', '샴페인 골드 머리', '구역 색', '구역 노을', '구역 오로라', '연한 노을', '연한 오로라', '그라데이션', '색 띠', '따뜻한 종이', '종이 노을', '남색 머리', '남색 원톤', '남색 노을', '숲', '벚꽃', '바다', '라벤더', '신문', '노을'];
   var X = EN ? ['Random', 'Side cannons', 'Fireworks', 'Confetti rain', 'Starlight', 'Grand festival', 'Finale']
              : ['랜덤', '양쪽 축포', '불꽃놀이', '꽃가루 비', '별빛', '대축제', '피날레'];
   var XI = ['🎲', '🎉', '🎆', '🎊', '✨', '🎇', '👑'], XV = [5, 0, 1, 2, 3, 4, 6];   /* 메뉴 순서 → 저장값 */
-  var NV = [6, 0, 24, 20, 21, 22, 23, 25, 26, 1, 16, 17, 18, 19, 2, 4, 3, 13, 5, 14, 15, 7, 8, 9, 10, 11, 12];   /* 테마 메뉴 순서 → 저장값. 6 은 랜덤 */
-  var SUB = EN ? { 1: 'Default', 7: 'Champagne gold', 9: 'Section colours', 14: 'Other colours' } : { 1: '기본', 7: '샴페인 골드', 9: '구역 색', 14: '다른 색' };   /* 이 순서의 항목 앞에 묶음 제목 */
+  var NV = [6, 0, 24, 20, 21, 22, 23, 25, 27, 26, 1, 16, 17, 18, 19, 2, 4, 3, 13, 5, 14, 15, 7, 8, 9, 10, 11, 12];   /* 테마 메뉴 순서 → 저장값. 6 은 랜덤 */
+  var SUB = EN ? { 1: 'Default', 7: 'Champagne gold', 10: 'Section colours', 15: 'Other colours' } : { 1: '기본', 7: '샴페인 골드', 10: '구역 색', 15: '다른 색' };   /* 이 순서의 항목 앞에 묶음 제목 */
   var T = EN ? { btn: 'Theme', aria: 'Choose a colour theme and celebration effect', h1: 'Colour theme', h2: 'Celebration on the home page', tip: 'Random picks a new theme each time the home page loads.' }
              : { btn: '테마', aria: '색 테마와 축포 고르기', h1: '색 테마', h2: '홈 축포', tip: '랜덤은 홈을 열 때마다 테마가 바뀝니다.' };
   function get(s, k, max) { try { var v = s.getItem(k); return v === null || v === '' || isNaN(+v) ? null : Math.max(0, Math.min(max, +v)); } catch (e) { return null; } }
@@ -25,10 +25,10 @@
   function mode() { var m = null; try { m = localStorage.getItem(modeKey()); } catch (e) {} return m === 'dark' || m === 'light' ? m : (navy(cur) ? 'dark' : null); }
   window.dparkMode = { key: modeKey, get: mode };
   function roll(not) { var v; do { v = NV[1 + Math.floor(Math.random() * (NV.length - 1))]; } while (v === not); return v; }
-  var sel = get(localStorage, K, 26), cur, fx = get(localStorage, F, 6);   /* sel: 0~5, 7~26 고정. 6 은 랜덤, 없음은 22 기본 안개 */
+  var sel = get(localStorage, K, 27), cur, fx = get(localStorage, F, 6);   /* sel: 0~5, 7~27 고정. 6 은 랜덤, 없음은 22 기본 안개 */
   if (sel === null) sel = 22;   /* 고른 적이 없으면 기본 안개 */
   if (fx === null) fx = 4;
-  if (sel === 6) { cur = get(localStorage, C, 26); if (HOME || cur === null || cur === 6) { cur = roll(HOME ? cur : -1); put(C, cur); } }
+  if (sel === 6) { cur = get(localStorage, C, 27); if (HOME || cur === null || cur === 6) { cur = roll(HOME ? cur : -1); put(C, cur); } }
   else cur = sel;
   apply(cur);
   if (mode()) H.setAttribute('data-theme', mode());   /* 머리에서 미리 정해 흰 화면이 번쩍이지 않게 */
