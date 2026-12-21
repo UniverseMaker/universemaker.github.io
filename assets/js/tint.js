@@ -26,7 +26,7 @@
   window.dparkMode = { key: modeKey, get: mode };
   function roll(not) { var v; do { v = NV[1 + Math.floor(Math.random() * (NV.length - 1))]; } while (v === not); return v; }
   var sel = get(localStorage, K, 27), cur, fx = get(localStorage, F, 6);   /* sel: 0~5, 7~27 고정. 6 은 랜덤, 없음은 22 기본 안개 */
-  if (sel === null) sel = 22;   /* 고른 적이 없으면 기본 안개 */
+  if (sel === null) sel = 27;   /* 고른 적이 없으면 샴페인 골드 v2 */
   if (fx === null) fx = 4;
   if (sel === 6) { cur = get(localStorage, C, 27); if (HOME || cur === null || cur === 6) { cur = roll(HOME ? cur : -1); put(C, cur); } }
   else cur = sel;

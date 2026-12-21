@@ -378,8 +378,11 @@ html[data-tint="27"]:not([data-theme="dark"]) { --bg: #ffffff; --surface: #f8f6f
 html[data-tint="27"][data-theme="dark"] { --bg: #0f0d0a; --surface: #1d1914; --surface-2: #25201a; --fig: #1a1612; --line: #332c23; --line-soft: #25201a; --line2: #4a3f30; --ink: #f5efe6; --ink-soft: #d4c9b9; --muted: #a89b88; --accent: #d9b57c; --accent-ink: #e6c896; --accent-soft: #3d301c; --tx-card: linear-gradient(135deg, #2a2216, #3d301c); --tx-foot: #0a0806; --tx-on: #1d1509; }
 html[data-tint="27"] { --hd-bar: #fefcf8; --hd-bg: #fbf6ec; --hd-fg: #4b4236; --hd-lb: #805c24; --hd-hi: #211b13; --hd-ln: rgba(110,79,29,.12); --hd-bd: rgba(110,79,29,.22); --hd-hv: rgba(110,79,29,.08); --hd-ab: rgba(110,79,29,.12); }
 html[data-tint="27"][data-theme="dark"] { --hd-bar: #100e0b; --hd-bg: #1a1611; --hd-fg: #e6dccb; --hd-lb: #d9b57c; --hd-hi: #f5efe6; --hd-ln: rgba(217,181,124,.12); --hd-bd: rgba(217,181,124,.26); --hd-hv: rgba(217,181,124,.1); --hd-ab: rgba(217,181,124,.16); }
-html[data-tint="27"] .main-nav a.active, html[data-tint="27"] .btn-x:not(.btn-ghost) { background: linear-gradient(180deg, #f6e5bf, #d8b26c); border-color: transparent; color: #2a1f0e; }
-html[data-tint="27"][data-theme="dark"] .main-nav a.active, html[data-tint="27"][data-theme="dark"] .btn-x:not(.btn-ghost) { background: linear-gradient(180deg, #e6c896, #c9a066); color: #1d1509; }
+html[data-tint="27"] .btn-x:not(.btn-ghost) { background: linear-gradient(180deg, #f6e5bf, #d8b26c); border-color: transparent; color: #2a1f0e; }
+/* 12-21: 고른 메뉴는 알약 대신 굵은 글자와 가는 금색 밑줄 */
+html[data-tint="27"] .main-nav a.active { background: none; border-color: transparent; border-radius: 0; color: #211b13; font-weight: 700; box-shadow: inset 0 -2px 0 #c9a066; }
+html[data-tint="27"][data-theme="dark"] .btn-x:not(.btn-ghost) { background: linear-gradient(180deg, #e6c896, #c9a066); color: #1d1509; }
+html[data-tint="27"][data-theme="dark"] .main-nav a.active { color: #f5efe6; box-shadow: inset 0 -2px 0 #d9b57c; }
 html[data-tint="27"] .section-head { border-bottom: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); }
 html[data-tint="27"] .site-footer h6 { color: #d9b57c; }
 .tint-dot[data-t="27"] { background: linear-gradient(135deg, #f8eedb 50%, #c9a066 50%); }
