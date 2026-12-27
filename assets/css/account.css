@@ -67,3 +67,36 @@
   .acct-btn span { display: none; } .acct-btn { padding: 0; }
 }
 @media print { .save-fab, .acct-btn { display: none !important; } }
+/* 12-28: 기고문 부록(회원 전용). 본문 끝의 안내 카드와 부록 쪽 */
+.appx-card { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin: 34px 0 26px; padding: 20px 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface, #fff); }
+.appx-card .mg-k { font: 700 11px/1 var(--sans, sans-serif); letter-spacing: .14em; text-transform: uppercase; color: var(--accent-ink, var(--accent)); margin: 0 0 8px; }
+.appx-card .appx-t { font: 700 17px/1.35 var(--sans, sans-serif); color: var(--ink); margin: 0 0 4px; }
+.appx-card .appx-d { font: 400 14px/1.6 var(--sans, sans-serif); color: var(--muted); margin: 0; }
+.appx-card .btn-x { flex: none; }
+.appx { max-width: 760px; margin: 0 auto; }
+.appx h1 { margin-bottom: 10px; }
+.appx-back { margin: 0 0 26px; font: 600 14px/1 var(--sans, sans-serif); }
+.appx-back a { color: var(--accent-ink, var(--accent)); text-decoration: underline; text-underline-offset: 3px; }
+.appx-body { font-size: 16.5px; line-height: 1.8; color: var(--ink); }
+.appx-body p { margin: 0 0 16px; }
+.appx-body h2 { font: 700 20px/1.3 var(--sans, sans-serif); margin: 38px 0 14px; padding-top: 22px; border-top: 1px solid var(--line); }
+.appx-body ul, .appx-body ol { margin: 0 0 16px; padding-left: 22px; }
+.appx-body li { margin: 0 0 9px; }
+.appx-body dl { margin: 0 0 16px; display: grid; grid-template-columns: minmax(120px, 28%) 1fr; gap: 0; border-top: 1px solid var(--line); }
+.appx-body dt, .appx-body dd { margin: 0; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.appx-body dt { font-weight: 700; padding-right: 16px; }
+.appx-body dd { color: var(--ink-soft, var(--ink)); }
+.appx-body .appx-check { list-style: none; padding-left: 0; }
+.appx-body .appx-check li { position: relative; padding-left: 30px; }
+.appx-body .appx-check li::before { content: ""; position: absolute; left: 0; top: .42em; width: 15px; height: 15px; border: 1.5px solid var(--line2, var(--muted)); border-radius: 4px; }
+.appx-body a { color: var(--accent-ink, var(--accent)); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .appx-card { flex-direction: column; align-items: flex-start; padding: 18px; }
+  .appx-body { font-size: 16px; } .appx-body dl { grid-template-columns: 1fr; } .appx-body dt { padding-bottom: 2px; border-bottom: 0; } .appx-body dd { padding-top: 0; }
+}
+@media print { .appx-card { display: none; } }
+/* 12-28: 머리의 계정 단추가 메뉴를 밀어내지 않게. 이름은 넓은 화면에서만, 길면 줄임 */
+.acct-btn span { max-width: 7em; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 1280px) { .acct-btn span { display: none; } .acct-btn { padding: 0; width: 40px !important; min-width: 0; } }
+/* 좁은 화면에서는 머리 줄이 빠듯하므로 ≡ 메뉴 안의 링크만 남긴다 */
+@media (max-width: 900px) { .acct-btn { display: none !important; } }
