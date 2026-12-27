@@ -839,3 +839,27 @@ html[lang="en"] .proj-row2.is-left .proj-when::before { content: "Participation 
 .proj-row2.is-left .proj-when, .proj-row2.is-left .proj-title { color: var(--ink-soft); }
 .proj-row2.is-left .proj-span i { background: color-mix(in srgb, var(--muted) 62%, var(--line)); }
 .proj-row2.is-left .proj-span b { background: repeating-linear-gradient(115deg, var(--line) 0 3px, transparent 3px 6px); }
+
+/* 12-28: 왼쪽 아래 「박대승 소개」와 오른쪽 아래 「AI에게 묻기」를 같은 크기·같은 모양으로 맞추고 눈에 덜 띄게 함
+   높이 38px(휴대폰 34px), 종이색 바탕에 가는 테두리, 글자는 본문색. 강조색은 작은 아이콘에만 */
+html body .intro-fab, html body .aia-fab {
+  height: 38px; padding: 0 14px 0 10px; gap: 7px; bottom: 18px;
+  border: 1px solid var(--line2, rgba(0,0,0,.14)) !important; border-radius: 999px;
+  background: color-mix(in srgb, var(--bg, #fff) 90%, transparent) !important;
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  color: var(--ink-soft, var(--ink, #222)) !important;
+  font: 600 13px/1 var(--sans, sans-serif); letter-spacing: -.01em;
+  box-shadow: 0 2px 10px rgba(0,0,0,.07); filter: none;
+  transition: border-color .18s ease, color .18s ease, box-shadow .18s ease;
+}
+html body .intro-fab { left: 18px; }
+html body .aia-fab { right: 18px; }
+html body .intro-fab:hover, html body .aia-fab:hover { transform: none; filter: none; color: var(--ink, #111) !important; border-color: var(--ink-soft, #666) !important; box-shadow: 0 4px 14px rgba(0,0,0,.11); }
+html body .intro-fab-i { width: 18px; height: 18px; font-size: 7px; padding-left: 1px; }
+html body .aia-fab > svg { width: 18px; height: 18px; flex: none; color: var(--accent, currentColor); }
+@media (max-width: 640px) {
+  html body .intro-fab, html body .aia-fab { height: 34px; padding: 0 11px 0 8px; gap: 6px; bottom: 12px; font-size: 12px; box-shadow: 0 1px 6px rgba(0,0,0,.06); }
+  html body .intro-fab { left: 12px; }
+  html body .aia-fab { right: 12px; }
+  html body .intro-fab-i, html body .aia-fab > svg { width: 16px; height: 16px; }
+}
